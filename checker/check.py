@@ -52,7 +52,12 @@ def clean(s):
     return re.sub(r"\s+", " ", s or "").strip()
 
 
+BOILER = [r"해외\s*여행[^.\n]{0,15}결격", r"해외\s*출국[^.\n]{0,15}결격"]
+
+
 def found_kw(text, words):
+    for b in BOILER:
+        text = re.sub(b, " ", text)
     return [w for w in words if w in text]
 
 
@@ -193,9 +198,18 @@ def saramin_detail(rec):
             s = BeautifulSoup(html, "html.parser")
             for t in s(["script", "style", "noscript"]):
                 t.decompose()
-            body = s.select_one(".user_content, .jv_detail, .wrap_jv_cont") or s.body
+            for t in s.select("header, footer, nav, #sri_header, #sri_footer, .gnb, .lnb"):
+                t.decompose()
+            body = None
+            for sel in (".user_content", ".jv_detail .cont", ".jv_detail", ".wrap_jv_cont", "#content"):
+                body = s.select_one(sel)
+                if body:
+                    break
+            if body is None and "view-detail" in url:
+                body = s.body
             txt = clean(body.get_text(" ")) if body else ""
             if len(txt) > 50:
+                print("SARAMIN SEL", sel if body is not None else "-", url[-40:])
                 return txt
         except Exception:
             continue
@@ -223,14 +237,18 @@ def run_saramin():
                 continue
             if is_seen("saramin", rec):
                 continue
-            title_el = it.select_one(".job_tit a, .str_tit, a.str_tit") or a
+            title_el = it.select_one(".job_tit a") or a
             title = clean(title_el.get("title") or title_el.get_text(" "))
-            comp_el = it.select_one(".company_nm a, .corp_name a, .company_nm")
+            comp_el = it.select_one(".company_nm a") or it.select_one(".company_nm")
             company = clean(comp_el.get_text(" ")) if comp_el else ""
             body = saramin_detail(rec)
             if body is None:
                 no_detail += 1
-                body = txt
+                body = ""
+            car = it.select_one(".recruit_info")
+            body = body + " " + (clean(car.get_text(" ")) if car else "")
+            if checked < 3:
+                print("SARAMIN DEBUG", rec, len(body), body[:400].replace("\n", " "))
             checked += 1
             hits += consider("saramin", rec, title, body,
                              f"https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx={rec}",
@@ -426,57 +444,81 @@ async def run_ey(ctx):
 async def run_kpmg(ctx):
     url = "https://career.kr.kpmg.com/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/init.hr"
     p = await ctx.new_page()
+    bodies = []
+    p.on("response", lambda r: bodies.append(r) if "search.hr" in r.url else None)
     await p.goto(url, timeout=60000, wait_until="domcontentloaded")
     await p.wait_for_timeout(6000)
-    checked = hits = 0
-    total = 0
+    CARD_JS = r"""(()=>{
+      const re=/(\d{4}-\d{2}-\d{2})\s*~\s*(\d{4}-\d{2}-\d{2})/, dd=/D-(\d+|Day)/;
+      const ok=e=>{const t=e.innerText||'';return re.test(t)&&dd.test(t)&&t.length<500};
+      const els=[...document.querySelectorAll('li,tr,div,a,dl')].filter(e=>ok(e)&&![...e.children].some(ok));
+      return els.map((e,i)=>{e.setAttribute('data-jw',String(i));return [i,e.innerText,e.outerHTML.slice(0,600)]});
+    })()"""
+    checked = hits = total = 0
+    debug_done = False
     for page_no in range(1, 6):
-        cards = await p.evaluate(r"""(()=>{
-          const out=[];
-          const re=/(\d{4}-\d{2}-\d{2})\s*~\s*(\d{4}-\d{2}-\d{2})/;
-          const els=[...document.querySelectorAll('li, tr, div')].filter(e=>re.test(e.innerText)&&e.innerText.length<400&&![...e.children].some(c=>re.test(c.innerText)&&c.innerText.length<400));
-          els.forEach((e,i)=>{e.setAttribute('data-jw',String(i));out.push([i,e.innerText])});
-          return out;})()""")
+        cards = await p.evaluate(CARD_JS)
         total += len(cards)
-        for idx, t in cards:
+        if cards and not debug_done:
+            print("KPMG DEBUG card html:", cards[0][2])
+            debug_done = True
+        for idx, t, _ in cards:
             m = re.search(r"(\d{4}-\d{2}-\d{2})\s*~\s*(\d{4}-\d{2}-\d{2})", t)
             date, end = m.group(1), m.group(2)
             lines = [clean(x) for x in t.split("\n") if clean(x)]
-            title = next((x for x in lines if not re.match(r"^(D-\d+|D-Day|신입|경력|공채|인턴|지원하기)$", x)
+            title = next((x for x in lines if not re.match(r"^(D-\d+|D-Day|신입|경력|공채|인턴|지원하기|신입/경력)$", x)
                           and not re.search(r"\d{4}-\d{2}-\d{2}", x)), "")
             pid = f"{title}|{date}"
-            if date < SINCE or is_seen("kpmg", pid):
+            if not title or date < SINCE or is_seen("kpmg", pid):
                 continue
             body = ""
             try:
-                el = p.locator(f"[data-jw='{idx}']")
-                async with ctx.expect_page(timeout=8000) as newp:
-                    await el.get_by_text(title, exact=False).first.click()
-                np = await newp.value
-                await np.wait_for_timeout(3000)
-                body = await np.evaluate("document.body.innerText")
-                await np.close()
-            except Exception:
+                before = p.url
+                target = p.locator(f"[data-jw='{idx}']").get_by_text(title, exact=False).first
                 try:
-                    body = await p.evaluate("document.body.innerText")
-                    if title not in body:
-                        body = ""
+                    async with ctx.expect_page(timeout=6000) as newp:
+                        await target.click()
+                    np = await newp.value
+                    await np.wait_for_timeout(3000)
+                    body = await np.evaluate("document.body.innerText")
+                    await np.close()
                 except Exception:
-                    body = ""
+                    await p.wait_for_timeout(3000)
+                    body = await p.evaluate("document.body.innerText")
+                    if p.url != before:
+                        await p.go_back()
+                        await p.wait_for_timeout(3000)
+                    else:
+                        # popup / layer: close it
+                        try:
+                            await p.keyboard.press("Escape")
+                        except Exception:
+                            pass
+                print("KPMG DETAIL", title[:30], len(body))
+            except Exception as e:
+                print("KPMG click fail", title[:30], e)
+            if body and title not in body:
+                body = ""
             checked += 1
             hits += consider("kpmg", pid, title, body or t, url, date, rule_cn,
                              company="삼정KPMG", period=f"{date} ~ {end}")
-        nxt = p.get_by_text(str(page_no + 1), exact=True)
+        nxt = p.locator("a, button").filter(has_text=re.compile(rf"^\s*{page_no + 1}\s*$"))
         try:
             if await nxt.count():
                 await nxt.first.click()
-                await p.wait_for_timeout(2500)
+                await p.wait_for_timeout(3000)
                 continue
         except Exception:
             pass
         break
     await p.close()
     if not total:
+        print("KPMG search.hr responses:", len(bodies))
+        for r in bodies[:1]:
+            try:
+                print("KPMG search body:", (await r.text())[:1500])
+            except Exception as e:
+                print("KPMG body err", e)
         return 0, 0, "列表读不到"
     return checked, hits, ""
 
