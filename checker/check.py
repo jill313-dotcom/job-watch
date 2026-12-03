@@ -9,6 +9,7 @@ import asyncio
 import json
 import re
 import sys
+import time
 import traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -148,9 +149,18 @@ def rule_tg(t):
     return sorted({m.group(0) for m in TG_RE.finditer(t)}, key=str.lower)
 
 
-def get(url, **kw):
-    r = requests.get(url, headers=HDR, timeout=40, **kw)
-    r.raise_for_status()
+def get(url, tries=3, **kw):
+    last = None
+    for n in range(tries):
+        try:
+            r = requests.get(url, headers=HDR, timeout=(15, 40), **kw)
+            r.raise_for_status()
+            break
+        except Exception as e:
+            last = e
+            time.sleep(8 * (n + 1))
+    else:
+        raise last
     r.encoding = r.apparent_encoding if not r.encoding or r.encoding.lower() == "iso-8859-1" else r.encoding
     return r.text
 
@@ -194,7 +204,7 @@ def saramin_detail(rec):
     """Full posting text from the detail frame; None if it can't be read cleanly."""
     url = f"https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx={rec}"
     try:
-        s = BeautifulSoup(get(url), "html.parser")
+        s = BeautifulSoup(get(url, tries=2), "html.parser")
     except Exception:
         return None
     for t in s(["script", "style", "noscript", "header", "footer", "nav"]):
@@ -231,6 +241,9 @@ def run_saramin():
             title = clean(title_el.get("title") or title_el.get_text(" "))
             comp_el = it.select_one(".company_nm a") or it.select_one(".company_nm")
             company = clean(comp_el.get_text(" ")) if comp_el else ""
+            if checked >= 80:
+                break
+            time.sleep(1.5)
             body = saramin_detail(rec)
             if body is None:
                 no_detail += 1
