@@ -1,5 +1,5 @@
 {
- "lastChecked": "2026-12-03 14:33",
+ "lastChecked": "2026-12-03 14:37",
  "since": "2026-12-03",
  "sources": [
   {
@@ -42,13 +42,13 @@
    "id": "kpmg",
    "name": "KPMG 삼정",
    "status": "ok",
-   "note": "列表读不到"
+   "note": ""
   },
   {
    "id": "toss",
    "name": "토스",
    "status": "ok",
-   "note": "首次运行：现有 273 个职位记为旧职位"
+   "note": ""
   },
   {
    "id": "naver",
@@ -65,10 +65,281 @@
    "date": "2026-12-03",
    "deadline": "2026-12-21",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43392"
+  },
+  {
+   "source": "사람인",
+   "title": "[격일심야] 카카오뱅크 전자금융사기 신고센터 대규모채용 MeaZ",
+   "company": "(주)트랜스코스모스코리아",
+   "date": "2026-12-03",
+   "deadline": "2026-12-18",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743991",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[시간선택] 카카오뱅크 전자금융사기 신고센터 대규모채용 MGMN",
+   "company": "(주)트랜스코스모스코리아",
+   "date": "2026-12-03",
+   "deadline": "2026-12-18",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743957",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[남양주 별내]차봇인슈어런스-자동차보험TM 상담원 모집",
+   "company": "차봇인슈어런스(주) 관심기업 등록 차봇모빌리티그룹",
+   "date": "2026-12-03",
+   "deadline": "2027-02-01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743829",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[모비데이즈] 재무회계 담당자 채용",
+   "company": "(주)모비데이즈",
+   "date": "2026-12-03",
+   "deadline": "2026-12-31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743682",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴직원 채용",
+   "company": "유진자산운용(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743637",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[현대카드] 수원영업지점 어드민 채용 - 영업지원/엑셀/지점총무",
+   "company": "(주)씨아이템프러리",
+   "date": "2026-12-03",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743544",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[신도림/특별복리후생] 삼성카드 단기미납 인바운드 상담사 채용",
+   "company": "고려휴먼스(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741697",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[현대카드/본사] 법인운영팀 영업지원 채용 - 추가발급/한도조정",
+   "company": "(주)씨아이템프러리",
+   "date": "2026-12-03",
+   "deadline": "2026-12-18",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741516",
+   "found": "2026-12-03 14:37"
   }
  ],
- "newgrads": [],
- "matches": [],
+ "newgrads": [
+  {
+   "source": "사람인",
+   "title": "[격일심야] 카카오뱅크 전자금융사기 신고센터 대규모채용 MeaZ",
+   "company": "(주)트랜스코스모스코리아",
+   "date": "2026-12-03",
+   "deadline": "2026-12-18",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743991",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[시간선택] 카카오뱅크 전자금융사기 신고센터 대규모채용 MGMN",
+   "company": "(주)트랜스코스모스코리아",
+   "date": "2026-12-03",
+   "deadline": "2026-12-18",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743957",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[유진자산운용] 기업투자본부 신입직원(계약직) 채용 공고",
+   "company": "유진자산운용(주)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-11",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743899",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[구로디지털단지역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)넥스젠파이낸스대부",
+   "date": "2026-12-03",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743853",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[남양주 별내]차봇인슈어런스-자동차보험TM 상담원 모집",
+   "company": "차봇인슈어런스(주) 관심기업 등록 차봇모빌리티그룹",
+   "date": "2026-12-03",
+   "deadline": "2027-02-01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743829",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[구로디지털단지역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)엔씨파이낸스대부",
+   "date": "2026-12-03",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743811",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[모비데이즈] 재무회계 담당자 채용",
+   "company": "(주)모비데이즈",
+   "date": "2026-12-03",
+   "deadline": "2026-12-31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743682",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[현대카드] 수원영업지점 어드민 채용 - 영업지원/엑셀/지점총무",
+   "company": "(주)씨아이템프러리",
+   "date": "2026-12-03",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743544",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[KB손해보험] 인보험 서면심사/접수입력/세부입력 신입 및 경력 채용",
+   "company": "미래손해사정(주)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742320",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[신도림/특별복리후생] 삼성카드 단기미납 인바운드 상담사 채용",
+   "company": "고려휴먼스(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741697",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "[현대카드/본사] 법인운영팀 영업지원 채용 - 추가발급/한도조정",
+   "company": "(주)씨아이템프러리",
+   "date": "2026-12-03",
+   "deadline": "2026-12-18",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741516",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "부동산담보 / 담보대출 / 대출어드민 / 정규",
+   "company": "(주)참편한파트너스",
+   "date": "2026-12-03",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741505",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "보험 금융 무경력에서 차세대 금융리더까지",
+   "company": "인카금융서비스(주)",
+   "date": "2026-12-03",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740857",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "우리은행 대출상담사 모집",
+   "company": "에이플러스모기지(주)",
+   "date": "2026-12-03",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740451",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "얼터너티브자산운용 업무지원팀 채용",
+   "company": "(주)얼터너티브투자자문자산운용",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739690",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "우리은행 수도권지역 대출상담사 모집",
+   "company": "에이플러스모기지(주)",
+   "date": "2026-12-03",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739683",
+   "found": "2026-12-03 14:37"
+  }
+ ],
+ "matches": [
+  {
+   "source": "사람인",
+   "title": "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴직원 채용",
+   "company": "유진자산운용(주)",
+   "date": "2026-12-03",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743637",
+   "keywords": [
+    "해외"
+   ],
+   "snippet": "상품 제안서, 운용보고서 등 자료작성 지원 📋 자격요건 · 국내/해외대학(4년제) 재학생(졸업예정자 포함) · MS오피스 활용능력(워",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "보험 금융 무경력에서 차세대 금융리더까지",
+   "company": "인카금융서비스(주)",
+   "date": "2026-12-03",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740857",
+   "keywords": [
+    "해외"
+   ],
+   "snippet": "상담 피드백으로 실전 적응을 돕습니다. BENEFIT 04 경험 해외워크숍 연 2~4회 성과와 성장 단계에 따른 해외 프로그램과 네트",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "사람인",
+   "title": "얼터너티브자산운용 업무지원팀 채용",
+   "company": "(주)얼터너티브투자자문자산운용",
+   "date": "2026-12-03",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739690",
+   "keywords": [
+    "중국",
+    "중국어"
+   ],
+   "snippet": "대학졸업(2·3년제) 이상 우대사항 운용전문인력 · 영어·일본어·중국어 어학능력 우수자 고용형태 정규직(수습 3개월) 또는 계약직 1",
+   "found": "2026-12-03 14:37"
+  },
+  {
+   "source": "EY 한영",
+   "title": "세무부문 FY26 연말정산 인턴",
+   "company": "EY한영",
+   "date": "2026-12-03",
+   "period": "",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136460",
+   "keywords": [
+    "글로벌"
+   ],
+   "snippet": "자문, 컨설팅 서비스 전문가들이 활동하고 있는 회계컨설팅 분야의 글로벌 리더입니다. EY한영 한국 법인은 약 3,500명의 서로 다른",
+   "found": "2026-12-03 14:37"
+  }
+ ],
  "log": [
   {
    "time": "2026-12-03 11:40",
@@ -85,6 +356,70 @@
    "hits": 0,
    "status": "error",
    "note": "浏览器无法打开 Naver 카페"
+  },
+  {
+   "time": "2026-12-03 14:37",
+   "source": "사람인",
+   "checked": 31,
+   "hits": 3,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-03 14:37",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-03 14:37",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-03 14:37",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-03 14:37",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-03 14:37",
+   "source": "EY 한영",
+   "checked": 1,
+   "hits": 1,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-03 14:37",
+   "source": "KPMG 삼정",
+   "checked": 1,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-03 14:37",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
   }
  ]
 }
