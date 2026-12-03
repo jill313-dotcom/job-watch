@@ -1,0 +1,35 @@
+name: probe
+on:
+  workflow_dispatch:
+  push:
+    branches: [probe]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: fetch pages
+        run: |
+          mkdir -p out
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+          f(){ curl -sSL -A "$UA" -H "Accept-Language: ko-KR,ko;q=0.9" --max-time 40 -o "out/$1" -w "$1 %{http_code} %{size_download}\n" "$2" || echo "$1 FAIL"; }
+          f kofia.html "https://www.kofia.or.kr/brd/m_96/list.do"
+          f kofia_view.html "https://www.kofia.or.kr/brd/m_96/view.do?seq=43392"
+          f saramin.html "https://www.saramin.co.kr/zf_user/jobs/list/job-category?cat_mcls=17&loc_mcd=101000&panel_type=&search_optional_item=n&search_done=y&panel_count=y&preview=y"
+          f saramin_sorted.html "https://www.saramin.co.kr/zf_user/jobs/list/job-category?cat_mcls=17&loc_mcd=101000&sort=RD&page_count=100&page=1"
+          f tg.html "https://t.me/s/KrFinJobPostings"
+          f deloitte.html "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitList.aspx"
+          f pwc.html "https://www.pwc.com/kr/ko/career/experienced.html"
+          f ey.html "https://eycareers-kr.recruiter.co.kr/career/home"
+          f kpmg.html "https://career.kr.kpmg.com/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/init.hr"
+          f toss.html "https://toss.im/career/jobs"
+          ls -la out > out/_ls.txt
+      - name: commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add out
+          git commit -m "probe output" || true
+          git push
