@@ -52,7 +52,7 @@ def clean(s):
     return re.sub(r"\s+", " ", s or "").strip()
 
 
-BOILER = [r"해외\s*여행[^.\n]{0,15}결격", r"해외\s*출국[^.\n]{0,15}결격"]
+BOILER = [r"해외\s*여행[^.\n]{0,15}결격", r"해외\s*출국[^.\n]{0,15}결격", r"분야의\s*글로벌\s*리더"]
 
 
 def found_kw(text, words):
@@ -191,29 +191,19 @@ def saramin_deadline(txt):
 
 
 def saramin_detail(rec):
-    for url in (f"https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx={rec}",
-                f"https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx={rec}"):
-        try:
-            html = get(url)
-            s = BeautifulSoup(html, "html.parser")
-            for t in s(["script", "style", "noscript"]):
-                t.decompose()
-            for t in s.select("header, footer, nav, #sri_header, #sri_footer, .gnb, .lnb"):
-                t.decompose()
-            body = None
-            for sel in (".user_content", ".jv_detail .cont", ".jv_detail", ".wrap_jv_cont", "#content"):
-                body = s.select_one(sel)
-                if body:
-                    break
-            if body is None and "view-detail" in url:
-                body = s.body
-            txt = clean(body.get_text(" ")) if body else ""
-            if len(txt) > 50:
-                print("SARAMIN SEL", sel if body is not None else "-", url[-40:])
-                return txt
-        except Exception:
-            continue
-    return None
+    """Full posting text from the detail frame; None if it can't be read cleanly."""
+    url = f"https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx={rec}"
+    try:
+        s = BeautifulSoup(get(url), "html.parser")
+    except Exception:
+        return None
+    for t in s(["script", "style", "noscript", "header", "footer", "nav"]):
+        t.decompose()
+    body = s.select_one(".user_content") or s.body
+    txt = clean(body.get_text(" ")) if body else ""
+    if len(txt) < 30 or "로그인 회원가입" in txt:
+        return None
+    return txt
 
 
 def run_saramin():
@@ -247,8 +237,6 @@ def run_saramin():
                 body = ""
             car = it.select_one(".recruit_info")
             body = body + " " + (clean(car.get_text(" ")) if car else "")
-            if checked < 3:
-                print("SARAMIN DEBUG", rec, len(body), body[:400].replace("\n", " "))
             checked += 1
             hits += consider("saramin", rec, title, body,
                              f"https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx={rec}",
