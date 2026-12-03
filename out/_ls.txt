@@ -1,0 +1,12 @@
+total 5400
+drwxr-xr-x 2 runner runner    4096 Dec  3 05:26 .
+drwxr-xr-x 5 runner runner    4096 Dec  3 05:25 ..
+-rw-r--r-- 1 runner runner       0 Dec  3 05:26 _ls.txt
+-rw-r--r-- 1 runner runner   53528 Dec  3 05:26 deloitte.html
+-rw-r--r-- 1 runner runner   22506 Dec  3 05:26 ey.html
+-rw-r--r-- 1 runner runner   62455 Dec  3 05:26 kpmg.html
+-rw-r--r-- 1 runner runner     408 Dec  3 05:26 pwc.html
+-rw-r--r-- 1 runner runner 2451610 Dec  3 05:26 saramin.html
+-rw-r--r-- 1 runner runner 2617360 Dec  3 05:26 saramin_sorted.html
+-rw-r--r-- 1 runner runner  194358 Dec  3 05:26 tg.html
+-rw-r--r-- 1 runner runner   97839 Dec  3 05:26 toss.html

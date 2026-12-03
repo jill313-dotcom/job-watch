@@ -1,0 +1,1135 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">
+<head><title>
+
+</title><link href="/WiseRecruit2/ComFiles/Deloitte/Common/Css/import.css" rel="stylesheet" type="text/css" /><link href="/WiseRecruit2/Common/Js/jquery-ui-1.13.3.min.css" rel="stylesheet" type="text/css" />
+
+	<script src="/WiseRecruit2/Common/Js/jquery-3.6.0.min.js" type="text/javascript"></script>
+    <script src="/WiseRecruit2/Common/Js/jquery-migrate-3.3.2.min.js" type="text/javascript"></script>
+	<script src="/WiseRecruit2/Common/Js/jquery-ui-1.13.3.min.js" type="text/javascript"></script>
+	<script src="/WiseRecruit2/Common/Js/Common.js" type="text/javascript"></script>
+	<script src="/WiseRecruit2/Common/Js/CommonRecruit.js" type="text/javascript"></script>
+	<script src="/WiseRecruit2/Common/Js/HtmlDesigner.js" type="text/javascript"></script>
+	<script src="/WiseRecruit2/Common/Js/Validate.js" type="text/javascript"></script>
+
+	<link href="/WiseRecruit2/Common/Css/loading.min.css" rel="stylesheet" type="text/css" />
+	<script src="/WiseRecruit2/Common/Js/jquery.loading.min.js" type="text/javascript"></script>
+
+    
+</head>
+<body>
+<form name="form1" method="post" action="./RecruitList.aspx" id="form1">
+<div>
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="A20E4CC8" />
+	<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+	<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdADkh7SW4F35hM9GO8GaqK/GkpNvZ/Y461A3bFnU7Mani0jEzEmTLF5JhrbYOPRi6yOLd5jGp4iUjHNhdLiQjD0bXMcIY5WrtjAE9fhaEQyjPSc/OKWTE6j3bFEpc1vjYv4qkuFr4plAw6PEmVMp0J/bvyLS6YNm1M6vS1b/MT74dXeYStQMPQQ014FiwxpU9fYTemRGcLPwGcdRMfu0WCZXpq9+b2fcDNX5yvHwP351yUQlUKTuG9SL18T41vxoTSrreO9LcoMOBBhZG2KlKiJJh+2qbstePclEN3rlftnXk6oIIZXWokk+uCEBvL/1Hbnc2tjp91UbVupmtEIpuRa/eVlBeBmDoQKERzNrkreKh29CyaQ6fTkkSnpHAJltyBIM6M5NhqG70vSmfkPYXRyLHmvvLQ+0qc3Xcf/3108GG4W/kAup6DGnwPNBhG3y3aOkZzxZ8+26PYZUGdkBdvZ9in4j8c9nzo0RlxtfBH2PEDjgLdF4uyYnlgV4qHnFjy/c2rQjI4PTTgdQk56OkioBp2V2u5Ou9erJnYYN97ZyTB39aMOp4GDa9PMizx+EfsZ3vtMh8dCO0/HfqbzIBrTyWgD5CuNClTSO+3/ZBwi2qV8RVa4PHpPl4TxG8tfsK3fdbikoFQ4Wc+Oo4AEIhQn5ao6F89ZQvxATmXb2fYRoF9cvPpNP3+UFuwn7KbEeRVwfXHiBCPzTLE+/qwlpucV7XXvskNS8N1ZjOHB0WCBXRuHvrqwNBRwfcTnSMfGKy994cwFt5RGy3NUaw41/QTLF1u4srZL9I8ldwirEeyVqmOlEQJsTiikbkLcpM0A9VC93muIIpUYYRaOY+gu+cILe4GYGN07nvimlMsvsgbnuKTjRWNg2hfafHJhy6UE+87i4w9jdluIWV4rlpRkzouvkVqFFTlKSN80HoJ3iI6M9aBylqcChFiiU2oEkhZAGxyON8M+oAYsjluPEI2B6E5ZIniOb/PqcUesEHU5Jue67GIjhPHclGXQpzOXT/UArUbCpqC6ikjvF/P0QFoqHqCBRfiFBgu+V9V/fwdC4z1QCg6Svus1Df/L0yEXoi7BS41Ty4ge4DW2hphLeINQwRWF9VIGMeFA5njI4atH42AQ8fqN+RY4wiGmLZg44+Vf2Uyc96uZ8mfOyZXoVbTYGp/A3rHmVjqlv1fw90v6AV8FPeyvYpRzJQ7msfzb7mNEm3fiauHK/NNQ43Kf7cb6Ykw1Rw5kyv3w==" />
+</div>
+<!------------------- HEADER ------------------->
+<!-- //로고/유틸 -->
+<div id="wrap">
+<header id="header">
+	<div class="header-wrap">
+		<div class="header-container">
+			<h1>
+                <a href="/WiseRecruit2/WisePage.aspx" class="h_logo">
+                    <img src="/WiseRecruit2/Images/logo/deloitte.svg" width="182" height="34" alt='Deloitte Korea' />
+                    <img src="/WiseRecruit2/Images/logo/deloitte-print.png" width="182" height="34" class="logo-print" alt=""  />
+                    <span>Careers</span>
+				</a>
+			</h1>
+			<ul>
+				<li>
+                    <a href="https://www2.deloitte.com/kr/ko.html" target="_blank">Deloitte</a>
+				</li>
+				<li>
+                    <span id="lblLoginConts"><a href='/WiseRecruit2/Login.aspx?mode=login'>Login</a></span>
+				</li>
+			</ul>
+		</div>
+	</div>
+	<nav id="nav">
+		<ul class="nav-menu">
+			<li><a href="javascript:void(0);">About Deloitte</a></li>
+			<li><a href="javascript:void(0);">Services</a></li>
+			<li><a href="/WiseRecruit2/ComFiles/Deloitte/_AppInternship.aspx">Internship</a></li>
+			<li><a href="javascript:void(0);">All Jobs</a></li>
+			<li>
+                <a href="/WiseRecruit2/User/RecruitFAQ.aspx">FAQ</a>
+			</li>
+			<li>
+                <a href="/WiseRecruit2/User/RecruitEvent.aspx">Events</a>
+			</li>
+			<li><a href="javascript:void(0);">My Career</a></li>
+		</ul>
+		<div id="divSubCategory" class="category">
+			<ul>
+				<li>
+					
+					<h3><a href="/WiseRecruit2/Common/FileInclude.aspx?file=/DeloitteWeb/User/_AppAbout02.htm" class="fontf-os">Shared Values</a></h3>
+					<h3><a href="/WiseRecruit2/Common/FileInclude.aspx?file=/DeloitteWeb/User/_AppAbout03.htm" class="fontf-os">HR Programs</a></h3>
+                    
+                    <h3><a href="https://www.deloitte.com/kr/ko/about/story/impact.html?icid=top_impact" class="fontf-os"  target="_blank">WorldImpact</a></h3>
+                    
+				</li>
+				<li id="liService"><h3>
+<a href='../../../WiseRecruit2/User/RecruitList.aspx?OrgOption=10'>회계법인</a>
+</h3>
+<h3>
+<a href='../../../WiseRecruit2/User/RecruitList.aspx?OrgOption=20'>컨설팅</a>
+</h3>
+<h3>
+<a href='../../../WiseRecruit2/User/RecruitList.aspx?OrgOption=30'>기타</a>
+</h3>
+</li>
+				<li></li>
+				<li>
+					<h3><a href="/WiseRecruit2/User/RecruitList.aspx">Korea</a></h3>
+				
+                    <h3><a href="https://www.deloitte.com/global/en/careers/job-search.html?icid=top_job-search" target="_blank">Global</a></h3>
+				</li>
+				<li></li>
+				<li></li>
+				<li>
+					<h3><a href="/WiseRecruit2/User/AppWriteMasterNew.aspx" onclick ="return BrowserCheck();">입사 지원</a></h3>
+					
+					<h3><a href="/WiseRecruit2/User/AppResultConfirm.aspx" onclick ="return BrowserCheck();">전형결과조회</a></h3>
+				</li>
+			</ul>
+		</div>
+	</nav>
+</header>
+<!------------------- //HEADER ------------------->
+
+<!------------------- CONTENTS ------------------->
+<div id="container">
+	<div class="content-wrap">
+        
+
+<!------------------- CONTENTS ------------------->
+<div class="topicpagebanner">
+	<div class="banner-wrap">
+		<div class="bannerArea alljobs">
+			<div class="banner-content">
+				<h1>Welcome to Careers at Deloitte</h1>
+				<p>
+                    Are you ready to apply your knowledge and background 
+					to exciting new challenges? From learning to leadership, 
+					this is your chance to take your career to the next level. 
+					Search and apply for a job today.
+				</p>
+			</div>
+		</div>
+	</div>
+</div>
+ 
+<div class="content">
+    <!--(s) 검색영역 -->
+    <div class="content-top">
+        <h2>채용공고</h2>
+		<div class="search1">           
+            <select name="ctl00$MainContent$ddlSearchType" id="ddlSearchType" class="select" style="width:100px;display:none;">
+	<option selected="selected" value=""></option>
+	<option value="Subject">제목</option>
+	<option value="Contents">공고내용</option>
+
+</select>
+            <label for="ddlSearchType" title="검색조건설정"></label> 
+            <input name="ctl00$MainContent$txtKeyword" type="text" maxlength="20" id="txtKeyword" title="키워드" class="input" placeholder="Keywords, Job Title" style="width:220px;" />
+
+            <select name="ctl00$MainContent$ddlExpType" id="ddlExpType" class="select">
+	<option selected="selected" value="">경력/신입 구분</option>
+	<option value="1,3">신입</option>
+	<option value="2,3">경력</option>
+	<option value="4">경력무관</option>
+
+</select>
+            <label for="ddlExpType" title="경력/신입 구분"></label> 
+
+            <select name="ctl00$MainContent$ddlService" id="ddlService" class="select">
+	<option selected="selected" value="">Service</option>
+	<option value="AA">Audit &amp; Assurance</option>
+	<option value="AB">Tax &amp; Legal</option>
+	<option value="AD">Strategy, Risk &amp; Transactions</option>
+	<option value="AE">Technology &amp; Transformation</option>
+	<option value="AG">Risk &amp; Brand Protection</option>
+	<option value="AF">Shared Services</option>
+	<option value="AI">Deloitte Digital &amp; Foundry</option>
+
+</select>
+
+      
+            <input name="ctl00$MainContent$hidServiceDtl" type="hidden" id="hidServiceDtl" />
+            <input name="ctl00$MainContent$hidServiceDtlData" type="hidden" id="hidServiceDtlData" value="[{&quot;Code&quot;: &quot;AC01&quot;, &quot;CodeText&quot;: &quot;Risk Advisory&quot;}, {&quot;Code&quot;: &quot;AD01&quot;, &quot;CodeText&quot;: &quot;Finance Advisory&quot;}, {&quot;Code&quot;: &quot;AE01&quot;, &quot;CodeText&quot;: &quot;Strategy&quot;}, {&quot;Code&quot;: &quot;AA01&quot;, &quot;CodeText&quot;: &quot;KICPA - 감사 및 용역 업무&quot;}, {&quot;Code&quot;: &quot;AB01&quot;, &quot;CodeText&quot;: &quot;General Tax&quot;}, {&quot;Code&quot;: &quot;AF01&quot;, &quot;CodeText&quot;: &quot;Finance&quot;}, {&quot;Code&quot;: &quot;AG01&quot;, &quot;CodeText&quot;: &quot;Compliance&quot;}, {&quot;Code&quot;: &quot;AG02&quot;, &quot;CodeText&quot;: &quot;Legal&quot;}, {&quot;Code&quot;: &quot;AF02&quot;, &quot;CodeText&quot;: &quot;HR&quot;}, {&quot;Code&quot;: &quot;AB02&quot;, &quot;CodeText&quot;: &quot;Customs&quot;}, {&quot;Code&quot;: &quot;AA02&quot;, &quot;CodeText&quot;: &quot;AICPA - 용역 및 감사 지원&quot;}, {&quot;Code&quot;: &quot;AE02&quot;, &quot;CodeText&quot;: &quot;Operation&quot;}, {&quot;Code&quot;: &quot;AE03&quot;, &quot;CodeText&quot;: &quot;Tech(E/A/Ti)&quot;}, {&quot;Code&quot;: &quot;AA03&quot;, &quot;CodeText&quot;: &quot;기타&quot;}, {&quot;Code&quot;: &quot;AF03&quot;, &quot;CodeText&quot;: &quot;IT&quot;}, {&quot;Code&quot;: &quot;AF04&quot;, &quot;CodeText&quot;: &quot;General Affairs&quot;}, {&quot;Code&quot;: &quot;AE04&quot;, &quot;CodeText&quot;: &quot;Finance&quot;}, {&quot;Code&quot;: &quot;AE05&quot;, &quot;CodeText&quot;: &quot;Human Capital&quot;}, {&quot;Code&quot;: &quot;AF05&quot;, &quot;CodeText&quot;: &quot;PR&quot;}, {&quot;Code&quot;: &quot;AF06&quot;, &quot;CodeText&quot;: &quot;Other&quot;}, {&quot;Code&quot;: &quot;AE06&quot;, &quot;CodeText&quot;: &quot;AIS(계리)&quot;}, {&quot;Code&quot;: &quot;AE07&quot;, &quot;CodeText&quot;: &quot;Data Analytics&quot;}]" />
+
+            <select name="ctl00$MainContent$ddlNotifyForm" id="ddlNotifyForm" class="select" style="width:100px;display:none;">
+	<option selected="selected" value="">공고형태</option>
+	<option value="02">수시</option>
+	<option value="01">정기</option>
+
+</select>
+            <label for="ddlNotifyForm" title="공고형태"></label> 
+
+			<input type="submit" name="ctl00$MainContent$btnSearch" value="Search" id="btnSearch" class="btn btn_dgray" />
+
+            <table class="srch" cellspacing="0" border="0" style="display:none;">
+                  <input type="hidden" name="ctl00$MainContent$hidConsultingStaffYn" id="hidConsultingStaffYn" />
+                <tr style="display:none">
+                    <th scope="row">법인구분</th>
+                    <td scope="row">
+                        <input type="hidden" name="ctl00$MainContent$hidOrgOption" id="hidOrgOption" />
+                        <select name="ctl00$MainContent$ddlOrgCode" id="ddlOrgCode" class="select">
+	<option value="">전체</option>
+	<option value="KR1A">딜로이트 안진회계법인</option>
+	<option value="KR1C">딜로이트 컨설팅</option>
+	<option value="KR1K">딜로이트 코리아</option>
+	<option value="KR1T">딜로이트 안진세무법인</option>
+	<option value="KR1D">딜로이트 관세법인</option>
+	<option value="KR1U">한국 딜로이트 (유)</option>
+	<option value="KR1R">에프에이 리클레임 원</option>
+	<option value="KR1P">딜로이트 디지털앤파운드리</option>
+
+</select>
+                        <label for="ddlOrgCode" title="법인구분"></label>
+                    </td>
+                    <th scope="row">공고상태</th>
+                    <td scope="row">
+                        <select name="ctl00$MainContent$ddlNotifyState" id="ddlNotifyState" class="select">
+	<option value=""></option>
+	<option value="10">작성 중</option>
+	<option value="20">작성 완료</option>
+	<option value="50">취소</option>
+
+</select>
+                        <label for="ddlNotifyState" title="공고상태"></label>
+                    </td>
+                </tr>
+                <tr style="display:none">
+                    <th scope="row">고용형태</th>
+                    <td scope="row">
+                        <select name="ctl00$MainContent$ddlEmpType" id="ddlEmpType" class="select">
+	<option value=""></option>
+	<option value="0010">정규직</option>
+	<option value="0020">계약직</option>
+	<option value="0030">인턴직</option>
+	<option value="0050">파견직</option>
+	<option value="0040">아르바이트</option>
+	<option value="0060">프리랜서</option>
+	<option value="0099">기타</option>
+
+</select>
+                        <label for="ddlEmpType" title="고용형태"></label>
+                    </td>
+                    <th scope="row">채용분야</th>
+                    <td scope="row">
+                        <select name="ctl00$MainContent$ddlRecruitPart" id="ddlRecruitPart" class="select">
+	<option value=""></option>
+	<option value="0900">일반</option>
+
+</select>
+                        <label for="ddlRecruitPart" title="채용분야"></label>
+                    </td>
+                </tr>
+                <tr style="display:none">
+                    <th scope="row">근무지역</th>
+                    <td scope="row">
+                        <select name="ctl00$MainContent$ddlWorkArea" id="ddlWorkArea" class="select">
+	<option value=""></option>
+	<option value="10">서울 여의도</option>
+	<option value="11">서울 논현동</option>
+	<option value="14">기타</option>
+
+</select>
+                        <label for="ddlWorkArea" title="근무지역"></label>
+                    </td>
+                    <th scope="row">지원여부</th>
+                    <td scope="row">
+                        <select name="ctl00$MainContent$ddlSupportYN" id="ddlSupportYN" class="select">
+	<option value=""></option>
+	<option value="10">예</option>
+	<option value="20">진행 중</option>
+	<option value="30">합격</option>
+	<option value="40">불합격</option>
+
+</select>
+                        <label for="ddlSupportYN" title="지원여부"></label>
+                    </td>
+                </tr>
+            </table>
+		</div>
+	</div>
+    <!-- (e) 검색영역 -->
+
+    <div class="tbl_area" style="padding:0;">
+        <div class="tbl_wrap">
+            <!-- (s) 목록 -->
+            <div class="list-type1">
+            
+		            <table id="tblList" cellspacing="0" border="0">
+						<colgroup>
+							<col width="100px"/>
+							<col width="*"/>
+							<col width="320px"/>
+						</colgroup>
+
+		            <tbody>
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">52</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5263" class="subject">
+                                <span id="spanSubject">회계감사부문 Part-time 회계사 채용</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Dec 02</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">Audit</span></li>
+							    <li><span id="spanEmpType">0020</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-12-02 ~ 2026-12-07
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">51</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5262" class="subject">
+                                <span id="spanSubject">회계감사부문 국제통상그룹 컨설턴트 경력직</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Dec 01</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">A&A Trade COMPLIANCE & STRATEGY &#40;TCS&#41;</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-12-01 ~ 2026-12-23
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">50</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5261" class="subject">
+                                <span id="spanSubject">세무자문부문 국제조세그룹 신입 및 경력직 채용</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Dec 01</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">Tax-International Tax</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-12-01 ~ 2026-12-24
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">49</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5260" class="subject">
+                                <span id="spanSubject">세무자문부문 Business Tax 1본부 경력직 회계사</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Dec 01</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">TAX-BUSINESS TAX 1-3</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-12-01 ~ 2026-12-09
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">48</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5259" class="subject">
+                                <span id="spanSubject">회계감사부문 Talent Journey팀 계약직 사원</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Dec 01</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">A&A Talent Journey</span></li>
+							    <li><span id="spanEmpType">0020</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-11-30 ~ 2026-12-11
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">47</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5258" class="subject">
+                                <span id="spanSubject">경영자문부문 F&R 분쟁지원 컨설턴트&#40;건설/중공업 분야&#41; 경력직</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Nov 30</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">SRT-F&R</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-11-30 ~ 2026-12-24
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">46</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5257" class="subject">
+                                <span id="spanSubject">경영자문부문 M&A2 경력직</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Nov 26</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">SRT-M&A2</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-11-26 ~ 2026-12-17
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">45</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5256" class="subject">
+                                <span id="spanSubject">경영자문부문 F&R 그룹 IP&#40;지식재산&#41;자문</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Nov 24</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">SRT-F&R</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-11-24 ~ 2026-12-17
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">44</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5255" class="subject">
+                                <span id="spanSubject">Deloitte Digital&Foundry 정규직 전환형 인턴십</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1P</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Nov 23</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">Deloitte Digital&Foundry</span></li>
+							    <li><span id="spanEmpType">0030</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-11-23 ~ 2026-12-17
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">43</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5254" class="subject">
+                                <span id="spanSubject">회계감사부문 ASSURANCE DELIVERY CENTER 그룹 인턴</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Nov 20</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">ASSURANCE DELIVERY CENTER</span></li>
+							    <li><span id="spanEmpType">0030</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-11-20 ~ 2026-12-04
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">42</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5253" class="subject">
+                                <span id="spanSubject">회계감사부문 비금융감사본부 경력직 회계사</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Nov 20</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">Audit</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-11-20 ~ 2026-12-18
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">41</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5252" class="subject">
+                                <span id="spanSubject">회계감사부문 행정지원인턴</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Nov 20</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">A&A-Admin</span></li>
+							    <li><span id="spanEmpType">0020</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-11-20 ~ 2026-12-21
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">40</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5251" class="subject">
+                                <span id="spanSubject">경영자문부문 부동산그룹 정규직 전환형 인턴십</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Nov 19</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">SRT-RE</span></li>
+							    <li><span id="spanEmpType">0030</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-11-19 ~ 2026-12-23
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">39</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5250" class="subject">
+                                <span id="spanSubject">경영자문부문 Valuation 인턴</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Nov 19</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">SRT-VS</span></li>
+							    <li><span id="spanEmpType">0030</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-11-19 ~ 2026-12-17
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">38</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5244" class="subject">
+                                <span id="spanSubject">세무자문부문 M&A Tax 경력직 회계사</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Nov 10</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">TAX-M&A</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-11-10 ~ 2026-12-09
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">37</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5239" class="subject">
+                                <span id="spanSubject">SAP 모듈 유지보수 &#40;Application Management Service&#41; 전문인력</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1C</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Nov 02</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">T&T-ERP</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-11-02 ~ 2026-12-31
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">36</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5237" class="subject">
+                                <span id="spanSubject">회계감사부문 AIS&#40;계리 전문 조직&#41; 신입 채용</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Oct 30</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">A&A-AIS</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-10-30 ~ 2026-12-31
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">35</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5234" class="subject">
+                                <span id="spanSubject">한국 딜로이트 그룹 회계감사부문 ESG 전문 컨설턴트 &#40;Senior 급&#41; 채용</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Oct 26</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">ASSURANCE-ESG</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-10-26 ~ 2026-12-04
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">34</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5227" class="subject">
+                                <span id="spanSubject">Deloitte Digital&Foundry 전문 컨설턴트 경력직</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1P</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Oct 19</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">Deloitte Digital&Foundry</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-10-17 ~ 2026-12-15
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            
+
+
+				    <tr>
+					    <td class="tdline1">
+                            <strong class="num">33</strong>
+                            <span class="sticker_none">지원</span>
+                            <span class="save_none">작성중</span>
+					    </td>
+					    <td class="tdline2">
+                            <a href="RecruitView.aspx?ridx=5224" class="subject">
+                                <span id="spanSubject">Digital Assurance SAP 컨설턴트 / 경영기획·관리회계 전문가 / 공인회계사</span>
+                            </a>
+						    <ul>
+							    <li><span id="spanOrgCode">KR1A</span></li>
+							    <li>Posted&nbsp;<span id="spanRegDate">Oct 12</span></li>
+						    </ul>
+					    </td>
+					    <td class="tdline3">
+						    <ul>
+							    <li><span id="spanWorkTeam">Digital Assurance</span></li>
+							    <li><span id="spanEmpType">0010</span></li>
+						    </ul>
+						    <div class="date">
+                                2026-10-09 ~ 2026-12-30
+                                
+                                
+						    </div>
+					    </td>
+				    </tr>
+
+	            </tbody></table>
+
+            
+            </div>
+            <!-- (e) 목록 -->
+
+            <!-- (s) 페이지 정보 등 -->
+            <div class="paging">
+                 <strong>1</strong>  <a href="javascript:__doPostBack('ctl00$MainContent$ccPaging','1')">2</a>  <a href="javascript:__doPostBack('ctl00$MainContent$ccPaging','2')">3</a> 
+            </div>
+            <!-- (e) 페이지 정보 등 -->
+        </div>
+    </div>
+</div>
+
+<script language="javascript" type="text/javascript">
+    $(function () {
+        // 이벤트 정의
+        gHtmlCreateKeydownEvent("txtKeyword", "btnSearch", false, false);
+
+        // 바인딩
+        gBindSpanTextFromComboText("ddlOrgCode", "spanOrgCode");
+        //gBindSpanTextFromComboText("ddlNotifyState", "spanNotifyState");
+        gBindSpanTextFromComboText("ddlEmpType", "spanEmpType");
+        gBindSpanTextFromComboText("ddlRecruitPart", "spanRecruitPart");
+        //gBindSpanTextFromComboText("ddlSupportYN", "spanSupportYN");
+
+//        gBindSpanTextFromLimitText("spanOrgCode", 16);
+        gBindSpanTextFromLimitText("spanSubject", 80);
+        gBindSpanTextFromLimitText("spanNotifyState", 10);
+        gBindSpanTextFromLimitText("spanEmpType", 10);
+        gBindSpanTextFromLimitText("spanWorkTeam", 15);
+        gBindSpanTextFromLimitText("spanRecruitPart", 18);
+        //gBindSpanTextFromLimitText("spanWorkArea", 10);
+        //gBindSpanTextFromLimitText("spanSupportYN", 10);
+
+        // 데이터 바인딩
+        BindService();
+
+        // 서비스 이벤트 정의
+        $("#ddlService").bind("change", function (e) {
+            // 서비스 상세 바인딩
+            BindServiceDtl($(this).val());
+        });
+
+        // 서비스 이벤트 정의
+        //$("#ddlServiceDtl").bind("change", function (e) {
+        //    $("#hidServiceDtl").val($(this).val());
+        //});
+    });
+
+    // 데이터 바인딩
+    function BindService() {
+        var service = $("#ddlService").val();
+        var serviceDtl = $("#hidServiceDtl").val();
+
+        // 서비스 상세
+        //BindServiceDtl(service);
+        //$("#ddlServiceDtl").val(serviceDtl);
+    }
+
+    // 서비스 상세 바인딩
+    function BindServiceDtl(service) {
+        var jsonData = eval($("#hidServiceDtlData").val());
+        var row;
+
+        $("#ddlServiceDtl").find("option").remove();
+        $("#ddlServiceDtl").append("<option value=''>Service Detail</option>");
+
+        if (service != "") {
+            for (var idx = 0; idx < jsonData.length; idx++) {
+                row = jsonData[idx];
+                if (row["Code"].substr(0, 2) == service) {
+                    $("#ddlServiceDtl").append("<option value='" + row["Code"] + "'>" + row["CodeText"] + "</option>");
+                }
+            }
+        }
+        $("#hidServiceDtl").val("");
+    }
+    
+</script>
+
+    </div>
+</div>
+<!------------------- //CONTENTS ------------------->
+
+<!------------------- FOOTER ------------------->
+<footer id="footer">
+	<div class="footer-wrap">
+		<address>&copy; 2017 - <span id="lblCurrentYear">2026</span>. See <a href="https://www2.deloitte.com/kr/ko/footerlinks1/legal.html" target="_blank">Terms of Use</a> for more information.
+            <a href="javascript:OpenPrivacy_Process()" class=""><strong>개인정보 처리방침</strong></a>
+            <a href="javascript:OpenPrivacyPopup('EmailRefuse')" class="">이메일무단 수집거부</a>
+        </address>
+		<p>
+            딜로이트는 영국의 민간 보증유한회사인 딜로이트 투쉬 토마츠(Deloitte Touche Tohmatsu Limited, DTTL) 및 회원사의 네트워크, 
+            그리고 관련 단체 등에 속한 하나 이상의 조직을 의미합니다. DTTL과 각각의 회원사들은 법적으로 독립된 별개의 법인입니다. 
+            DTTL(또한 “딜로이트 글로벌”이라 언급되는)은 고객에 대한 서비스 자체를 제공하지는 않습니다. 
+            DTTL과 각 회원사의 법적인 구조에 관한 보다 자세한 설명을 원하시면 <a href="https://www2.deloitte.com/kr/ko/footerlinks/about-deloitte-korea.html" target="_blank">www.deloitte.com/kr/about</a> 를 방문하여 주시기 바랍니다.
+        </p>
+        <p style="padding: 10px 0px 0px 0px;">
+             <a href="javascript:void(0);" onclick="GoToMobile();">모바일 버전으로 보기</a>
+        </p>
+	</div>
+</footer>
+</div>
+<!------------------- //FOOTER ------------------->
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+</form>
+<script language="javascript" type="text/javascript">
+	$(function () {
+		$("div[class='linemap_area']").css("display", "none");
+		$("div[class='title2']").css("display", "none");
+    });
+
+    function GoToMobile() {
+        let pcUrl = "https://joinm.deloitte.co.kr/?move_mobile_screen";
+        //let pcUrl = "https://joinmdev.deloitte.co.kr/?move_mobile_screen";
+        //let pcUrl = "https://localhost:44326/?screen=move_mobile_screen";
+        location.href = pcUrl;
+    }
+
+    function OpenPrivacy_Process() {
+          var width = "750";
+          var height = "700";
+       // window.open("/WiseRecruit2/Document/한국딜로이트그룹 개인정보처리방침.pdf");
+          // gWinOpenCenter("/WiseRecruit2/Document/한국딜로이트그룹_채용 홈페이지 개인정보처리방침_202102_ver2.0.pdf", "", width, height, false, false, false, true, false);
+        gWinOpenCenter("/WiseRecruit2/Document/한국딜로이트그룹_채용 홈페이지 개인정보처리방침_202401_v1.pdf", "", width, height, false, false, false, true, false);
+    }
+
+    function OpenPrivacyPopup(PrivacyType) {
+        var width = "";
+        var height = "";
+        switch (PrivacyType) {
+            case "Privacy_Manage":
+                width = 750;
+                height = 650;
+                break;
+            case "Privacy_Process":
+                width = 750;
+                height = 650;
+                break;
+            case "EmailRefuse":
+                width = 750;
+                height = 650;
+                break;
+        }
+
+        gWinOpenCenter("/DeloitteWeb/User/_PopPrivacyInfo.aspx?PrivacyType=" + PrivacyType, "", width, height, false, false, false, true, false);
+    }
+
+     //브라우저 버전체크
+    function BrowserCheck() {
+        var agent = navigator.userAgent.toLowerCase();
+        var word;
+        var version;
+        console.log(agent);
+        //IE사용일 경우 (11버전 이상부터 appName을 "Netscape"를 사용) 11버전에서 확실한 구분 위해서 2가지 조건 사용
+        if ((navigator.appName == 'Netscape' && navigator.userAgent.search('Trident') != -1) || (agent.indexOf("msie") != -1)) {
+
+            if (navigator.appName == "Microsoft Internet Explorer") {
+                word = "msie ";
+            }
+            else {
+                // IE 11 따로 체크
+                if (agent.search("trident") > -1) word = "trident/.*rv:";
+            }
+            //IE버전체크
+            var reg = new RegExp(word + "([0-9]{1,})(\\.{0,}[0-9]{0,1})");
+            if (reg.exec(agent) != null) {
+                version = RegExp.$1 + RegExp.$2;
+            }
+            if (version < 10) {
+                alert("브라우저 버전이 낮아 정상적인 진행이 되지 않을 수 있습니다. \nChrome이나 Edge를 사용해 주세요.");
+                return false;
+            }
+            else {
+                return true; 
+            }
+        }
+          //엣지사용할경우
+        else if (agent.indexOf('edg') !== -1) {
+            version = agent.match(/edg\/([0-9]+\.[0-9]+\.[0-9]+\.[0-9]+)/);
+            version = version ? parseInt(version[1], 10) : false;
+                
+            if (version < 90) {
+                alert("Your browser version is very old. \nPlease update your edge browser to the latest version.");
+                return false;
+            }
+            else { return true; }
+        }
+        //크롬사용할경우
+        else if (agent.indexOf("chrome") != -1) {
+            version = agent.match(/chrome\/([0-9]+)\./);
+            version = version ? parseInt(version[1], 10) : false;
+             
+            if (version < 90) {
+                alert("Your browser version is very old. \nPlease update your chrome browser to the latest version.");
+                return false;
+            }
+            else { return true; }
+        }
+
+      //safari
+        else if (agent.indexOf("safari") != -1) {
+            return true;
+        }
+        else if (agent.indexOf("iphone") != -1
+            || agent.indexOf("android") != -1
+        ) {
+            return true;
+        }
+
+    }
+</script>
+</body>
+</html>

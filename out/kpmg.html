@@ -1,0 +1,1477 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<script type="text/javascript" src="/js/common/jquery/jquery-1.7.2.min.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1" ></script>
+<script type="text/javascript" src="/js/common/jquery/jquery.validator-0.9.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1" ></script>
+<script type="text/javascript" src="/js/common/jquery/jquery.bgiframe-2.1.2.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1" ></script>
+<script type="text/javascript" src="/js/common/jquery/jquery-ui-1.8.21.custom.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1" ></script>
+
+<!--script type="text/javascript" src="/js/common/jquery/framework-2.2.2.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1" ></script-->
+<script type="text/javascript" src="/js/common/jquery/jquery.deserialize.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1" ></script>
+<script type="text/javascript" src="/js/common/jquery/jquery.blockUI.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1" ></script>
+<script type="text/javascript" src="/js/common/jquery/jNotify.jquery.min.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1" ></script>
+
+<script type="text/javascript" src="/js/common/jquery/common.js.jsp;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1" ></script>
+<script type="text/javascript" src="/js/common/jquery/common.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1" ></script>
+
+<script type="text/javascript" src="/js/common/jquery/jquery-default-settings.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1" ></script>
+<script type="text/javascript" src="/js/recruit/common.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1"></script>
+<script type="text/javascript" src="/js/recruit/lnb.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1"></script>
+<script type="text/javascript" src="/js/common/jquery/jsval_mentalse.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1"></script>
+
+<!-- <script type="text/javascript" src="/crosseditor/js/namo_scripteditor.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1"></script> -->
+<link rel="stylesheet" type="text/css" href="/css/swiper.min.css;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1">
+<link rel="stylesheet" type="text/css" href="/css/jquery.fullPage.css;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1">
+<link rel="stylesheet" type="text/css" href="/css/reset.css;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1">
+<link rel="stylesheet" type="text/css" href="/css/font.css;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1">
+<link rel="stylesheet" type="text/css" href="/css/animation.css;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1">
+<link rel="stylesheet" type="text/css" href="/css/style.css;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1">
+
+<link rel="stylesheet" type="text/css" href="/css/sub.css;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1">
+
+
+
+<script type="text/javascript" src="/js/candidate/jquery.easing.1.3.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1"></script>
+
+<script type="text/javascript" src="/js/jquery.fullPage.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1"></script>
+<script type="text/javascript" src="/js/swiper.min.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1"></script>
+<script type="text/javascript" src="/js/scripts.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1"></script>
+<script type="text/javascript" src="/js/candidate/common.js;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1"></script>
+
+
+ <script type="text/javascript">
+ 	jQuery(document).ready(function(){
+		/** 공통 프로세스 결과 처리 **/ 		
+		var msg = '';
+		fnMessageBox(msg);
+	});
+	
+	$.fn.exists = function(){
+	    return this.length > 0 ? this : false;
+	}
+	$.fn.moveTo = function(selector){
+        return this.each(function(){
+            var cl = $(this).clone();
+            $(cl).appendTo(selector);
+            $(this).remove();
+        });
+    };
+	
+	/*
+	========================================================================
+	# jQuery Ajax 처리..
+	========================================================================
+	*/
+			
+	$(document.body).ajaxStart(function(){
+			
+		}).ajaxComplete(function(event, xhr, options){
+			// AJAX 에러 체크...
+			if (xhr.getResponseHeader('AJAX_EXCEPTION')) {
+				//	var exceptionMessage = "";
+				var exception = $.parseJSON(xhr.responseText);
+				var innerhtml = "";
+				
+				if (jQuery.fn.dialog) {
+					
+					jQuery('body').append('<div id="exceptionDiv" style="display:none">' + exception + '</div>');
+
+					//var sMessage = "시스템 처리중 오류가 발생하였습니다..\n관리자에게 문의하세요.";
+					//jQuery('body').append('<div id="exceptionDiv" style="display:none">' + sMessage + '</div>');
+					
+					jQuery('#exceptionDiv').dialog({
+						bgiframe: true,
+						title: 'Exception 발생!!',
+						close: function(event, ui){
+							jQuery('#exceptionDiv').remove();
+						},
+						width: 600
+					});
+				}
+				else {
+					$.unblockUI();
+					alert("error:" + jQuery.trim(exception));
+				}
+				
+			}
+		}).ajaxError(function(e, jqxhr, settings, exception) {
+			
+		// 404 에러 처리...
+		//alert(jqxhr.status);
+		if (jqxhr.status == "404") {
+		}
+		
+		if (jqxhr.status == "500") {
+		}
+		unblockUI();
+	});
+		
+	/* 공통 툴바 fn 호출 */
+	$('.toolbarBtn').live('click',function(event){
+		event.preventDefault();
+		var btntype = $(this).attr('btntype');
+		var fnName = 'fn_toolbar_'+btntype;
+	 	(typeof(window[fnName]) == 'undefined')?alert("제공되지 않는 기능입니다."):window[fnName]();
+	});
+	
+	/* 회사 변경 */
+	$('#chg_company_id').live('change',function(){		
+		location.href = '/hr/rec/recruit/common/controller/manager/ManagerCommon010WebController/setCompany.hr;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1?chg_company_id=' + $(this).val();
+	});
+	/**
+	 * 공통 메세지 처리
+	 * @param {Object} message
+	 */
+	function fnMessageBox(message){
+		var msgbox = ''; 
+		if (message != '') {
+			if (message == 'insert') {
+				msgbox = '등록되었습니다.';
+			}else if (message == 'update') {
+				msgbox = '저장되었습니다.';
+			}else if (message == 'delete') {
+				msgbox = '삭제되었습니다.';
+			}else if (message == 'fail') {
+				msgbox = '처리에 실패 하였습니다.';
+			}
+			jNotify(msgbox, {
+				autoHide: true, // added in v2.0
+				clickOverlay: false, // added in v2.0
+				MinWidth: 250,
+				TimeShown: 800,
+				ShowTimeEffect: 200,
+				HideTimeEffect: 200,
+				LongTrip: 20,
+				HorizontalPosition: 'right',
+				VerticalPosition: 'top',
+				ShowOverlay: true,
+				ColorOverlay: '#000',
+				OpacityOverlay: 0.3,
+				onClosed: function(){ // added in v2.0
+				},
+				onCompleted: function(){ // added in v2.0
+				}
+			});
+		}
+	}
+	/** 
+	 * 툴바 위치 변경이 필요한 화면의 경우 포지션을 이동시킨다.
+	 * @param {Object} toolbar_pos
+	 */
+	function toolbar_pos_chg(toolbar_pos){
+		if(toolbar_pos != '' && $('#'+toolbar_pos).exists()){
+			// 대상 toolbar area가 존재할 경우에만 툴바를 이동시킨다.
+			$('.toolbarBtn').moveTo($('#'+toolbar_pos));
+		}else{
+			alert("툴바를 이동시킬 object가 존재하지 않습니다.");
+		}
+	};
+	/** 폼 서브밋을 위한 공통 함수
+	 * @param {Object} tgtId
+	 * @param {Object} tgtUrl
+	 * @param {Object} tgtParam 형식 : param1=value1&param2=value2&param3=value3...
+	 */
+	function fnformSubmit(tgtId,tgtUrl,tgtParam){
+		if($('#'+tgtId).exists()){
+			var fullUrl = tgtUrl + '?' + tgtParam;
+			$('#'+tgtId).attr('action',fullUrl)
+			
+			$('#'+tgtId).submit();
+		}else{
+			alert('처리할 폼이 없습니다.');
+			return false;			
+		}
+	}
+	/**
+	 * blockUI 실행
+	 */
+	function blockUI(){
+		$.blockUI({
+			css: {
+				border: 'none',
+				padding: '15px',
+				backgroundColor: '#000',
+				'-webkit-border-radius': '10px',
+				'-moz-border-radius': '10px',
+				opacity: .5,
+				color: '#fff'
+			}
+		});
+	}
+	/**
+	 * unblockUI 실행
+	 */
+	function unblockUI(){
+		$.unblockUI();
+	}
+	/**
+	 * 입력된 최대 글자수를 제한 합니다.
+	 *  <textarea class="inputtext" onkeyup="checkMaxByte(this);" maxbyte="100" >
+	 *	<textarea class="inputtext" onkeyup="checkMaxByte(this,100);" >
+	 * <textarea class="inputtext" onkeyup="checkMaxByte(this,100,'currentInputSpan','maxInputSpan');" >
+	 */
+	function checkMaxByte(formObj, maximun, currentByteId, maxByteId) {
+		var maxByte;
+		if (!maximun) {
+			maxByte = formObj.maxbyte || formObj.getAttribute("maxbyte");
+		} else {
+			maxByte = maximun;
+		}
+		if (maxByte) {
+			var currentByte = calculate_msglen(formObj.value);
+			if (currentByte > maxByte) {
+	     	 	alert("최대 " + maxByte + "byte이므로 초과된 글자수는 자동으로 삭제됩니다.");
+				formObj.value = assert_msglen(formObj.value, maxByte);
+			}
+	
+			if(currentByteId){
+				currentByte = calculate_msglen(formObj.value);
+				jQuery("#"+currentByteId).html(currentByte);
+			}
+	
+			if(maxByteId){
+				jQuery("#"+maxByteId).html(maxByte);
+			}
+	
+		}
+	}
+	
+	/**
+	 * 바이트수 계산
+	 * 자소서 바이트수 계산
+	 */
+	function calculate_msglen(message) {
+		var nbytes = 0;		
+		
+		for (i = 0; i < message.length; i++) {
+			var ch = message.charAt(i);
+			var code = message.charCodeAt(i);
+			var chUpper = message.substr(i,1).toUpperCase();
+			
+			if (escape(ch).length > 4) {
+				if ( (chUpper < "A" || chUpper > "Z") && ((code > 255) || (code < 0)) ){
+		        	nbytes += 3;
+				}else{
+					nbytes += 1;					
+				}
+			} else {
+				if (ch == /(\r\n|\n|\n\n)/gi) {
+					if (message.charAt(i - 1) != "\r") {
+						nbytes += 4;
+					}
+				} else {
+					if (ch == "<" || ch == ">") {
+						nbytes += 4;			        
+					} else {
+						nbytes += 1;
+					}
+				}
+			}
+		}
+		return nbytes;
+	}
+	
+	/**
+	 * 문자열을 특정 byte만큼 자른다.
+	 */
+	function assert_msglen(message, maximum) {
+		var inc = 0;
+		var nbytes = 0;
+		var msg = "";
+		var msglen = message.length;
+		for (i = 0; i < msglen; i++) {
+			var ch = message.charAt(i);
+			var code = message.charCodeAt(i);
+			var chUpper = message.substr(i,1).toUpperCase();
+			
+			if (escape(ch).length > 4) {
+				if ( (chUpper < "A" || chUpper > "Z") && ((code > 255) || (code < 0)) ){
+					inc = 3;
+				}else{
+					inc = 2;					
+				}
+			} else {
+				if (ch == /(\r\n|\n|\n\n)/gi) {
+					if (message.charAt(i - 1) != "\r") {
+						inc = 2;
+					}
+				} else {
+					if (ch == "<" || ch == ">") {
+						inc = 4;
+					} else {
+						inc = 2;
+					}
+				}
+			}
+			if ((nbytes + inc) > maximum) {
+				break;
+			}
+			nbytes += inc;
+			msg += ch;
+		}
+		//textlimit.innerText = nbytes;
+		return msg;
+	}
+	
+	/**
+	 * benitware와 제공되는 ajax call 함수
+	 * jQuery를 이용한다. 
+	 */
+	function XHR(url, data, successCallback, blockElementSelector ,localStartFunc , localEndFunc){
+		
+		var xhrObj = jQuery.ajax({	
+			url : url,
+			type : "POST",
+			dataType : "html",
+			data : data,				
+			success	: function (data, textStatus) {							
+				
+				if(xhrObj.getResponseHeader('AJAX_EXCEPTION')){
+					_defaultErrorCallback(data);				
+				}else{
+					
+					var returnObj;
+					try{
+						returnObj = eval('(' + data + ')');
+					}catch(ex){
+						// TODO 
+					}
+					if( typeof(returnObj) == 'object' ){
+						if(successCallback){ 
+						
+							successCallback(returnObj);
+						}						
+					}else{
+						if(successCallback){
+						
+							successCallback(data);
+						}				
+					}
+				}
+			},
+			beforeSend : function(client){ // 로컬 이벤트 , 시작
+				client.setRequestHeader("AJAX_REQUEST_HEADER", "AJAX_REQUEST_HEADER");
+		
+				if(blockElementSelector){				
+					jQuery(blockElementSelector).block();				
+				}
+				
+				if(localStartFunc){
+					localStartFunc(client);
+				}
+			},
+			complete : function(){ // 로컬 이벤트 , 끝
+				
+				if(blockElementSelector){
+					jQuery(blockElementSelector).unblock();			
+				}			
+				
+				if(localEndFunc){
+					localEndFunc();
+				}				
+			},
+			error : function (XMLHttpRequest, textStatus, errorThrown) {
+				var errmsg = XMLHttpRequest.responseText;
+				_defaultErrorCallback(errmsg, textStatus, errorThrown, XMLHttpRequest.status);
+			}
+		});
+	}
+	
+	/**
+	 * 기본 exception 처리 함수
+	 */
+	function _defaultErrorCallback(data, textStatus, errorThrown, status){
+		
+		/*
+		 * status 가 0 인경우 ajax request중에 로딩을 중단하는 경우 에 발생.
+		 * 따라서 에러메시지 보이지 않음
+		 */
+		if(status != null && status == 0){
+			return;
+		}else if(status == '401'){
+			_defaultSessionExpiredCallback();
+		}else{
+			if(jQuery.fn.dialog){
+				jQuery('body').append('<div id="exceptionDiv" style="display:none">'+data+'</div>');
+				//var sMessage = "시스템 처리중 오류가 발생하였습니다..\n관리자에게 문의하세요.";
+				//jQuery('body').append('<div id="exceptionDiv" style="display:none">' + sMessage + '</div>');
+				jQuery('#exceptionDiv').dialog({
+					bgiframe: true
+					, title: 'Exception 발생!!'
+					, close: function(event, ui){
+						jQuery('#exceptionDiv').remove();
+					}
+					, width: 600
+				});
+				unblockUI();
+			}else{
+				alert(jQuery.trim(data));
+			}
+		}
+	}
+	 
+	function _defaultSessionExpiredCallback(returnObj){
+		alert('세션이 종료되었습니다. 다시 로그인 해주시기 바랍니다.');
+		location.href='/hr/rec/recruit/jobapp/controller/candidate/JobApp100WebController/init.hr';
+	}
+</script>
+<div class="growlUI" style="display: none;" id="msgbox"></div><script type="text/javascript">
+
+var g_spop_guide = "spop_guide_";
+var g_giude_img  = "giude_img_";
+var spop_guide = ""; 
+var giude_img  = "";
+ 
+function guideBtn(idx){
+	spop_guide = g_spop_guide + idx; 
+	
+	$('.web_dimm').show();
+	$('body').append( '<div class="guide_con"></div>');
+	
+	var now = $(window).scrollTop();
+	if ( $(window).width() >= 751 ){ 
+		//$('#' + spop_guide).css('top',now+200+'px');
+	}else{
+		$('#' + spop_guide).css('top',now+50+'px');
+		$('#' + spop_guide).append('<a href="javascript:void(0);" onClick=guideClose(); class="guide_close" title="가이드팝업 닫기버튼"><img src="/images/guide/guide_close.png" /></a>');
+	}
+	
+	guideImg(idx);
+	
+	$('#' + spop_guide).show();
+}
+
+function guideImg(idx){
+	giude_img = g_giude_img + idx; 
+	
+	var guideImg = $('#' + giude_img).attr('src');
+	
+	if ( $(window).width() >= 751 ){
+		$('#' + giude_img).attr('src', guideImg.replace("/guide/m_guide", "/guide/guide"));
+	}else{
+		$('#' + giude_img).attr('src', guideImg.replace("/guide/guide", "/guide/m_guide"));
+	}
+
+	$(window).resize(function(){
+		if ( $(window).width() >= 751 ){
+			$('#' + giude_img).attr('src', guideImg.replace("/guide/m_guide", "/guide/guide"));
+		}else{
+			$('#' + giude_img).attr('src', guideImg.replace("/guide/guide", "/guide/m_guide"));
+		}
+	});
+}
+	
+$(window).resize(function(){
+	$('.guide_close').remove();
+	$('#' + spop_guide).append('<a href="javascript:void(0);" onClick=guideClose(); class="guide_close" title="가이드팝업 닫기버튼"><img src="/images/guide/guide_close.png" /></a>');
+});
+
+function guideClose(){
+	$('.guide_con').remove();
+	$('.guide_close').remove();
+	$('.web_dimm').hide();
+	$('#' + spop_guide).hide();
+
+	return false; 
+}
+
+</script>
+
+<div id="spop_guide_1" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">본인인증 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_1" src="/images/guide/guide_img1.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">본인인증</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 입사지원 시 휴대폰 또는 아이핀 인증이 필수 입니다.</li>
+				<li><span class="star">*</span> 단, 미인증 외국인의 경우 하단의 미인증 외국인 정보를 입력 후 지원 하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_2" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">개인정보 입력 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_2" src="/images/guide/guide_img2.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">개인정보 입력</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 채용 공고와 개인정보를 입력 후 지원 하시면 됩니다.</li>
+				<li><span class="star">*</span> 이메일 :반드시 수신 가능한 E-mail 주소로 정확하게 입력합니다. 입력한 E-mail 주소 및 해당 메일 계정의 수신 용량이 여유있는지 확인 바라며, E-mail 주소 오기재로 인한 안내/확인 메일 및 전형결과 등 메일 미수신으로 인한 불이익이 발생하지 않도록 유의하시기 바랍니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_3" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">모집분야 선택 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_3" src="/images/guide/guide_img3.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">모집분야 선택</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 지원분야 및 희망업무는 필수 입력사항이며 동일 희망업무 중복선택은 불가합니다.</li>				
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_4" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">필수 인적사항 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_4" src="/images/guide/guide_img4.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">필수 인적사항</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 영문성명은 성(Kim), 이름(Sam Jong)으로 나누어 작성해 주십시오</li>
+				<li><span class="star">*</span> 해외에 거주 중일 경우 현주소를 ‘해외주소 직접입력’으로 선택하여 주십시오.</li>
+				<li><span class="star">*</span> 증명사진의 경우 이미지의 사이즈는 126x165pixels, 용량은 80KB이하, 형식은 jpg, gif만 가능합니다.</li>
+				<li><font color="red"><span class="star">*</span> Step 2 (개인정보입력) 단계에서 반영된 성별 값이 Step 4 (기본입력 사항) 단계에서 표시됩니다. 수정필요시 Step 2로 이동하여 반영해 주십시오.</font></li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_5" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">신체사항 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_5" src="/images/guide/guide_img5.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">신체사항</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 키, 체중, 시력은 소숫점 1자리까지 입력 가능합니다. </li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_6" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">신상정보 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_6" src="/images/guide/guide_img6.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">신상정보</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 보훈여부는 해당하는 지원자만 입력하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_7" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">병역사항 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_7" src="/images/guide/guide_img7.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">병역사항</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 군경력이 없는 여성 지원자의 경우에는 ‘면제’로 선택 후, 면제사유에 '여성'으로 기재하여 주십시오.</li>
+				<li><span class="star">*</span> 제대구분 : 정상적으로 전역한 현역의 경우 만기제대를, 보충역의 경우 소집해제를 선택합니다.</li>
+				<li><span class="star">*</span> 복무기간 : 전역예정자인 경우 복무기간은 만기일(전역예정일)에 준해서 기재합니다.</li>
+				
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_8" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">학력사항 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_8" src="/images/guide/guide_img8.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">학력사항</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 학력사항 미기재 혹은 오기재로 인한 불이익이 발생하지 않도록 반드시 "작성가이드" 확인 후 정확히 기재하여 주십시오.</li>
+				<li><span class="star">*</span> 학점 : 먼저 만점학점[ex)4.5 / 4.3 / 4.0 등]을 선택하고, 평점은 전체 평균평점(재학중인자는 최종학기까지의 평균평점)을 소숫점 둘째자리까지 정확하게 입력합니다.[ex)3.23</li>
+				<li><span class="star">*</span> 해외대학 출신인 경우 학점은 4.5/4.3/4.0 만점으로 환산하여 입력해 주십시오.</li>
+				<li><span class="star">*</span> 졸업구분 : 졸업/졸업예정/수료/중퇴/휴학 중 선택하고, 졸업일이 많이 남은 재학생은 대략적인 졸업예정일을 기재 후 졸업구분은 "졸업예정"으로 선택해 주십시오.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_9" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">가족사항 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_9" src="/images/guide/guide_img9.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">가족사항</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 가족사항 정보를 입력하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_10" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">고등학교 생활기록부 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_10" src="/images/guide/guide_img10.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">고등학교 생활기록부</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 고등학교 재학기간의 전체 결석일수, 지각/조퇴 일수를 합산하여 입력하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_11" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">논문&middot;저술활동 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_11" src="/images/guide/guide_img11.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">논문&middot;저술활동</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 석사/박사학위 취득 및 연구활동을 통한 논문(저서) 제목과 발행처(등재기관)를 정확히 입력합니다.</li>
+				<li><span class="star">*</span> 논문(저서)내용 입력 시 불필요한 줄바꿈을 자제해 주시기 바랍니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_12" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">공인외국어시험 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_12" src="/images/guide/guide_img12.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">공인외국어시험</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 공인외국어점수를 기입한 경우 추후 이를 증빙할 수 있는 서류를 제출하셔야 합니다.</li>
+				<li><span class="star">*</span> 등급제 시험 중 점수가 포함된 경우는 등급과 점수를 모두 표기하셔야 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_13" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">자격증 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_13" src="/images/guide/guide_img13.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">자격증</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 자격증명은 "검색"버튼으로 입력합니다. 자격증 취득 증빙이 가능한 경우에만 입력하여야 합니다.</li>
+				<li><span class="star">*</span> 자격증 검색 시 자격증이 조회되지 않을 경우 검색창 하단에 자격증명과 발급기관을 직접 입력하시면 됩니다.</li>
+				<li><span class="star">*</span> 다수의 자격증 소지자는 지원분야와 유관한 자격증/면허정보를 우선 기재합니다. 자격증 등급이 있는 경우 등급에 따른 자격증을 선택하고 반드시 취득일을 기입합니다. </li>
+				<li><span class="star">*</span> 자격증을 기입한 경우 추후 이를 증빙할 수 있는 서류를 제출하셔야 합니다.</li>
+				<li><span class="star">*</span> 등록일은 취득일자 이후로 선택하여 주십시오.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_14" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">업무활용능력 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_14" src="/images/guide/guide_img14.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">업무활용능력</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 업무에 활용 가능한 사항을 입력하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_15" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">근무 경력 사항 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_15" src="/images/guide/guide_img15.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">근무 경력 사항</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 시간상으로 최근 근무한 회사부터 입력해 주시기 바라며, 아르바이트나 행정조교 등의 경력은 입력하지 마십시오.</li>
+				<li><span class="star">*</span> 경력사항을 입력한 경우 추후 이를 증빙할 수 있는 서류를 제출하셔야 합니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_16" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">근무 경력 기술서 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_16" src="/images/guide/guide_img16.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">근무 경력 기술서</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 근무 경력에 대한 내용을 입력하시면 됩니다.</li>
+				<li><span class="star">*</span> 내용 입력 시 불필요한 줄바꿈을 자제해 주시기 바랍니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_17" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">수행프로젝트 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_17" src="/images/guide/guide_img17.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">수행프로젝트</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 참여도 입력 시 자신의 프로젝트 참여 비율 또는 비중을 입력하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_18" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">해외 경험 사항 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_18" src="/images/guide/guide_img18.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">해외 경험 사항</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 해외 경험사항에 대해 입력 하시기 바랍니다.</li>
+				<li><span class="star">*</span> 해외경험내용은 간단히 기술하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_19" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">교육이수사항 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_19" src="/images/guide/guide_img19.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">교육이수사항</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 직무관련 교육사항을 입력합니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_20" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">공학인증이수 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_20" src="/images/guide/guide_img20.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">공학인증이수</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 공학인증이수 여부를 입력하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_21" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">기술교육원 수료현황 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_21" src="/images/guide/guide_img21.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">기술교육원 수료현황 </span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 기술교육원 수료 정보를 입력하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_22" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">사법시험 / 연수원 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_22" src="/images/guide/guide_img22.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">사법시험 / 연수원</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 사법시험 / 연수원에 대한 정보를 입력하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_23" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">실무수습관련사항 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_23" src="/images/guide/guide_img23.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">실무수습관련사항</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 실무수습관련 정보를 입력하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_24" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">학업 외 경험사항 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_24" src="/images/guide/guide_img24.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">학업 외 경험사항</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 학업 외 경험사항에 대해 입력 하시기 바랍니다.</li>
+				<li><span class="star">*</span> 주요활동내용은 간단히 기술하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_25" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">수상경력 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_25" src="/images/guide/guide_img25.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">수상경력</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 각종 공모전 또는 국가나 기관으로부터 수상한 내역을 입력하시기 바랍니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_26" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">추천인 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_26" src="/images/guide/guide_img26.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">추천인</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 추천인이 있을 경우 해당 내용을 입력하시면 됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_27" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">면담아이디 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_27" src="/images/guide/guide_img27.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">면담아이디</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 캠퍼스 리쿠르팅에서 부여받은 면담아이디가 있는 경우에만 해당됩니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_28" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">첨부파일 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_28" src="/images/guide/guide_img28.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">첨부파일</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 첨부파일의 용량은 1MB까지 업로드 가능합니다.</li>
+				<li><span class="star">*</span> 파일형식은 zip, doc, ppt, pptx, jpg, gif만 업로드 가능합니다.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_29" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">자기소개서 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_29" src="/images/guide/guide_img29.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">자기소개서</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 자기소개서의 각 항목은 공백을 포함하여 글자제한이 있으니 유의하여 작성해 주시기 바랍니다.</li>
+				<li><span class="star">*</span> 내용 입력 시 불필요한 줄바꿈을 자제해 주시기 바랍니다.</li>
+				<li><span class="star">*</span> 별도로 작성해둔 자기소개서를 워드나 한글 프로그램에서 "복사"하여 "붙여넣기"를 할 경우 지원서 등록의 에러요인이 될 수 있으니 자기소개서는 직접 입력해 주시기 바랍니다. </li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_30" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">지원서제출 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_30" src="/images/guide/guide_img30.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">지원서제출</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 필수 입력사항을 미 기재시 최종제출이 불가능 합니다.</li>
+				<li><span class="star">*</span> "최종제출하기"버튼을 클릭할 경우 수정이 불가능합니다</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_31" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">CPA 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_31" src="/images/guide/guide_img31.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">CPA</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 작성일 기준 합격/불합격 여부를 선택하여 주십시오.</li>
+				<li><span class="star">*</span> 응시번호는 숫자로만 입력해 주십시오.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_32" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">징계사항 확인 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_32" src="/images/guide/guide_img32.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">징계사항 확인</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> ‘주의’, ‘경고’를 비롯한 모든 징계사항을 포함하여 선택해 주십시오.</li>
+				<li><span class="star">*</span> 한국공인회계사일 경우 한국공인회계사회 징계 내역을 포함하여 확인해 주십시오.</li>
+				<li><span class="star">*</span> YES로 답한 경우 징계 내역을 구체적으로 기술해 주십시오.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+
+<div id="spop_guide_37" class="spop_guide" style="display:none;">
+	<h3 class="sg_tit">공인회계사 시험 작성가이드</h3>
+	<div class="guide_inner">
+		<div class="giude_img"><img id="giude_img_37" src="/images/guide/guide_img37.png" alt="" /></div>
+		<div class="guide_ex">
+			<span class="tit">공인회계사 시험 작성가이드</span>
+			<ul class="guide_txts">
+				<li><span class="star">*</span> 기합격자는 금융감독원 공인회계사 시험 홈페이지(http://cpa.fss.or.kr)를 통해 출력한 합격사실확인서의 합격연도와 발급번호를 확인하여 작성하여 주십시오.</li>
+				<li><span class="star">*</span> 2차 응시자는 올해 응시하는 시험 과목수를 선택하여 주십시오. (ex.동차생의 경우 6과목을 선택, 1유예생은 1과목을 선택)</li>
+				<li><span class="star">*</span> 2차 응시자는 응시번호를 000-0000 양식에 맞추어 작성하여 주십시오.</li>
+			</ul>
+		</div>
+	</div>
+	<div class="btn_wrap">
+		<a href="javascript:void(0);" class="btn_style01" onClick="guideClose();">확인</a>
+	</div>
+</div>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="ko" lang="ko">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<!-- 모바일, 반응형웹에서는 필요 -->
+		<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
+		<meta property="og:image" content="/kpmg_thumbnail.png">	
+			
+		<title>KPMG careers</title>
+		
+		<!-- 파비콘 -->
+		<link rel="shortcut icon" href="/favicon.ico">
+		<link rel="shortcut icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+		<link rel="shortcut icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+		<link rel="shortcut icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+		<link rel="apple-touch-icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+		<link rel="apple-touch-icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+		<link rel="apple-touch-icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
+		
+		<!-- 달력 플러그인(datepicker) -->
+		<link rel="stylesheet" type="text/css" href="/css/jquery-ui.css;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1">
+		
+		<!--[if lt IE 9]> <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script> <![endif]-->
+		<!--[if lt IE 9]> <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
+		<!--[if IE 8]> <link rel='stylesheet' href='ie8.css' type=text/css><![endif]-->
+		
+		<!-- 오른쪽키 막기   -->
+		<script language="JavaScript">
+			document.oncontextmenu = function(){return false;}
+		</script>
+	
+	</head>
+	
+	<body id="mBody">
+		
+		<div class="web_dimm"></div>
+
+		<div id="wrap" class="wrap main">
+			
+			<header id="header" class="sub_header clear">
+				<div class="wsize03">
+					<div class="logo_wrap">
+						<a href="/">
+							<h1 class="logo left">KMPG</h1>
+							<span class="careers">careers</span>
+						</a>
+					</div>
+					<ul class="gnb sub_gnb">
+						<li><a href="/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/init.hr">RECRUIT</a></li>
+						<li><a href="/hr/rec/recruit/recruitsys/controller/candidate/RecruitSys230WebController/init.hr">NOTICE</a></li>
+						<li><a href="/hr/rec/recruit/recruitsys/controller/candidate/RecruitSys270WebController/init.hr">FAQ</a></li>
+						<li>
+							<a href="/hr/rec/recruit/jobapp/controller/candidate/JobApp100WebController/init.hr">나의 채용</a>
+							<ul class="gnb_depth2">
+								<li><a href="/hr/rec/recruit/jobapp/controller/candidate/JobApp100WebController/init.hr">나의 지원현황</a></li>
+								<li><a href="/hr/rec/recruit/itvscr/controller/candidate/ItvScr110WebController/selectMyIntv.hr">면접 확인서 출력</a></li>
+							</ul>						
+						</li>
+					</ul>
+				</div>
+				
+				
+							</header>
+			<!-- // header -->
+			
+<script type="text/javascript">
+var gnb = 1;
+var lnb = 1;
+var thdept = 1;
+
+$(document).ready(function(){
+	// 초기화
+	init();
+
+	// 탭 이동
+	$('.rec_list > li').bind('click', function(event){
+		$('.rec_list > li').removeClass('on');
+		$(this).addClass('on');
+
+		$('#tab_receive_div_cd').val((this.id).split("_")[2]);
+		goPage(1);
+
+	});
+
+});
+
+// 초기화
+function init(){
+	// 탭 초기화
+	var tabTail = "";
+	
+	if(tabTail != ""){
+		var tabid = "#btn_tab_" + tabTail;
+		$('.rec_list > li').removeClass('on');
+		$(tabid).addClass('on');	
+	}
+	
+	// 조회
+	goPage($('#currentpage').val());
+}
+
+// 검색
+function goPage(page){
+	var url = '/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/search.hr;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1';
+	if(page){
+		$('#currentpage').val(page);
+		$('#sortType').val($("#selectBox").children("option:selected").val());
+	}
+	var param = jQuery('#listForm').serialize();
+	XHR(url, param, function(data){
+		$('#list_jobopen_data').html(data);
+	});
+}
+
+//공고 이동
+function goRecruitPage(jobopen_id, receive_div){
+	
+	$('#jobopen_id').val(jobopen_id);
+	$('#receive_div_cd').val(receive_div);
+	
+	$('#listForm').attr('action','/hr/rec/recruit/jobapp/controller/candidate/JobApp010WebController/init.hr;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1');
+	$('#listForm').submit();
+}
+
+// 상세 페이지 이동
+function goDetailPage(jobopen_id, receive_div){
+	//alert("준비중 입니다.");
+	//return;
+	$('#jobopen_id').val(jobopen_id);
+	$('#receive_div_cd').val(receive_div);
+	
+	$('#listForm').attr('action','/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/DetailInit.hr;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1');
+	$('#listForm').submit();
+}
+</script>
+
+<div id="container" class="sub" style="padding-bottom: 0px;">
+<div class="sub_common">
+	<div class="sub_visual">
+		<ul class="sv_imgs">
+			<li>
+				<!--<h2 class="sub_visual_txt"><span class="sub_visual_menu">RECRUIT</span>삼정 KPMG에서 함께 성장할 인재를 찾습니다</h2>-->
+				<div class="sub_visual_bg"></div>
+			</li>
+			<li>
+				<!--<h2 class="sub_visual_txt"><span class="sub_visual_menu">NOTICE</span>삼정 KPMG에서 함께 성장할 인재를 찾습니다</h2>-->
+				<div class="sub_visual_bg"></div>
+			</li>
+			<li>
+				<!--<h2 class="sub_visual_txt"><span class="sub_visual_menu">FAQ</span>삼정 KPMG에서 함께 성장할 인재를 찾습니다!!</h2>-->
+				<div class="sub_visual_bg"></div>
+			</li>
+			<li>
+				<!--<h2 class="sub_visual_txt"><span class="sub_visual_menu">나의 채용</span>삼정 KPMG에서 함께 성장할 인재를 찾습니다!!</h2>-->
+				<div class="sub_visual_bg"></div>
+			</li>
+		</ul>
+	</div>
+	
+	<div class="sub_navi">
+		<div class="inner">
+			<ul class="navi_wrap">
+				<li class="home">
+					<a href="/hr/rec/recruit/main/controller/candidate/MainRecruitWebController/init.hr;jsessionid=0E0A1DCDCC38E60EF29C915781264B80.ecareers1" alt="메인 이동" /><img src="/images/sub/nav_home.png" alt="" /></a>
+				</li>
+				<li>
+					<a href="javascript:void(0)"></a>
+					<ul class="navi_box"></ul>
+				</li>
+				<li class="last" style="display:none;">
+					<a href="javascript:void(0)"></a>
+					<ul class="navi_box"></ul>
+				</li>
+				<!--<li class="last">
+					<a href="javascript:void(0)">3뎁스 메뉴</a>  // 170328 수정
+					<ul class="navi_box"></ul>
+				</li> -->
+			</ul>
+			<!-- 2021-02-23 삭제 예정  <p class="now_recruit">진행중인 채용<span id="subTotalCount">0</span>건</p> -->
+		</div>
+	</div>
+</div>
+	<!-- // sub_common -->
+	<script type="text/javascript">
+	// sub navi
+	var gnb,lnb,thdept,
+		tmenu = $('.sub_gnb > li').length;
+	
+		// navi 1depth
+		for ( var i = 0; i < tmenu; i++){
+			var depth = $('.sub_gnb > li').eq(i).find('a').html(),
+				depthSrc = $('.sub_gnb > li').eq(i).find('a').attr('href');
+			
+			$('.navi_wrap > li').eq(1).find('ul.navi_box').append('<li><a href="javascript:void(0)">'+depth+'</a></li>');
+			$('.navi_wrap > li').eq(1).find('ul.navi_box > li').eq(i).find('a').attr('href',depthSrc);
+		}
+		var depth1 = $('.navi_box li').eq(gnb-1).find('a').text();
+		$('.navi_wrap > li').eq(1).find('>a').text(depth1)
+
+		// navi 2depth
+		var depth2_list = $('.sub_gnb > li').eq(gnb-1).find('.gnb_depth2').html();
+		if( depth2_list ) {
+			$('.navi_wrap > li').eq(2).show();			$('.navi_wrap > li').eq(2).find('.navi_box').html(depth2_list);
+			var depth2 = $('.navi_wrap > li').eq(2).find('.navi_box > li').eq(lnb-1).find('>a').text(); // 170328 수정
+			$('.navi_wrap > li').eq(2).find('> a').text(depth2);
+		}
+/*
+		// navi 3depth
+		if ( thdept == 0 ){
+			$('.navi_wrap > li.last').hide();
+			// 마지막 글자 bold
+			$('.navi_wrap > li').eq(2).find('>a').addClass('on');
+			$('.m_navi_tit > h3').text($('.navi_wrap > li').eq(2).find('>a').text());// 170328 수정
+		}else if(!thdept == 0){
+			// 마지막 글자 bold
+			$('.navi_wrap > li').eq(3).find('>a').addClass('on');
+			$('.m_navi_tit > h3').text($('.navi_wrap > li').eq(2).find('>a').text()); 
+			var depth2 = $('.navi_wrap > li').eq(2).find('.navi_box > li').eq(lnb-1),
+				three_depth = $('.top_menu > li').eq(gnb-1).find('.sub_menu > li').eq(lnb-1).find('.three_depth').html();
+			$('.navi_wrap > li.last > a').text( depth2.find('.three_depth li').eq(thdept-1).find('> a').text() ) 
+			$('.navi_wrap > li.last').find('ul.navi_box').html(three_depth);
+		}
+ */
+		$('.navi_wrap > li:not(.home) > a').on('click', function(){
+			if ( !$(this).parent().hasClass('on')){
+				$('.navi_wrap > li').removeClass('on');
+				$(this).parent().addClass('on');
+				$('.navi_wrap > li').find('ul.navi_box').slideUp(300);
+				$(this).parent().find('ul.navi_box').slideDown(300);
+			}else{
+				$(this).parent().removeClass('on');
+				$('.navi_wrap > li').find('ul.navi_box').slideUp(300);
+			}
+			return false; 
+		});
+
+		$('.navi_wrap ul.navi_box').on('mouseleave', function(){
+			$('.navi_wrap > li').removeClass('on');
+			$('.navi_wrap > li').find('ul.navi_box').slideUp(300);
+			return false; 
+		});
+
+		// sub_visual img resize
+		
+		$('.sv_imgs > li').eq(gnb-1).show();
+		
+</script><form name="listForm"  id="listForm" method="post" action="">
+	
+		<input type="hidden" name="maxresults"         id="maxresults"         value="9"/>					<!-- 한화면에 보여질 데이타 갯수 -->
+		<input type="hidden" name="maxlinks"           id="maxlinks"           value="10"/>					<!-- PageNumber의 갯수 -->
+		<input type="hidden" name="currentpage"        id="currentpage"        value="1"/>		<!-- 현재 페이지 -->
+		<input type="hidden" name="tab_receive_div_cd" id="tab_receive_div_cd" value=""/>	<!-- 탭 공고구분코드 -->
+		<input type="hidden" name="receive_div_cd"     id="receive_div_cd"     value=""/>					<!-- 공고구분코드 -->
+		<input type="hidden" name="jobopen_id"         id="jobopen_id"/>	  								<!-- 공고코드 -->
+		<input type="hidden" name="sortType"           id="sortType"           value="" />
+				
+		<div class="recruit_wrap">
+			<div class="rec_top">
+				<ul class="rec_list">
+					<li id="btn_tab_A" class="on" ><a href="javascript:void(0);">전체</a></li>
+					<!-- <li id="btn_tab_G" ><a href="javascript:void(0);">그룹</a></li> -->
+					<li id="btn_tab_N" ><a href="javascript:void(0);">신입</a></li>
+					<li id="btn_tab_E" ><a href="javascript:void(0);">경력</a></li>
+					<li id="btn_tab_O" ><a href="javascript:void(0);">공채</a></li>
+					<!-- <li id="btn_tab_T" ><a href="javascript:void(0);">기간제</a></li>
+					<li id="btn_tab_I" ><a href="javascript:void(0);">상시</a></li> -->
+				</ul>
+				<div class="select_box">
+					<div class="inner">
+						<label class="sel_txt" for="sel_field_job" >전체<i></i></label>
+						<select name="sel_field_job" id="sel_field_job" title="채용공고 분야 선택">
+							<option value="">전체</option>
+							<option value="01">Audit</option>
+							<option value="02">Tax</option>
+							<option value="03">Deal Advisory</option>
+							<option value="04">CS</option>
+							<option value="05">Central Services</option>
+							<option value="06">CS 1</option>
+							<option value="07">CS 2</option>
+							</select>
+					</div>
+					<a href="javascript:goPage(1)" class="sch_btn" >
+						<img src="/images/sub/sch_icon.png" alt="검색"/>
+					</a>
+				</div>
+			</div>
+			<div class="rec_cont">
+				<p class="count">총 <span id="labelTotalcount"></span>건의 채용공고가 있습니다.</p>
+				<div id="list_jobopen_data"></div>
+			</div>
+		</div>
+	</form>
+</div>
+
+<script type="text/javascript">
+$('.rec_list > li').on('click', function(){
+	$('.rec_list > li').removeClass('on');
+	$(this).addClass('on');
+
+	return false; 
+});
+
+
+/* 찾기 버튼 */
+function schBtn(){
+var btn_w = $('.recruit_wrap .select_box > a.sch_btn').width();
+	if( $('.recruit_wrap .select_box > a.sch_btn').text() == '' ){
+		$('.recruit_wrap .select_box').css('padding-right',btn_w+'px');
+		$('.recruit_wrap .select_box > a.sch_btn').css('padding','0');
+	}else{
+		$('.recruit_wrap .select_box').css('padding-right',btn_w+10+'px');
+		$('.recruit_wrap .select_box > a.sch_btn').css('padding','0 5px');
+	}
+}
+
+schBtn();
+$(window).resize(function(){
+	schBtn();
+});
+
+
+</script>
+
+
+<!-- 현재년도 -->
+<script type="text/javascript">
+function goLinkHomePage(){
+	if($('#sch_sel').val() == "" || $('#sch_sel').val() == null){
+		return false;
+	}
+	
+	if($('#sch_sel').val() == "READY"){
+		alert("준비중 입니다.");
+		return false;
+	}
+	
+	window.open($('#sch_sel').val(), "LINK_POP", "");			
+}
+	
+</script>
+			<footer id="footer" class="section fp-auto-height">
+				<h3 class="hidden">전체 메뉴</h3>
+				<div class="all_menu">
+					<div class="amenu_box">
+						<ul class="menu_item">
+							<li class="tit"><a href="https://home.kpmg/kr/ko/home/insights.html" target="_blank">Insights</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/insights/2018/11/k-sox.html" target="_blank">K-SOX Newsletter</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/insights/2016/06/tax-newsletter.html" target="_blank">Tax Newsletter</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/insights/2016/06/samjong-insight.html" target="_blank">Samjong Insight</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/insights/2016/06/issue-monitor.html" target="_blank">Issue Monitor</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/insights/2020/03/the-business-implications-of-coronavirus.html" target="_blank">BusinessFocus</a></li>
+						</ul>
+					</div>
+					<div class="amenu_box">
+						<ul class="menu_item">
+							<li class="tit"><a href="https://home.kpmg/kr/ko/home/industries.html" target="_blank">Industries</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/industries/consumer-markets.html" target="_blank">Consumer Markets</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/industries/financial-services.html" target="_blank">Financial Service</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/industries/industrial-markets.html" target="_blank">Industrial Markets</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/industries/telecommunications.html" target="_blank">Technology,Media &amp; Telecommunication</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/industries/infrastructure.html" target="_blank">Infrastructure, Government &amp; Healthcare</a></li>
+						</ul>
+					</div>
+					<div class="amenu_box">
+						<ul class="menu_item">
+							<li class="tit"><a href="https://home.kpmg/kr/ko/home/services.html" target="_blank">Services</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/services/audit.html" target="_blank">Audit &amp; Assurance</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/services/special-service.html" target="_blank">Special Service</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/services/tax.html" target="_blank">Tax</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/services/aci.html" target="_blank">Audit Committee Institute</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/services/advisory.html" target="_blank">Advisory</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/services/actuaries.html" target="_blank">Actuaries (금융보험계리)</a></li>
+						</ul>
+					</div>
+					<div class="amenu_box">
+						<ul class="menu_item">
+							<li class="tit"><a href="https://home.kpmg/kr/ko/home/about/newsroom.html" target="_blank">Newsroom</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/media/press-releases.html" target="_blank">Press Releases</a></li>
+							<li><a href="https://www.youtube.com/channel/UCIosgGlczGvpX0ZehosdK6w" target="_blank">Social Media</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/newsletter-channel.html" target="_blank">Newsletter</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/events.html" target="_blank">Events</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/media.html" target="_blank">Media</a></li>
+						</ul>
+					</div>
+					<div class="amenu_box">
+						<ul class="menu_item">
+							<li class="tit"><a href="https://home.kpmg/kr/ko/home/about.html" target="_blank">About</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/about/overview.html" target="_blank">삼정KPMG 소개</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/about/leadership1.html" target="_blank">Leadership</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/about/values-and-culture.html" target="_blank">핵심 가치와 기업문화</a></li>
+							<li><a href="https://home.kpmg/kr/ko/home/about/transparency-report/business-report.html" target="_blank">투명성보고서</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="footer_box clear">
+					<div class="left">
+						<div class="family_menu">
+							<ul class="menu clear">
+								<li><a href="https://home.kpmg/kr/ko/home/misc/legal.html" title="Legal" target="_blank">이용약관</a></li>
+								<li><a href="https://home.kpmg/kr/ko/home/misc/privacy.html" title="Privacy (개인정보 처리방침)" target="_blank">개인정보 처리방침</a></li>
+								<li><a href="https://home.kpmg/kr/ko/home/misc/accessibility.html" title="접근성" target="_blank">접근성</a></li>
+								<li><a href="https://home.kpmg/kr/ko/home/misc/help.html" title="도움말" target="_blank">도움말</a></li>
+								<li><a href="https://home.kpmg/kr/ko/home/misc/glossary.html" title="용어해설" target="_blank">용어해설</a></li>
+								<li><a href="https://home.kpmg/kr/ko/home/misc/contact-kpmg.html" target="_blank" title="Contact">Contact</a></li>
+								<li><a href="https://home.kpmg/kr/ko/home/alumni.html" title="Alumni" target="_blank">Alumni</a></li>
+								<li><a href="javascipt:void(0)" title="합격자발표 조회">합격자발표 조회</a></li>
+							</ul>
+						</div>
+						<p class="copyright">
+							&copy; <span id="footerCopyrightYear">2026</span> KPMG Samjong Accounting Corp., a Korea Limited Liability Company and a member firm of the KPMG global organization of independent member<br>
+							firms affiliated with KPMG International Limited, a private English company limited by guarantee. All rights reserved.<br><br>
+							For more detail about the structure of the KPMG global organization please visit
+							<a href="https://home.kpmg/xx/en/home/misc/governance.html" target="_blank">https://home.kpmg/governance</a>
+						</p>
+					</div>
+					<div class="right">
+						<ul class="sns_menu">
+							<li><a href="https://www.linkedin.com/company/samjong-kpmg/" rel="noopener noreferrer" target="_blank" title="linkedin"><span class="linkein"></span></a></li>
+							<li><a href="https://www.youtube.com/c/kpmgkorea" rel="noopener noreferrer" target="_blank" title="youtube"><span class="youtube"></span></a></li>
+							<li><a href="https://twitter.com/kpmg" rel="noopener noreferrer" target="_blank" title="twitter"><span class="twitter"></span></a></li>
+							<li><a href="https://www.facebook.com/KPMG" rel="noopener noreferrer" target="_blank" title="facebook"><span class="facebook"></span></a></li>
+						</ul>
+						<ul class="info_menu sub_info_menu">
+							<li class="location"><a href="https://home.kpmg/kr/ko/home/about/offices.html" title="Locations" target="_blank"><span>Locations</span></a></li>
+							<li class="dot">&middot;</li>
+							<li class="email"><a href="https://home.kpmg/kr/ko/home/misc/contact-kpmg.html" title="Email us" target="_blank"><span>Email us</span></a></li>
+						</ul>
+					</div>
+				</div>
+				<button type="button" class="btn_top sub_btn_top"></button>
+			</footer>
+			<!-- // footer -->
+		</div>
+		<!-- // wrap -->
+	</body>
+	
+	<script type="text/javascript">
+        date = new Date();
+        year = date.getFullYear();
+       	$("#footerCopyrightYear").text(year);
+	</script>
+</html>
