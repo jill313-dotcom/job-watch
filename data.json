@@ -1,0 +1,26 @@
+{
+  "lastChecked": "2026-12-03 11:40",
+  "since": "2026-12-03",
+  "sources": [
+    {"id":"kofia","name":"금융투자협회 채용안내","status":"ok"},
+    {"id":"saramin","name":"사람인 (금융 · 서울)","status":"pending"},
+    {"id":"telegram","name":"Telegram · KrFinJobPostings","status":"pending"},
+    {"id":"deloitte","name":"Deloitte 안진","status":"pending"},
+    {"id":"pwc","name":"PwC 삼일","status":"pending"},
+    {"id":"ey","name":"EY 한영","status":"pending"},
+    {"id":"kpmg","name":"KPMG 삼정","status":"pending"},
+    {"id":"toss","name":"토스 채용","status":"pending"},
+    {"id":"cafe670","name":"네이버 카페 · 메뉴 670","status":"error"},
+    {"id":"cafe604","name":"네이버 카페 · 메뉴 604","status":"error"},
+    {"id":"cafe569","name":"네이버 카페 · 메뉴 569","status":"error"}
+  ],
+  "interns": [
+    {"source":"금융투자협회","title":"[서스틴베스트] 2027년 정기주주총회 시즌 의안분석 인턴 채용","company":"서스틴베스트","date":"2026-12-03","deadline":"2026-12-21","url":"https://www.kofia.or.kr/brd/m_96/view.do?seq=43392"}
+  ],
+  "newgrads": [],
+  "matches": [],
+  "log": [
+    {"time":"2026-12-03 11:40","source":"금융투자협회","checked":4,"hits":0,"status":"ok","note":"今天 4 条均不符合"},
+    {"time":"2026-12-03 11:40","source":"네이버 카페","checked":0,"hits":0,"status":"error","note":"浏览器无法打开 Naver 카페"}
+  ]
+}
