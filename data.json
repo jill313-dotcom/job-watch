@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-03 21:33",
+ "lastChecked": "2026-12-04 08:54",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "7 条正文打不开，只按列表文字判断"
+   "note": "6 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -101,6 +101,33 @@
    "deadline": "",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43392&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
    "found": "2026-12-03 21:33"
+  },
+  {
+   "source": "사람인",
+   "title": "창업기획자,액셀러레이터 (서울근무)",
+   "company": "제피러스랩",
+   "date": "2026-12-03",
+   "deadline": "2027-01-01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734490",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "[키움투자자산운용] 경영전략본부 팀원 모집",
+   "company": "키움투자자산운용(주)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733773",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "에스테틱사업팀, 개발팀, 제제연구1팀, QC팀, 공장지원팀 채용",
+   "company": "대화제약(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731778",
+   "found": "2026-12-04 08:54"
   }
  ],
  "newgrads": [
@@ -283,6 +310,186 @@
    "deadline": "2026-12-18",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745096",
    "found": "2026-12-03 21:33"
+  },
+  {
+   "source": "사람인",
+   "title": "우리은행 수도권지역 대출상담사 모집",
+   "company": "에이플러스모기지(주)",
+   "date": "2026-12-03",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55748665",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "[중앙신용정보] NPL자산관리업무지원(Admin) 신입·경력 채용",
+   "company": "중앙신용정보(주)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734702",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "창업기획자,액셀러레이터 (서울근무)",
+   "company": "제피러스랩",
+   "date": "2026-12-03",
+   "deadline": "2027-01-01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734490",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "2026년 하반기 부문별 채용",
+   "company": "삼진제약(주)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-12",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733791",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "[키움투자자산운용] 경영전략본부 팀원 모집",
+   "company": "키움투자자산운용(주)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733773",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "총무팀 사무원 채용",
+   "company": "진손해사정(주)",
+   "date": "2026-12-03",
+   "deadline": "2027-01-01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733361",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "보람손해사정(주) 신입사원 모집",
+   "company": "보람화재특종손해사정(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732827",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "[중앙신용정보] NPL자산관리(AM) 신입·경력 채용",
+   "company": "중앙신용정보(주)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732813",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "하나로손해사정(주) 손해평가사 채용 공고",
+   "company": "하나로손해사정(주)",
+   "date": "2026-12-03",
+   "deadline": "2027-01-01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732784",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "2026 메가 본사(GA) 계약리스크팀 정규직 채용",
+   "company": "메가(주)",
+   "date": "2026-12-03",
+   "deadline": "2027-01-01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732504",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "[한국자산관리공사/강남] 새출발인수운영처 채권인수 사무원",
+   "company": "㈜그린맨파워 관심기업 등록 파견·도급·대행",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732301",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "글로벌상품영업부문 신입/경력 채용",
+   "company": "엔에이치선물(주)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732065",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "(주)국제손해사정 농작물 손해평가 [계약직] 사진필수",
+   "company": "(주)국제손해사정",
+   "date": "2026-12-03",
+   "deadline": "2027-01-31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732049",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "해외영업부문 신입/경력 채용",
+   "company": "엔에이치선물(주)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731955",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "에스테틱사업팀, 개발팀, 제제연구1팀, QC팀, 공장지원팀 채용",
+   "company": "대화제약(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731778",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "리테일영업부문 신입/경력 채용",
+   "company": "엔에이치선물(주)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731757",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "기관영업부문 신입/경력 채용",
+   "company": "엔에이치선물(주)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731571",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "금융 경력이 없어도 가능 / 법인영업 채용 -여의도본사",
+   "company": "(주)케이핀코어기업금융인사이트",
+   "date": "2026-12-03",
+   "deadline": "2027-01-01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728886",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "현대홈쇼핑GA(서울/경기/충청) 보험설계사 모집-방송DB 무료제공",
+   "company": "현대홈쇼핑GA 동행사업단",
+   "date": "2026-12-03",
+   "deadline": "2027-01-01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728580",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "한화그룹 금융계열사 본사 부서 행정사무직 채용 (63빌딩 본사)",
+   "company": "(주)우송에이치알컨설팅",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55727780",
+   "found": "2026-12-04 08:54"
   }
  ],
  "matches": [
@@ -338,6 +545,90 @@
    ],
    "snippet": "[MUFG] Global Corporate Banking - Intern",
    "found": "2026-12-03 21:33"
+  },
+  {
+   "source": "사람인",
+   "title": "창업기획자,액셀러레이터 (서울근무)",
+   "company": "제피러스랩",
+   "date": "2026-12-03",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734490",
+   "keywords": [
+    "중국",
+    "해외",
+    "글로벌",
+    "중국어"
+   ],
+   "snippet": "가점 ㅡ전역장교 출신 또는 리더십·조직운영 경험 보유자 ㅡ영어·중국어 등 외국어 실무 커뮤니케이션 가능자 ㅡ투자심사, 산업분석, 기",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "글로벌상품영업부문 신입/경력 채용",
+   "company": "엔에이치선물(주)",
+   "date": "2026-12-03",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732065",
+   "keywords": [
+    "해외",
+    "글로벌"
+   ],
+   "snippet": "분야 글로벌상품영업부문 신입/경력 채용 📋 주요업무 - 국내 및 해외 개인/법인 고객 관리, 해외거래소 상장 파생상품 중개 📋 자격요",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "해외영업부문 신입/경력 채용",
+   "company": "엔에이치선물(주)",
+   "date": "2026-12-03",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731955",
+   "keywords": [
+    "해외",
+    "글로벌"
+   ],
+   "snippet": "해외영업부문 신입/경력 채용 해외영업부문 신입/경력 채용 모집분야 해",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "에스테틱사업팀, 개발팀, 제제연구1팀, QC팀, 공장지원팀 채용",
+   "company": "대화제약(주)",
+   "date": "2026-12-03",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731778",
+   "keywords": [
+    "해외",
+    "글로벌"
+   ],
+   "snippet": "생산 공정의 기술이전 실무 경험 ㆍQbD 시스템 적용 경험자 및 해외 기술이전 또는 글로벌 CTD 작성 경험자 ㆍ특허, 논문 조사 및",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "리테일영업부문 신입/경력 채용",
+   "company": "엔에이치선물(주)",
+   "date": "2026-12-03",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731757",
+   "keywords": [
+    "해외"
+   ],
+   "snippet": "/경력 채용 📋 주요업무 - 개인 및 일반법인 대상 국내파생상품/해외파생상품 중개 - 시스템트레이딩 영업 및 고객 응대/지원 - 금융",
+   "found": "2026-12-04 08:54"
+  },
+  {
+   "source": "사람인",
+   "title": "금융 경력이 없어도 가능 / 법인영업 채용 -여의도본사",
+   "company": "(주)케이핀코어기업금융인사이트",
+   "date": "2026-12-03",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728886",
+   "keywords": [
+    "해외"
+   ],
+   "snippet": "최고 수준의 보상 및 성과 중심 인센티브 제도 운영 ㆍ우수사원 해외연수 및 다양한 포상 프로그램 지원 ----------------",
+   "found": "2026-12-04 08:54"
   }
  ],
  "log": [
@@ -545,6 +836,70 @@
    "time": "2026-12-03 21:33",
    "source": "토스",
    "checked": 2,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-04 08:54",
+   "source": "사람인",
+   "checked": 46,
+   "hits": 6,
+   "status": "ok",
+   "note": "6 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-04 08:54",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-04 08:54",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-04 08:54",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-04 08:54",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-04 08:54",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-04 08:54",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-04 08:54",
+   "source": "토스",
+   "checked": 1,
    "hits": 0,
    "status": "ok",
    "note": "正常"
