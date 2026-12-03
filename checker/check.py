@@ -1,0 +1,583 @@
+"""Daily job-posting checker (runs on GitHub Actions).
+
+Reads each source, keeps only postings published on/after SINCE, drops any
+posting that mentions 경력직, opens each new posting to read its full text,
+and writes the results to data.json (what the web page shows) and
+checker/state.json (which postings were already seen).
+"""
+import asyncio
+import json
+import re
+import sys
+import traceback
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+from bs4 import BeautifulSoup
+from playwright.async_api import async_playwright
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "data.json"
+STATE = ROOT / "checker" / "state.json"
+
+KST = timezone(timedelta(hours=9))
+NOW = datetime.now(KST)
+NOW_S = NOW.strftime("%Y-%m-%d %H:%M")
+TODAY = NOW.strftime("%Y-%m-%d")
+SINCE = "2026-12-03"
+
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+HDR = {"User-Agent": UA, "Accept-Language": "ko-KR,ko;q=0.9"}
+
+CN = ["중국", "해외", "글로벌"]
+EXCLUDE = "경력직"
+TG_RE = re.compile(r"중국|\bintern(s|ship|ships)?\b|\btrainee(s)?\b", re.I)
+
+SOURCES = [
+    ("saramin", "사람인"),
+    ("telegram", "Telegram · KrFinJobPostings"),
+    ("kofia", "금융투자협회（经 Telegram）"),
+    ("deloitte", "Deloitte 안진"),
+    ("pwc", "PwC 삼일"),
+    ("ey", "EY 한영"),
+    ("kpmg", "KPMG 삼정"),
+    ("toss", "토스"),
+]
+NAME = dict(SOURCES)
+
+
+def clean(s):
+    return re.sub(r"\s+", " ", s or "").strip()
+
+
+def found_kw(text, words):
+    return [w for w in words if w in text]
+
+
+def snippet(text, words, width=36):
+    for w in words:
+        i = text.find(w)
+        if i >= 0:
+            return clean(text[max(0, i - width): i + len(w) + width])[:80]
+    return ""
+
+
+def iso(y, m, d):
+    return f"{int(y):04d}-{int(m):02d}-{int(d):02d}"
+
+
+# ---------------------------------------------------------------- state
+def load_json(p, default):
+    try:
+        return json.loads(p.read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+state = load_json(STATE, {"seen": {}, "baseline": {}})
+data = load_json(DATA, {})
+for k in ("matches", "interns", "newgrads", "log"):
+    data.setdefault(k, [])
+
+new_matches, new_interns, new_newgrads = [], [], []
+status = {}  # id -> (status, note, checked, hits)
+
+
+def seen(src):
+    return state["seen"].setdefault(src, [])
+
+
+def mark(src, pid):
+    s = seen(src)
+    if pid not in s:
+        s.append(pid)
+
+
+def is_seen(src, pid):
+    return pid in seen(src)
+
+
+def consider(src, pid, title, text, url, date, rule, *, company="",
+             period="", deadline="", track_lists=False, extra_src=None):
+    """Apply the rules to one posting. text = title + full body."""
+    full = clean(title + " " + text)
+    mark(src, pid)
+    if EXCLUDE in full:
+        return 0
+    hits = 0
+    kws = rule(full)
+    if kws:
+        new_matches.append({
+            "source": NAME[extra_src or src], "title": clean(title),
+            "company": company, "date": date, "period": period,
+            "url": url, "keywords": kws, "snippet": snippet(full, kws),
+            "found": NOW_S,
+        })
+        hits = 1
+    if track_lists:
+        item = {"source": NAME[extra_src or src], "title": clean(title),
+                "company": company, "date": date, "deadline": deadline,
+                "url": url, "found": NOW_S}
+        if "인턴" in full:
+            new_interns.append(dict(item))
+        if "신입" in full:
+            new_newgrads.append(dict(item))
+    return hits
+
+
+def rule_newbie_cn(extra=()):
+    def r(t):
+        if not ("인턴" in t or "신입" in t):
+            return []
+        return found_kw(t, CN + list(extra))
+    return r
+
+
+def rule_cn(t):
+    return found_kw(t, CN)
+
+
+def rule_tg(t):
+    return sorted({m.group(0) for m in TG_RE.finditer(t)}, key=str.lower)
+
+
+def get(url, **kw):
+    r = requests.get(url, headers=HDR, timeout=40, **kw)
+    r.raise_for_status()
+    r.encoding = r.apparent_encoding if not r.encoding or r.encoding.lower() == "iso-8859-1" else r.encoding
+    return r.text
+
+
+# ---------------------------------------------------------------- sources
+SARAMIN_LIST = ("https://www.saramin.co.kr/zf_user/jobs/list/job-category"
+                "?cat_mcls=17&loc_mcd=101000&sort=RD&page_count=100&page={p}")
+
+
+def saramin_date(txt):
+    """Registration date from '29분 전 등록' / '3시간 전 등록' / '2일 전 등록' / '12/02 등록'."""
+    m = re.search(r"(\d+)\s*분\s*전\s*등록", txt)
+    if m:
+        return (NOW - timedelta(minutes=int(m.group(1)))).strftime("%Y-%m-%d")
+    m = re.search(r"(\d+)\s*시간\s*전\s*등록", txt)
+    if m:
+        return (NOW - timedelta(hours=int(m.group(1)))).strftime("%Y-%m-%d")
+    m = re.search(r"(\d+)\s*일\s*전\s*등록", txt)
+    if m:
+        return (NOW - timedelta(days=int(m.group(1)))).strftime("%Y-%m-%d")
+    m = re.search(r"(\d{1,2})/(\d{1,2})\s*등록", txt)
+    if m:
+        y = NOW.year if int(m.group(1)) <= NOW.month else NOW.year - 1
+        return iso(y, m.group(1), m.group(2))
+    return ""
+
+
+def saramin_deadline(txt):
+    m = re.search(r"~\s*(\d{1,2})\.(\d{1,2})", txt)
+    if m:
+        y = NOW.year if int(m.group(1)) >= NOW.month else NOW.year + 1
+        return iso(y, m.group(1), m.group(2))
+    if "오늘마감" in txt:
+        return TODAY
+    if "내일마감" in txt:
+        return (NOW + timedelta(days=1)).strftime("%Y-%m-%d")
+    return ""
+
+
+def saramin_detail(rec):
+    for url in (f"https://www.saramin.co.kr/zf_user/jobs/relay/view-detail?rec_idx={rec}",
+                f"https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx={rec}"):
+        try:
+            html = get(url)
+            s = BeautifulSoup(html, "html.parser")
+            for t in s(["script", "style", "noscript"]):
+                t.decompose()
+            body = s.select_one(".user_content, .jv_detail, .wrap_jv_cont") or s.body
+            txt = clean(body.get_text(" ")) if body else ""
+            if len(txt) > 50:
+                return txt
+        except Exception:
+            continue
+    return None
+
+
+def run_saramin():
+    checked = hits = 0
+    no_detail = 0
+    for p in range(1, 6):
+        s = BeautifulSoup(get(SARAMIN_LIST.format(p=p)), "html.parser")
+        items = s.select("div.list_item")
+        if not items:
+            break
+        older = 0
+        for it in items:
+            a = it.select_one('a[href*="rec_idx"]')
+            if not a:
+                continue
+            rec = re.search(r"rec_idx=(\d+)", a["href"]).group(1)
+            txt = clean(it.get_text(" "))
+            date = saramin_date(txt)
+            if not date or date < SINCE:
+                older += 1
+                continue
+            if is_seen("saramin", rec):
+                continue
+            title_el = it.select_one(".job_tit a, .str_tit, a.str_tit") or a
+            title = clean(title_el.get("title") or title_el.get_text(" "))
+            comp_el = it.select_one(".company_nm a, .corp_name a, .company_nm")
+            company = clean(comp_el.get_text(" ")) if comp_el else ""
+            body = saramin_detail(rec)
+            if body is None:
+                no_detail += 1
+                body = txt
+            checked += 1
+            hits += consider("saramin", rec, title, body,
+                             f"https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx={rec}",
+                             date, rule_newbie_cn(["중국어"]), company=company,
+                             deadline=saramin_deadline(txt), track_lists=True)
+        if older > len(items) / 2:
+            break
+    note = f"{no_detail} 条正文打不开，只按列表文字判断" if no_detail else ""
+    return checked, hits, note
+
+
+def run_telegram():
+    s = BeautifulSoup(get("https://t.me/s/KrFinJobPostings"), "html.parser")
+    checked = hits = 0
+    kofia_checked = kofia_hits = 0
+    for m in s.select(".tgme_widget_message"):
+        post = m.get("data-post", "")
+        num = post.split("/")[-1]
+        t = m.select_one("time[datetime]")
+        if not t:
+            continue
+        date = datetime.fromisoformat(t["datetime"]).astimezone(KST).strftime("%Y-%m-%d")
+        if date < SINCE:
+            continue
+        box = m.select_one(".tgme_widget_message_text")
+        if not box:
+            continue
+        links = [(clean(a.get_text(" ")), a.get("href", "")) for a in box.select("a")]
+        for br in box.select("br"):
+            br.replace_with("\n")
+        lines = [clean(x) for x in box.get_text("").split("\n") if clean(x)]
+        if lines and lines[0].startswith("[광고]"):
+            continue
+        for i, line in enumerate(lines):
+            pid = f"{num}:{i}"
+            if is_seen("telegram", pid):
+                continue
+            url = f"https://t.me/KrFinJobPostings/{num}"
+            for lt, href in links:
+                if lt and (lt in line or line in lt):
+                    url = href
+                    break
+            company = ""
+            mm = re.match(r"\[([^\]]+)\]", line)
+            if mm:
+                company = mm.group(1)
+            checked += 1
+            hits += consider("telegram", pid, line, "", url, date, rule_tg,
+                             company=company, track_lists=True)
+            if "kofia.or.kr" in url:
+                kofia_checked += 1
+                kofia_hits += consider("kofia", pid, line, "", url, date,
+                                       rule_newbie_cn(), company=company)
+    status["kofia"] = ("ok", "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断",
+                       kofia_checked, kofia_hits)
+    return checked, hits, ""
+
+
+MONTHS = {m: i for i, m in enumerate(
+    ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], 1)}
+
+
+def run_deloitte():
+    base = "https://join.deloitte.co.kr/WiseRecruit2/User/"
+    s = BeautifulSoup(get(base + "RecruitList.aspx"), "html.parser")
+    checked = hits = 0
+    for a in s.select('a[href*="RecruitView"]'):
+        rid = re.search(r"ridx=(\d+)", a["href"])
+        if not rid:
+            continue
+        rid = rid.group(1)
+        row = a.find_parent(["tr", "li"]) or a.parent
+        rt = clean(row.get_text(" "))
+        m = re.search(r"Posted ([A-Z][a-z]{2}) (\d{1,2})", rt)
+        if not m:
+            continue
+        mon = MONTHS[m.group(1)]
+        y = NOW.year if mon <= NOW.month + 1 else NOW.year - 1
+        date = iso(y, mon, m.group(2))
+        if date < SINCE or is_seen("deloitte", rid):
+            continue
+        title = clean(a.get_text(" ")) or rt[:80]
+        try:
+            ds = BeautifulSoup(get(base + f"RecruitView.aspx?ridx={rid}"), "html.parser")
+            for t in ds(["script", "style"]):
+                t.decompose()
+            body = clean(ds.get_text(" "))
+            i = body.find("Posted")
+            body = body[i:] if i > 0 else body
+        except Exception:
+            body = rt
+        per = re.search(r"\d{4}-\d{2}-\d{2} ~ \d{4}-\d{2}-\d{2}", rt)
+        checked += 1
+        hits += consider("deloitte", rid, title, body, base + f"RecruitView.aspx?ridx={rid}",
+                         date, rule_cn, company="딜로이트", period=per.group(0) if per else "")
+    return checked, hits, ""
+
+
+async def page_text(ctx, url, wait=4000):
+    p = await ctx.new_page()
+    try:
+        await p.goto(url, timeout=60000, wait_until="domcontentloaded")
+        await p.wait_for_timeout(wait)
+        return await p.evaluate("(document.querySelector('main')||document.body).innerText")
+    finally:
+        await p.close()
+
+
+async def run_pwc(ctx):
+    p = await ctx.new_page()
+    await p.goto("https://www.pwc.com/kr/ko/career/experienced.html", timeout=60000,
+                 wait_until="domcontentloaded")
+    await p.wait_for_timeout(6000)
+    rows = await p.evaluate("""[...document.querySelectorAll('a[href*="/career/experienced/r"]')]
+        .map(a=>{const tr=a.closest('tr');return [a.href, tr?tr.innerText:a.innerText]})""")
+    await p.close()
+    checked = hits = 0
+    for href, rt in rows:
+        m = re.search(r"/r(\d{2})(\d{2})(\d{2})(?:-\d+)?\.html", href)
+        if not m:
+            continue
+        date = iso(2000 + int(m.group(1)), m.group(2), m.group(3))
+        pid = href.rsplit("/", 1)[-1]
+        if date < SINCE or is_seen("pwc", pid):
+            continue
+        cells = [clean(c) for c in rt.split("\t")]
+        title = cells[0] if cells else pid
+        body = await page_text(ctx, href)
+        checked += 1
+        hits += consider("pwc", pid, title, body, href, date, rule_cn, company="삼일PwC",
+                         period=cells[3] if len(cells) > 3 else "")
+    if not rows:
+        return 0, 0, "列表读不到（可能被网站拦截）"
+    return checked, hits, ""
+
+
+async def run_ey(ctx):
+    p = await ctx.new_page()
+    await p.goto("https://eycareers-kr.recruiter.co.kr/career/home", timeout=60000,
+                 wait_until="domcontentloaded")
+    await p.wait_for_timeout(6000)
+    items = {}
+    for _ in range(8):
+        got = await p.evaluate("""[...document.querySelectorAll('a[href*="/career/jobs/"]')]
+            .map(a=>[a.getAttribute('href'), a.innerText])""")
+        for h, t in got:
+            items[h] = t
+        nxt = p.locator("button[aria-label*='다음'], button[aria-label*='next' i]")
+        try:
+            if await nxt.count() and await nxt.first.is_enabled():
+                await nxt.first.click()
+                await p.wait_for_timeout(2500)
+                continue
+        except Exception:
+            pass
+        # numbered pages fallback
+        clicked = False
+        for n in range(2, 8):
+            btn = p.get_by_role("button", name=str(n), exact=True)
+            if await btn.count():
+                try:
+                    await btn.first.click()
+                    await p.wait_for_timeout(2500)
+                    got = await p.evaluate("""[...document.querySelectorAll('a[href*="/career/jobs/"]')]
+                        .map(a=>[a.getAttribute('href'), a.innerText])""")
+                    for h, t in got:
+                        items[h] = t
+                    clicked = True
+                except Exception:
+                    break
+        break
+    await p.close()
+    checked = hits = 0
+    for h, t in items.items():
+        jid = h.rstrip("/").split("/")[-1]
+        m = re.search(r"(\d{4})\.(\d{2})\.(\d{2})\s*~", t)
+        if not m:
+            continue
+        date = iso(*m.groups())
+        if date < SINCE or is_seen("ey", jid):
+            continue
+        lines = [clean(x) for x in t.split("\n") if clean(x)]
+        title = next((x for x in lines if x not in ("접수중", "접수예정", "마감") and not x.startswith("D-")), jid)
+        body = await page_text(ctx, "https://eycareers-kr.recruiter.co.kr" + h)
+        checked += 1
+        hits += consider("ey", jid, title, body, "https://eycareers-kr.recruiter.co.kr" + h,
+                         date, rule_cn, company="EY한영")
+    if not items:
+        return 0, 0, "列表读不到"
+    return checked, hits, ""
+
+
+async def run_kpmg(ctx):
+    url = "https://career.kr.kpmg.com/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/init.hr"
+    p = await ctx.new_page()
+    await p.goto(url, timeout=60000, wait_until="domcontentloaded")
+    await p.wait_for_timeout(6000)
+    checked = hits = 0
+    total = 0
+    for page_no in range(1, 6):
+        cards = await p.evaluate(r"""(()=>{
+          const out=[];
+          const re=/(\d{4}-\d{2}-\d{2})\s*~\s*(\d{4}-\d{2}-\d{2})/;
+          const els=[...document.querySelectorAll('li, tr, div')].filter(e=>re.test(e.innerText)&&e.innerText.length<400&&![...e.children].some(c=>re.test(c.innerText)&&c.innerText.length<400));
+          els.forEach((e,i)=>{e.setAttribute('data-jw',String(i));out.push([i,e.innerText])});
+          return out;})()""")
+        total += len(cards)
+        for idx, t in cards:
+            m = re.search(r"(\d{4}-\d{2}-\d{2})\s*~\s*(\d{4}-\d{2}-\d{2})", t)
+            date, end = m.group(1), m.group(2)
+            lines = [clean(x) for x in t.split("\n") if clean(x)]
+            title = next((x for x in lines if not re.match(r"^(D-\d+|D-Day|신입|경력|공채|인턴|지원하기)$", x)
+                          and not re.search(r"\d{4}-\d{2}-\d{2}", x)), "")
+            pid = f"{title}|{date}"
+            if date < SINCE or is_seen("kpmg", pid):
+                continue
+            body = ""
+            try:
+                el = p.locator(f"[data-jw='{idx}']")
+                async with ctx.expect_page(timeout=8000) as newp:
+                    await el.get_by_text(title, exact=False).first.click()
+                np = await newp.value
+                await np.wait_for_timeout(3000)
+                body = await np.evaluate("document.body.innerText")
+                await np.close()
+            except Exception:
+                try:
+                    body = await p.evaluate("document.body.innerText")
+                    if title not in body:
+                        body = ""
+                except Exception:
+                    body = ""
+            checked += 1
+            hits += consider("kpmg", pid, title, body or t, url, date, rule_cn,
+                             company="삼정KPMG", period=f"{date} ~ {end}")
+        nxt = p.get_by_text(str(page_no + 1), exact=True)
+        try:
+            if await nxt.count():
+                await nxt.first.click()
+                await p.wait_for_timeout(2500)
+                continue
+        except Exception:
+            pass
+        break
+    await p.close()
+    if not total:
+        return 0, 0, "列表读不到"
+    return checked, hits, ""
+
+
+async def run_toss(ctx):
+    p = await ctx.new_page()
+    await p.goto("https://toss.im/career/jobs", timeout=60000, wait_until="domcontentloaded")
+    await p.wait_for_timeout(6000)
+    for _ in range(15):
+        await p.mouse.wheel(0, 20000)
+        await p.wait_for_timeout(600)
+    jobs = await p.evaluate("""[...document.querySelectorAll('a[href*="job-detail?job_id="]')]
+        .map(a=>[a.getAttribute('href'), a.innerText])""")
+    await p.close()
+    if not jobs:
+        return 0, 0, "列表读不到"
+    first = not state["baseline"].get("toss")
+    checked = hits = 0
+    for h, t in jobs:
+        jid = re.search(r"job_id=(\d+)", h).group(1)
+        if is_seen("toss", jid):
+            continue
+        if first:
+            mark("toss", jid)
+            continue
+        url = "https://toss.im" + h if h.startswith("/") else h
+        title = clean(t.split("\n")[0])
+        body = await page_text(ctx, url)
+        checked += 1
+        hits += consider("toss", jid, title, body, url, TODAY, rule_cn, company="토스")
+    state["baseline"]["toss"] = True
+    note = f"首次运行：现有 {len(jobs)} 个职位记为旧职位" if first else ""
+    return checked, hits, note
+
+
+# ---------------------------------------------------------------- main
+def record(src, fn):
+    try:
+        c, h, note = fn()
+        status[src] = ("ok", note, c, h)
+    except Exception as e:
+        traceback.print_exc()
+        status[src] = ("error", f"读取失败：{type(e).__name__}", 0, 0)
+
+
+async def record_async(src, coro_fn, ctx):
+    try:
+        c, h, note = await coro_fn(ctx)
+        status[src] = ("ok", note, c, h)
+    except Exception as e:
+        traceback.print_exc()
+        status[src] = ("error", f"读取失败：{type(e).__name__}", 0, 0)
+
+
+async def main():
+    record("saramin", run_saramin)
+    record("telegram", run_telegram)
+    if "kofia" not in status:
+        status["kofia"] = ("error", "依赖 Telegram，Telegram 读取失败", 0, 0)
+    record("deloitte", run_deloitte)
+    async with async_playwright() as pw:
+        b = await pw.chromium.launch()
+        ctx = await b.new_context(user_agent=UA, locale="ko-KR")
+        for src, fn in (("pwc", run_pwc), ("ey", run_ey), ("kpmg", run_kpmg), ("toss", run_toss)):
+            await record_async(src, fn, ctx)
+        await b.close()
+
+    def merge(old, new):
+        urls = {x.get("url") + "|" + x.get("title", "") for x in old}
+        for x in new:
+            k = x["url"] + "|" + x["title"]
+            if k not in urls:
+                old.append(x)
+                urls.add(k)
+        return old
+
+    data["matches"] = merge(data["matches"], new_matches)
+    data["interns"] = [x for x in merge(data["interns"], new_interns)
+                       if not x.get("deadline") or x["deadline"] >= TODAY]
+    data["newgrads"] = [x for x in merge(data["newgrads"], new_newgrads)
+                        if not x.get("deadline") or x["deadline"] >= TODAY]
+    data["lastChecked"] = NOW_S
+    data["since"] = SINCE
+    srcs = []
+    for sid, name in SOURCES:
+        st, note, c, h = status.get(sid, ("error", "没有运行", 0, 0))
+        srcs.append({"id": sid, "name": name, "status": st, "note": note})
+        data["log"].append({"time": NOW_S, "source": name, "checked": c, "hits": h,
+                            "status": st, "note": note or ("正常" if st == "ok" else "失败")})
+    srcs.append({"id": "naver", "name": "네이버 카페", "status": "error",
+                 "note": "需要登录，GitHub 上无法读取"})
+    data["sources"] = srcs
+    data["log"] = data["log"][-150:]
+    for k in state["seen"]:
+        state["seen"][k] = state["seen"][k][-800:]
+
+    DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    STATE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(json.dumps({k: v for k, v in status.items()}, ensure_ascii=False))
+    print("new matches", len(new_matches), "interns", len(new_interns), "newgrads", len(new_newgrads))
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
