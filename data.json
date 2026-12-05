@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-05 20:06",
+ "lastChecked": "2026-12-06 07:52",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
-   "status": "error",
-   "note": "读取失败：ConnectTimeout"
+   "status": "ok",
+   "note": "1 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -173,6 +173,15 @@
    "deadline": "",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43413&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
    "found": "2026-12-04 20:12"
+  },
+  {
+   "source": "사람인",
+   "title": "채용연계형 인턴 모집 공고",
+   "company": "우리자산신탁(주)",
+   "date": "2026-12-04",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745811",
+   "found": "2026-12-06 07:52"
   }
  ],
  "newgrads": [
@@ -805,6 +814,87 @@
    "deadline": "",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730380",
    "found": "2026-12-05 08:00"
+  },
+  {
+   "source": "사람인",
+   "title": "로이드손해사정(주) 서울본사직할팀 신체손해사정",
+   "company": "로이드손해사정(주)",
+   "date": "2026-12-05",
+   "deadline": "2027-01-04",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763839",
+   "found": "2026-12-06 07:52"
+  },
+  {
+   "source": "사람인",
+   "title": "[방송DB 무료 제공] 현대홈쇼핑GA 보험설계사 모집(신입·경력)",
+   "company": "현대홈쇼핑GA충주센터",
+   "date": "2026-12-05",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763558",
+   "found": "2026-12-06 07:52"
+  },
+  {
+   "source": "사람인",
+   "title": "[방송DB 무료 제공] 현대홈쇼핑GA 보험설계사 채용(신입·경력)",
+   "company": "현대홈쇼핑GA 동행사업단",
+   "date": "2026-12-05",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763527",
+   "found": "2026-12-06 07:52"
+  },
+  {
+   "source": "사람인",
+   "title": "나우손해사정법인에서 함께 근무할 직원을 모집합니다.",
+   "company": "나우손해사정법인주식회사",
+   "date": "2026-12-05",
+   "deadline": "2027-01-04",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763385",
+   "found": "2026-12-06 07:52"
+  },
+  {
+   "source": "사람인",
+   "title": "[현대홈쇼핑GA] 지인영업NO 본사방송DB 금융플래너 신입",
+   "company": "(주)현대홈쇼핑",
+   "date": "2026-12-05",
+   "deadline": "2027-01-04",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763321",
+   "found": "2026-12-06 07:52"
+  },
+  {
+   "source": "사람인",
+   "title": "코스콤 증권 정보컨텐츠 운용 신입/경력 채용 (여의도)",
+   "company": "(주)이비아이앤씨",
+   "date": "2026-12-05",
+   "deadline": "2027-01-03",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55762120",
+   "found": "2026-12-06 07:52"
+  },
+  {
+   "source": "사람인",
+   "title": "코스콤 증권 정보컨텐츠 운용 신입/경력 채용",
+   "company": "(주)이비아이앤씨",
+   "date": "2026-12-05",
+   "deadline": "2027-01-03",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55762058",
+   "found": "2026-12-06 07:52"
+  },
+  {
+   "source": "사람인",
+   "title": "[정규직] 10시 출근·17시30분 퇴근ㅣ영업부 신입·경력 채용",
+   "company": "주식회사트러스톤허브",
+   "date": "2026-12-05",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759079",
+   "found": "2026-12-06 07:52"
+  },
+  {
+   "source": "사람인",
+   "title": "[13시-22시][역삼역] 가상자산거래소'빗썸' (전화&amp;채팅) 상담팀",
+   "company": "좋은일자리센터",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730836",
+   "found": "2026-12-06 07:52"
   }
  ],
  "matches": [
@@ -1524,6 +1614,70 @@
   },
   {
    "time": "2026-12-05 20:06",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 07:52",
+   "source": "사람인",
+   "checked": 28,
+   "hits": 0,
+   "status": "ok",
+   "note": "1 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-06 07:52",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 07:52",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-06 07:52",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 07:52",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 07:52",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 07:52",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 07:52",
    "source": "토스",
    "checked": 0,
    "hits": 0,
