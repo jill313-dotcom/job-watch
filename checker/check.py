@@ -33,7 +33,8 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 HDR = {"User-Agent": UA, "Accept-Language": "ko-KR,ko;q=0.9"}
 
-CN = ["중국", "해외", "글로벌"]
+CN = ["중국", "해외", "글로벌", "외국인"]
+INTERN_RE = re.compile(r"인턴|\bintern(s|ship|ships)?\b|현장\s*실습", re.I)
 EXCLUDE = "경력직"
 TG_RE = re.compile(r"중국|\bintern(s|ship|ships)?\b|\btrainee(s)?\b", re.I)
 
@@ -65,6 +66,7 @@ BOILER = [
     r"글로벌\s*공통\s*기준",
     r"딜로이트\s*글로벌",                              # Deloitte 페이지 하단 법적 고지
     r"해외\s*어학연수\s*혹은\s*유학\s*기간",               # 해외여행 결격사유 설명
+    r"해외\s*(워크숍|워크샵|연수|포상|시찰|탐방|견학|프로그램|복지)",  # 복리후생（不是工作内容）
 ]
 
 
@@ -127,7 +129,8 @@ def is_seen(src, pid):
 
 
 def consider(src, pid, title, text, url, date, rule, *, company="",
-             period="", deadline="", track_lists=False, extra_src=None):
+             period="", deadline="", track_lists=False, extra_src=None,
+             list_text="", list_src=None):
     """Apply the rules to one posting. text = title + full body."""
     full = clean(title + " " + text)
     mark(src, pid)
@@ -144,12 +147,15 @@ def consider(src, pid, title, text, url, date, rule, *, company="",
         })
         hits = 1
     if track_lists:
-        item = {"source": NAME[extra_src or src], "title": clean(title),
+        # 인턴 / 신입 lists: judged by the title and the job-type labels, not by
+        # the body (a body saying "인턴 경험 우대" is not an internship).
+        lt = clean(title + " " + list_text)
+        item = {"source": NAME[list_src or extra_src or src], "title": clean(title),
                 "company": company, "date": date, "deadline": deadline,
                 "url": url, "found": NOW_S}
-        if "인턴" in full:
+        if INTERN_RE.search(lt):
             new_interns.append(dict(item))
-        if "신입" in full:
+        if "신입" in lt:
             new_newgrads.append(dict(item))
     return hits
 
@@ -262,7 +268,7 @@ def run_saramin():
             title = clean(title_el.get("title") or title_el.get_text(" "))
             comp_el = it.select_one(".company_nm a") or it.select_one(".company_nm")
             company = clean(comp_el.get_text(" ")) if comp_el else ""
-            if checked >= 80:
+            if checked >= 150:
                 break
             time.sleep(1.5)
             body = saramin_detail(rec)
@@ -275,18 +281,36 @@ def run_saramin():
             hits += consider("saramin", rec, title, body,
                              f"https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx={rec}",
                              date, rule_newbie_cn(["중국어"]), company=company,
-                             deadline=saramin_deadline(txt), track_lists=True)
+                             deadline=saramin_deadline(txt), track_lists=True,
+                             list_text=clean(car.get_text(" ")) if car else "")
         if older > len(items) / 2:
             break
     note = f"{no_detail} 条正文打不开，只按列表文字判断" if no_detail else ""
     return checked, hits, note
 
 
+def tg_messages():
+    """Channel posts from SINCE onward (the public page shows ~20 per load)."""
+    out, before = [], None
+    for _ in range(8):
+        url = "https://t.me/s/KrFinJobPostings" + (f"?before={before}" if before else "")
+        s = BeautifulSoup(get(url), "html.parser")
+        ms = s.select(".tgme_widget_message")
+        if not ms:
+            break
+        out = ms + out
+        nums = [int(m.get("data-post", "x/0").split("/")[-1]) for m in ms]
+        t = ms[0].select_one("time[datetime]")
+        if not t or datetime.fromisoformat(t["datetime"]).astimezone(KST).strftime("%Y-%m-%d") < SINCE:
+            break
+        before = min(nums)
+    return out
+
+
 def run_telegram():
-    s = BeautifulSoup(get("https://t.me/s/KrFinJobPostings"), "html.parser")
     checked = hits = 0
     kofia_checked = kofia_hits = 0
-    for m in s.select(".tgme_widget_message"):
+    for m in tg_messages():
         post = m.get("data-post", "")
         num = post.split("/")[-1]
         t = m.select_one("time[datetime]")
@@ -319,7 +343,8 @@ def run_telegram():
                 company = mm.group(1)
             checked += 1
             hits += consider("telegram", pid, line, "", url, date, rule_tg,
-                             company=company, track_lists=True)
+                             company=company, track_lists=True,
+                             list_src="kofia" if "kofia.or.kr" in url else None)
             if "kofia.or.kr" in url:
                 kofia_checked += 1
                 kofia_hits += consider("kofia", pid, line, "", url, date,
@@ -365,7 +390,8 @@ def run_deloitte():
         per = re.search(r"\d{4}-\d{2}-\d{2} ~ \d{4}-\d{2}-\d{2}", rt)
         checked += 1
         hits += consider("deloitte", rid, title, body, base + f"RecruitView.aspx?ridx={rid}",
-                         date, rule_cn, company="딜로이트", period=per.group(0) if per else "")
+                         date, rule_cn, company="딜로이트", period=per.group(0) if per else "",
+                         deadline=per.group(0)[-10:] if per else "", track_lists=True, list_text=rt)
     return checked, hits, ""
 
 
@@ -400,8 +426,10 @@ async def run_pwc(ctx):
         title = cells[0] if cells else pid
         body = await page_text(ctx, href)
         checked += 1
+        dl = re.search(r"(\d{4})[.-](\d{1,2})[.-](\d{1,2})", cells[3] if len(cells) > 3 else "")
         hits += consider("pwc", pid, title, body, href, date, rule_cn, company="삼일PwC",
-                         period=cells[3] if len(cells) > 3 else "")
+                         period=cells[3] if len(cells) > 3 else "",
+                         deadline=iso(*dl.groups()) if dl else "", track_lists=True, list_text=rt)
     if not rows:
         return 0, 0, "列表读不到（可能被网站拦截）"
     return checked, hits, ""
@@ -457,7 +485,9 @@ async def run_ey(ctx):
         body = await page_text(ctx, "https://eycareers-kr.recruiter.co.kr" + h)
         checked += 1
         hits += consider("ey", jid, title, body, "https://eycareers-kr.recruiter.co.kr" + h,
-                         date, rule_cn, company="EY한영")
+                         date, rule_cn, company="EY한영", track_lists=True, list_text=t,
+                         deadline=(lambda e: iso(*e.groups()) if e else "")(
+                             re.search(r"~\s*(\d{4})\.(\d{2})\.(\d{2})", t)))
     if not items:
         return 0, 0, "列表读不到"
     return checked, hits, ""
@@ -523,7 +553,8 @@ async def run_kpmg(ctx):
                 body = ""
             checked += 1
             hits += consider("kpmg", pid, title, body or t, url, date, rule_cn,
-                             company="삼정KPMG", period=f"{date} ~ {end}")
+                             company="삼정KPMG", period=f"{date} ~ {end}", deadline=end,
+                             track_lists=True, list_text=t)
         nxt = p.locator("a, button").filter(has_text=re.compile(rf"^\s*{page_no + 1}\s*$"))
         try:
             if await nxt.count():
@@ -570,7 +601,8 @@ async def run_toss(ctx):
         title = clean(t.split("\n")[0])
         body = await page_text(ctx, url)
         checked += 1
-        hits += consider("toss", jid, title, body, url, TODAY, rule_cn, company="토스")
+        hits += consider("toss", jid, title, body, url, TODAY, rule_cn, company="토스",
+                         track_lists=True, list_text=t)
     state["baseline"]["toss"] = True
     note = f"首次运行：现有 {len(jobs)} 个职位记为旧职位" if first else ""
     return checked, hits, note
