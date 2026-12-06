@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-06 11:37",
+ "lastChecked": "2026-12-06 11:44",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": ""
+   "note": "35 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -65,23 +65,380 @@
    "date": "2026-12-03",
    "deadline": "2026-12-21",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43392"
-  }
- ],
- "newgrads": [],
- "matches": [
+  },
   {
    "source": "사람인",
-   "title": "보험 금융 무경력에서 차세대 금융리더까지",
-   "company": "인카금융서비스(주)",
-   "date": "2026-12-03",
-   "period": "",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740857",
-   "keywords": [
-    "해외"
-   ],
-   "snippet": "상담 피드백으로 실전 적응을 돕습니다. BENEFIT 04 경험 해외워크숍 연 2~4회 성과와 성장 단계에 따른 해외 프로그램과 네트",
-   "found": "2026-12-03 14:47"
+   "title": "2027년 신한은행 동계 체험형 청년인턴 채용",
+   "company": "(주)신한은행",
+   "date": "2026-12-05",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755793",
+   "found": "2026-12-06 11:44"
   },
+  {
+   "source": "사람인",
+   "title": "삼성생명 금융서비스(주) 인턴십 모집",
+   "company": "(주)삼성생명금융서비스",
+   "date": "2026-12-04",
+   "deadline": "2026-12-23",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747094",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "채용연계형 인턴 모집 공고",
+   "company": "우리자산신탁(주)",
+   "date": "2026-12-04",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745811",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "금융투자협회（经 Telegram）",
+   "title": "[IBK자산운용(주)] 전주사무소 인턴사원(계약직) 채용공고",
+   "company": "IBK자산운용(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43399&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "금융투자협회（经 Telegram）",
+   "title": "[서스틴베스트] 2027년 정기주주총회 시즌 의안분석 인턴 채용",
+   "company": "서스틴베스트",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43392&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "Telegram · KrFinJobPostings",
+   "title": "[MUFG] Global Corporate Banking - Intern",
+   "company": "MUFG",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.linkedin.com/jobs/view/4497682164",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "금융투자협회（经 Telegram）",
+   "title": "[우리자산신탁] 채용연계형 인턴 모집 (12/4~12/13)",
+   "company": "우리자산신탁",
+   "date": "2026-12-04",
+   "deadline": "",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43413&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "Deloitte 안진",
+   "title": "회계감사부문 국제통상그룹 인턴",
+   "company": "딜로이트",
+   "date": "2026-12-04",
+   "deadline": "2027-01-01",
+   "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5267",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "PwC 삼일",
+   "title": "General Affair(총무) Busy Season 메일룸 인턴 채용",
+   "company": "삼일PwC",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.pwc.com/kr/ko/career/experienced/r261203.html",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "EY 한영",
+   "title": "금융컨설팅본부 AI&Data팀 단기인턴(AI&PI)",
+   "company": "EY한영",
+   "date": "2026-12-04",
+   "deadline": "2026-12-07",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136666",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "EY 한영",
+   "title": "세무부문 FY26 연말정산 인턴",
+   "company": "EY한영",
+   "date": "2026-12-03",
+   "deadline": "2026-12-10",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136460",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "EY 한영",
+   "title": "금융컨설팅본부 비즈니스 전략 컨설팅 인턴",
+   "company": "EY한영",
+   "date": "2026-12-04",
+   "deadline": "2026-12-10",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136659",
+   "found": "2026-12-06 11:44"
+  }
+ ],
+ "newgrads": [
+  {
+   "source": "사람인",
+   "title": "[방송DB 무료 제공] 현대홈쇼핑GA 보험설계사 모집(신입·경력)",
+   "company": "현대홈쇼핑GA충주센터",
+   "date": "2026-12-05",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763558",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[방송DB 무료 제공] 현대홈쇼핑GA 보험설계사 채용(신입·경력)",
+   "company": "현대홈쇼핑GA 동행사업단",
+   "date": "2026-12-05",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763527",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[현대홈쇼핑GA] 지인영업NO 본사방송DB 금융플래너 신입",
+   "company": "(주)현대홈쇼핑",
+   "date": "2026-12-05",
+   "deadline": "2027-01-04",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763321",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "코스콤 증권 정보컨텐츠 운용 신입/경력 채용 (여의도)",
+   "company": "(주)이비아이앤씨",
+   "date": "2026-12-05",
+   "deadline": "2027-01-03",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55762120",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "코스콤 증권 정보컨텐츠 운용 신입/경력 채용",
+   "company": "(주)이비아이앤씨",
+   "date": "2026-12-05",
+   "deadline": "2027-01-03",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55762058",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[시그널플래너] 신입 채팅상담 전문가(정규직, 재택근무)",
+   "company": "(주)시그널파이낸셜랩",
+   "date": "2026-12-05",
+   "deadline": "2027-02-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759234",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[정규직] 10시 출근·17시30분 퇴근ㅣ영업부 신입·경력 채용",
+   "company": "주식회사트러스톤허브",
+   "date": "2026-12-05",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759079",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "케이엠손해사정(주) 재물팀 손해사정조사 신입/경력 모집",
+   "company": "케이엠손해사정(주)",
+   "date": "2026-12-05",
+   "deadline": "2027-01-03",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758015",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[서울/신도림] 삼성카드 단기채권 단순 안내 신입 경력 채용",
+   "company": "(주)마루에이치알",
+   "date": "2026-12-05",
+   "deadline": "2027-01-03",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757960",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[태양손해사정] 재물보험 손해사정 신입/경력 채용",
+   "company": "태양화재특종손해사정(주)",
+   "date": "2026-12-05",
+   "deadline": "2027-01-03",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757511",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "삼성화재 보험가입자 고객관리 신입 컨설턴트 모집",
+   "company": "삼성화재해상보험(주)",
+   "date": "2026-12-05",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756038",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "삼성화재 기존 보험고객 관리 신입 컨설턴트 모집",
+   "company": "삼성화재해상보험(주)",
+   "date": "2026-12-05",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755936",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[영업-XX][초보-OK] 국민카드(동대문센터) 순수-(받는전화)-상담",
+   "company": "좋은일자리센터",
+   "date": "2026-12-05",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755773",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[용산구](영업-XX)[높은-고정급여] 롯데손해보험 인바운드 상담",
+   "company": "좋은일자리센터",
+   "date": "2026-12-05",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755685",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "삼성화재 연금가입자 고객관리 금융권 신입 컨설턴트 모집",
+   "company": "삼성화재해상보험(주)",
+   "date": "2026-12-05",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755592",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "희망1자산대부관리(유) 송무/법무 계약직 모집(신입지원가능)",
+   "company": "희망1자산대부관리(유)",
+   "date": "2026-12-05",
+   "deadline": "2027-02-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755590",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "하나은행 인사부 사무업무 보조 시급제 근로자 채용",
+   "company": "에이스휴먼파워(주)",
+   "date": "2026-12-05",
+   "deadline": "2026-12-19",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755457",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[프리랜서/신입우대] 설명회참여당일지급 외국계 금융컨설턴트",
+   "company": "(주)키스템프그룹",
+   "date": "2026-12-05",
+   "deadline": "2026-12-19",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754572",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "기업보험부 해상보험(사무직) 신입 모집",
+   "company": "(주)나인스보험대리점",
+   "date": "2026-12-04",
+   "deadline": "2026-12-31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55754391",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "국가유산수리공제조합 신입직원 채용",
+   "company": "국가유산수리협회",
+   "date": "2026-12-04",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752795",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "메리츠화재 손해사정 신체 4종(질병,상해) 보상",
+   "company": "씨엔에스손해사정(주)",
+   "date": "2026-12-04",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752415",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "크나우프 석고보드 담당자 모집(Sales/Finance)",
+   "company": "크나우프석고보드(주)",
+   "date": "2026-12-04",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55752111",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[서울,부천] 현대홈쇼핑GA 금융플래너 모집 (신입,경력)DB레스고",
+   "company": "(주)현대홈쇼핑",
+   "date": "2026-12-04",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747878",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "삼성생명 금융서비스(주) 인턴십 모집",
+   "company": "(주)삼성생명금융서비스",
+   "date": "2026-12-04",
+   "deadline": "2026-12-23",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747094",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[노무법인 산재] 산재보상실무 법률사무원(영업·외근)",
+   "company": "노무법인산재서울서부지사",
+   "date": "2026-12-04",
+   "deadline": "2027-01-31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55746291",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[송파] 금융 외근직 신입 채용 / 월300(수습250) / 주5일",
+   "company": "주식회사 크레딧유니콘",
+   "date": "2026-12-04",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745117",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[유명보험사/신입지원가능] 보험총무 (신계약/수금/배서)",
+   "company": "(주)바른인사컨설팅",
+   "date": "2026-12-04",
+   "deadline": "2026-12-18",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55745096",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "금융투자협회（经 Telegram）",
+   "title": "[아이엠증권] 각 부문별 신입(계약직) 채용",
+   "company": "아이엠증권",
+   "date": "2026-12-04",
+   "deadline": "",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43407&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
+   "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "Deloitte 안진",
+   "title": "[딜로이트관세법인] 관세사 신입/경력",
+   "company": "딜로이트",
+   "date": "2026-12-04",
+   "deadline": "2026-12-18",
+   "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5268",
+   "found": "2026-12-06 11:44"
+  }
+ ],
+ "matches": [
   {
    "source": "사람인",
    "title": "얼터너티브자산운용 업무지원팀 채용",
@@ -181,19 +538,6 @@
    "found": "2026-12-04 08:54"
   },
   {
-   "source": "사람인",
-   "title": "금융 경력이 없어도 가능 / 법인영업 채용 -여의도본사",
-   "company": "(주)케이핀코어기업금융인사이트",
-   "date": "2026-12-03",
-   "period": "",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728886",
-   "keywords": [
-    "해외"
-   ],
-   "snippet": "최고 수준의 보상 및 성과 중심 인센티브 제도 운영 ㆍ우수사원 해외연수 및 다양한 포상 프로그램 지원 ----------------",
-   "found": "2026-12-04 08:54"
-  },
-  {
    "source": "EY 한영",
    "title": "금융컨설팅본부 비즈니스 전략 컨설팅 인턴",
    "company": "EY한영",
@@ -206,6 +550,19 @@
    ],
    "snippet": "[담당업무] - 국내 금융기관 전략 프로젝트 수행 (전사전략, 해외사업, 신사업, 디지털전환, M&A 등) - 국내외 벤치마킹을 위",
    "found": "2026-12-04 20:12"
+  },
+  {
+   "source": "사람인",
+   "title": "[국내 최초의 GA] KFG 보험설계사 채용",
+   "company": "케이에프지(주)",
+   "date": "2026-12-05",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755424",
+   "keywords": [
+    "외국인"
+   ],
+   "snippet": "발견될 경우, 채용확정 이후라도 채용이 취소될 수 있습니다. ㆍ외국인의 경우, F 비자만 지원 가능합니다. D-10비자 지원 불가합니",
+   "found": "2026-12-06 11:44"
   }
  ],
  "log": [
@@ -923,6 +1280,70 @@
   },
   {
    "time": "2026-12-06 11:37",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:44",
+   "source": "사람인",
+   "checked": 150,
+   "hits": 1,
+   "status": "ok",
+   "note": "35 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-06 11:44",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 71,
+   "hits": 2,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:44",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 41,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-06 11:44",
+   "source": "Deloitte 안진",
+   "checked": 5,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:44",
+   "source": "PwC 삼일",
+   "checked": 2,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:44",
+   "source": "EY 한영",
+   "checked": 5,
+   "hits": 1,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:44",
+   "source": "KPMG 삼정",
+   "checked": 4,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:44",
    "source": "토스",
    "checked": 0,
    "hits": 0,
