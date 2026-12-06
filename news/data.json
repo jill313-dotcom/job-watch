@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-06 14:16",
+ "updated": "2026-12-06 14:46",
  "items": [
+  {
+   "src": "mk",
+   "name": "매일경제",
+   "region": "kr",
+   "lang": "ko",
+   "title": "은행장이 직접 문제 출제…하나은행 ‘외국환 골든벨’ 개최",
+   "summary": "하나은행은 지난 4일 서울 명동사옥에서 직원 외국환 역량 강화를 위한 지식 경연대회 ‘2026년 외국환 골든벨’ 결선을 열었다고 6일 밝혔다. 외국환 경연대회는 국내 금융권 최초의..",
+   "url": "https://www.mk.co.kr/news/economy/12227083",
+   "time": "2026-12-06 23:42",
+   "title_zh": "银行行长亲自提问...韩亚银行‘外汇金钟’举行",
+   "summary_zh": "韩亚银行6日宣布，4日在首尔明洞总部举行了强化员工外汇能力知识竞赛“2026年外汇金钟”决赛。此次外汇大赛在国内金融领域尚属首次。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "mk",
+   "name": "매일경제",
+   "region": "kr",
+   "lang": "ko",
+   "title": "“내년 수출 1.4조달러”…반도체 36.7% 늘고 자동차 1.4% 줄 듯",
+   "summary": "내년 수출 올해보다 18.6% 증가 2년 연속 1조달러 파란불 반도체 36.7%·컴퓨터 34.5% 증가 철강·자동차·석유제품은 수출 감소 우려한국 수출이 올해 처음 1조달러를 넘어..",
+   "url": "https://www.mk.co.kr/news/economy/12227082",
+   "time": "2026-12-06 23:36",
+   "title_zh": "“明年出口1.4万亿美元”……半导体预计增长36.7%，汽车预计下降1.4%。",
+   "summary_zh": "明年出口将比今年增长18.6%，连续第二年达到1万亿美元。半导体和计算机将增长36.7%，计算机将增长34.5%。对钢铁、汽车和石油产品出口下降的担忧。韩国今年出口额将首次突破1万亿美元...",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "mk",
+   "name": "매일경제",
+   "region": "kr",
+   "lang": "ko",
+   "title": "[단독] 英 채텀하우스 “韓 경제안보 전략 배워야”…조선·반도체 경쟁력 주목",
+   "summary": "英 왕립국제문제硏 경제안보보고서 韓사례로 ‘전략적 불가결성’ 확보권고 “조선업 경쟁력 활용 대미관세 협상력↑” 英정부에 韓과 경제안보 협력확대 제언세계적 권위의 외교·국제정치 연구..",
+   "url": "https://www.mk.co.kr/news/politics/12227081",
+   "time": "2026-12-06 23:33",
+   "title_zh": "【独家】英国查塔姆研究所：“我们必须学习韩国的经济和安全战略”……关注造船和半导体竞争力",
+   "summary_zh": "英国皇家国际事务研究所经济与安全报告：建议以韩国案例确保“战略不可或缺”“利用造船业竞争力增强与美国的关税谈判力量”建议英国政府扩大与韩国的经济和安全合作世界权威的外交和国际政治研究...",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "mk",
+   "name": "매일경제",
+   "region": "kr",
+   "lang": "ko",
+   "title": "李 대통령 ‘주가누르기 방지법’ 직접 수정 지시…靑 “독소조항 걷어내”",
+   "summary": "임광현 비서실장, SNS에 글 올려 “자본시장 정상화의 발판 다졌다” 李 대통령, SNS에 임광현 글 공유 “지배권 남용 없는 주주존중 문화”정부의 세제 개편안에 포함된 상속·증여..",
+   "url": "https://www.mk.co.kr/news/politics/12227077",
+   "time": "2026-12-06 23:22",
+   "title_zh": "李总统直接下令修改《股价压力防止法》……蓝色：“删除有毒条款”",
+   "summary_zh": "幕僚长林光贤在社交媒体上发文称，“我们为资本市场正常化奠定了基础。”李总统在社交媒体上分享了林光贤的帖子“尊重股东、不滥用控制权的文化”。遗产和赠与纳入政府税制改革计划。",
+   "added": "2026-12-06 14:46"
+  },
   {
    "src": "mk",
    "name": "매일경제",
@@ -4638,8 +4690,8 @@
    "summary": "(서울=연합뉴스) 이상서 기자 = 중소벤처기업연구원은 4일 일본 도쿄에서 일본 SMBC 그룹 계열의 일본종합연구소와 포괄적 협력에 관한 업무협약...",
    "url": "https://www.yna.co.kr/view/AKR20261204133900030",
    "time": "2026-12-04 16:16",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "中小企业研究开发院与日本综合研究所签署业务协议...两国悬而未决的问题联合研究",
+   "summary_zh": "（首尔=韩联社）记者李相瑞=4日，中小企业创业研究院与日本SMBC集团日本研究所在日本东京签署全面合作业务协议...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4651,8 +4703,8 @@
    "summary": "(서울=연합뉴스) 이도흔 기자 = 한국씨티은행은 한국의 구조적인 경상수지 흑자에 힘입어 원화 강세가 이어지면서 향후 6∼12개월 내 원/달러 환...",
    "url": "https://www.yna.co.kr/view/AKR20261204130200002",
    "time": "2026-12-04 16:15",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "花旗：“韩元兑美元汇率将跌至1,270韩元”",
+   "summary_zh": "（首尔=韩联社）记者Lee Do-heun=韩国花旗银行表示，由于韩国的结构性经常账户盈余，韩元继续走强，韩元/美元汇率将在未来6至12个月内上涨...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4664,8 +4716,8 @@
    "summary": "(서울=연합뉴스) 곽윤아 기자 = 한국거래소는 4일 하나, DB, NH아문디, 키움투자, 신한자산운용의 상장지수펀드(ETF) 5종목을 오는 8일...",
    "url": "https://www.yna.co.kr/view/AKR20261204133500008",
    "time": "2026-12-04 16:12",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "“AI半导体价值链投资”等5种ETF新上市",
+   "summary_zh": "（首尔 = 韩联社）记者 Kwak Yoon-ah = 韩国交易所将于 4 日上市 Hana、DB、NH Amundi、Kiwoom Investment 和 Shinhan Asset Management 的 5 只交易所交易基金 (ETF)...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4677,8 +4729,8 @@
    "summary": "(서울=연합뉴스) 한상용 기자 = 금융당국이 자회사 '쪼개기 상장'에 제동을 걸고 모회사 일반주주 보호를 강화한 가운데, 주주 이익을 이유로 카...",
    "url": "https://www.yna.co.kr/view/AKR20261204119000017",
    "time": "2026-12-04 16:12",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "Kakao阻止子公司在美上市以保护股东...1.5万亿国际纠纷强烈抵制",
+   "summary_zh": "（首尔=韩联社）记者Sang-yong Han=虽然金融当局对子公司“分拆上市”踩刹车，加强对母公司普通股东的保护，但公司...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4690,8 +4742,8 @@
    "summary": "(원주=연합뉴스) 임보연 기자 = 강원 원주시의회는 4일 지역업체 참여 확대 특별위원회 첫 회의를 열고 위원장에 홍기상 의원, 부위원장에 안경호...",
    "url": "https://www.yna.co.kr/view/AKR20261204133600062",
    "time": "2026-12-04 16:11",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "原州市议会成立特别委员会以扩大当地企业的参与",
+   "summary_zh": "（原州=韩联社）记者林宝妍=江原道 原州市议会4日召开了扩大地方企业参与特别委员会第一次会议，洪基相议员担任委员长，安敬浩担任副委员长...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4703,8 +4755,8 @@
    "summary": "(서울=연합뉴스) 한주홍 기자 = CJ그룹이 CJ제일제당[097950] 라이프스타일 식품사업부문 대표에 박린 전 식품한국 총괄을, 핵심소재사업부...",
    "url": "https://www.yna.co.kr/view/AKR20261204127200030",
    "time": "2026-12-04 16:10",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "CJ，2027年定期任命高管人员……晋升37名新管理领导人",
+   "summary_zh": "（首尔=韩联社）记者Han Joo-hong=CJ集团任命Food Korea前总经理Park Rin为CJ第一制糖首席执行官[097950]生活食品事业部和核心材料事业部...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4716,8 +4768,8 @@
    "summary": "(서울=연합뉴스) 채새롬 기자 = 하나금융그룹은 4일 개최된 그룹임원후보추천위원회에서 하나생명 대표이사 사장 후보로 남궁원 현 사장을 연임 추천...",
    "url": "https://www.yna.co.kr/view/AKR20261204128400002",
    "time": "2026-12-04 16:08",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "韩亚生命银行的南宫元和韩亚储蓄银行的杨东元再次被任命。",
+   "summary_zh": "（首尔=韩联社）记者Chae Sae-rom=韩亚金融集团4日举行的集团董事候选人推荐委员会上，推荐现任社长南宫元连任韩亚人寿首席执行官候选人。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4729,8 +4781,8 @@
    "summary": "(서울=연합뉴스) 채새롬 기자 = 4일 원/달러 환율이 장 중 한때 1,314원대까지 떨어지며 전날에 이어 2년 2개월 만의 최저치를 경신했다....",
    "url": "https://www.yna.co.kr/view/AKR20261204127400002",
    "time": "2026-12-04 16:08",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "韩元/美元汇率当天一度跌至1,314韩元...至少2年零2个月",
+   "summary_zh": "（首尔=韩联社）记者Chae Sae-rom=4日，韩元兑美元汇率在交易中一度跌至1,314韩元区间，继前一天之后突破了两年零两个月的最低点......",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4742,8 +4794,8 @@
    "summary": "(서울=연합뉴스) 임은진 이지헌 기자 = 국내 양자컴퓨터주와 사이버 보안주가 4일 미국 증시에서 관련주가 상승한 영향에 장 초반 상승했다가 하락...",
    "url": "https://www.yna.co.kr/view/AKR20261204038252008",
    "time": "2026-12-04 16:08",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "【精选个股】量子计算和安全股因加密系统担忧而上涨，但熊市中涨跌互现（第二次总体报告）",
+   "summary_zh": "（首尔=韩联社）记者Lim Eun-jin、Lee Ji-heon=由于美国股市相关股票上涨，国内量子计算机股和网络安全股4日早盘上涨，但随后下跌...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4755,8 +4807,8 @@
    "summary": "(서울=연합뉴스) 임은진 기자 = 코스피가 4일 장 중 급락하며 결국 7거래일 만에 최근 랠리를 종료했다.",
    "url": "https://www.yna.co.kr/view/AKR20261204049351008",
    "time": "2026-12-04 16:00",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "KOSPI 因 Open AI 的坏消息而停止......反弹将在 7 天后结束（综合）",
+   "summary_zh": "（首尔=韩联社）记者Eunjin Lim = KOSPI 4日交易中大幅下跌，最终结束了7个交易日后的近期涨势。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4768,8 +4820,8 @@
    "summary": "(서울=연합뉴스) 조승한 오지은 박건희 김미정 기자 = 미국 정부는 물론 주요 빅테크 기업들까지 인공지능(AI)의 위협으로 기존 암호화 기술이 ...",
    "url": "https://www.yna.co.kr/view/AKR20261204120500017",
    "time": "2026-12-04 15:57",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "从基于人工智能的密码威胁到大型科技警告……韩国政府和行业也在努力应对",
+   "summary_zh": "（首尔 = 韩联社）记者 Seung-han Cho、Geon-hee Oh、Geon-hee Park 和 Mi-jeong Kim = 由于人工智能 (AI) 的威胁，不仅美国政府，大型科技公司也在减少现有的加密技术......",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4794,8 +4846,8 @@
    "summary": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 4일 장중 하락전환해 전장보다 6% 넘게 내린 채 정규장...",
    "url": "https://www.yna.co.kr/view/AKR20261204041351008",
    "time": "2026-12-04 15:55",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "Samchunix，飙升4-7%区间，然后暴跌6%……短短7天内上涨趋势放缓（综合）",
+   "summary_zh": "（首尔=韩联社）记者Hwang Cheol-hwan=三星电子[005930]和SK海力士[000660]4日日内转跌，常规交易日收盘较前一交易日下跌逾6%...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4807,8 +4859,8 @@
    "summary": "(단위:만원, 주)",
    "url": "https://www.yna.co.kr/view/AKR20261204127800008",
    "time": "2026-12-04 15:45",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "[表]科斯达克顶级机构净买入（4天）",
+   "summary_zh": "（单位：万韩元、周）",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4820,8 +4872,8 @@
    "summary": "(단위:만원, 주)",
    "url": "https://www.yna.co.kr/view/AKR20261204127600008",
    "time": "2026-12-04 15:45",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "[表] 科斯达克外国净买入股票排名前列（第4位）",
+   "summary_zh": "（单位：万韩元、周）",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4833,8 +4885,8 @@
    "summary": "(단위:억원, 만주)",
    "url": "https://www.yna.co.kr/view/AKR20261204127700008",
    "time": "2026-12-04 15:45",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "【表】交易所机构净买入排名前列的个股（4天）",
+   "summary_zh": "（单位：亿韩元、万股）",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4846,8 +4898,8 @@
    "summary": "(단위:억원, 만주)",
    "url": "https://www.yna.co.kr/view/AKR20261204127500008",
    "time": "2026-12-04 15:45",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "【表】交易所外资净买入排名前列的个股（4天）",
+   "summary_zh": "（单位：亿韩元、万股）",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4859,8 +4911,8 @@
    "summary": "(서울=연합뉴스) 곽윤아 기자 = 내년도 지역화폐 예산 확대에 최근 강세를 보였던 코나아이[052400]가 4일에는 하락 마감했다.",
    "url": "https://www.yna.co.kr/view/AKR20261204043951008",
    "time": "2026-12-04 15:45",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "【精选个股】Kona I，因本币预算扩张飙升21%，随后倒闭（综合）",
+   "summary_zh": "（首尔=韩联社）记者郭尤娜=Kona I[052400]最近因明年本币预算扩大而表现强劲，4日收盘走低。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4872,8 +4924,8 @@
    "summary": "(서울=연합뉴스) 김유아 기자 = 코스피가 4일 7거래일만에 하락 마감했다.",
    "url": "https://www.yna.co.kr/view/AKR20261204125300008",
    "time": "2026-12-04 15:36",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "KOSPI，7个交易日后上涨趋势回落...收盘暴跌5%",
+   "summary_zh": "（首尔=韩联社）记者Kim Yu-ah=KOSPI 4日连续7个交易日收低。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4885,8 +4937,8 @@
    "summary": "(15:30)",
    "url": "https://www.yna.co.kr/view/AKR20261204125200002",
    "time": "2026-12-04 15:35",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "外汇汇率（截至12月4日15:30）",
+   "summary_zh": "（15:30）",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4898,8 +4950,8 @@
    "summary": "(단위:억원)",
    "url": "https://www.yna.co.kr/view/AKR20261204125100008",
    "time": "2026-12-04 15:35",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "[表]投资者交易趋势（4天）",
+   "summary_zh": "（单位：亿韩元）",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4911,8 +4963,8 @@
    "summary": "(",
    "url": "https://www.yna.co.kr/view/AKR20261204124100008",
    "time": "2026-12-04 15:34",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "【突发新闻】KOSPI，7个交易日后上涨趋势回落……暴跌5%收盘",
+   "summary_zh": "（",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4924,8 +4976,8 @@
    "summary": "(서울=연합뉴스) 설원태 기자 = 대만 TSMC에 대한 외국인 보유 지분이 20년 만에 최저 수준으로 떨어졌다.",
    "url": "https://www.yna.co.kr/view/AKR20261204118700009",
    "time": "2026-12-04 15:34",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "台积电外资持股量创20年来最低……美国芯片法规影响等",
+   "summary_zh": "（首尔=韩联社）记者Seol Won-tae=台湾台积电外资持股比例跌至20年来最低水平。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4937,8 +4989,8 @@
    "summary": "(",
    "url": "https://www.yna.co.kr/view/AKR20261204123800008",
    "time": "2026-12-04 15:33",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "[科斯达克] 711.39（收盘），下跌 44.74p (5.92%)",
+   "summary_zh": "（",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4950,8 +5002,8 @@
    "summary": "(",
    "url": "https://www.yna.co.kr/view/AKR20261204123700008",
    "time": "2026-12-04 15:33",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "[KOSPI] 下跌 276.72p (5.01%) 至 5,241.55（收盘）",
+   "summary_zh": "（",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4963,8 +5015,8 @@
    "summary": "(서울=연합뉴스) 김태종 기자 = 삼성증권[016360]은 최근 발생한 개인정보 유출 사고와 관련해 4일 개인정보 유출 추가 피해 예방 등 3가...",
    "url": "https://www.yna.co.kr/view/AKR20261204121900008",
    "time": "2026-12-04 15:32",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "三星证券向信息泄露客户提供每人3万韩元及赔偿保险",
+   "summary_zh": "（首尔=韩联社）记者金泰钟=三星证券[016360]4日针对最近发生的个人信息泄露事件采取了行动，包括防止因个人信息泄露造成的额外损失……",
    "added": "2026-12-06 14:16"
   },
   {
@@ -4976,8 +5028,8 @@
    "summary": "(",
    "url": "https://www.yna.co.kr/view/AKR20261204123100002",
    "time": "2026-12-04 15:30",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "[外汇] 韩元/美元汇率上涨1.4韩元至1,322.7韩元（截至15:30）",
+   "summary_zh": "（",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5041,8 +5093,8 @@
    "summary": "(서울=연합뉴스) 이성한 기자 = 미국 의회가 엔비디아의 인공지능(AI) 칩과 네덜란드 ASML의 반도체 장비에 대한 대(對)중국 수출 통제를 ...",
    "url": "https://www.yna.co.kr/view/AKR20261204112200009",
    "time": "2026-12-04 15:06",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "“美国国会同意将三项芯片监管法纳入《国防授权法》。”",
+   "summary_zh": "（首尔=韩联社）记者Seonghan Lee=美国国会对英伟达人工智能（AI）芯片和荷兰ASML半导体设备对华实施出口管制...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5054,8 +5106,8 @@
    "summary": "(서울=연합뉴스) 박수현 기자 = 양자컴퓨터가 가상자산의 암호체계를 무력화할 수 있다는 우려에 비트코인 가격이 한때 5만달러선까지 급락했으나 현...",
    "url": "https://www.yna.co.kr/view/AKR20261204113200002",
    "time": "2026-12-04 15:05",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "Tiger Research“无法用量子计算机破解比特币密码……抛售过度”",
+   "summary_zh": "（首尔=韩联社）记者 Park Soo-hyun = 由于担心量子计算机可能禁用虚拟资产的加密系统，比特币价格一度暴跌至 5 万美元水平，但目前...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5080,8 +5132,8 @@
    "summary": "(서울=연합뉴스) 강류나 기자 = 금융감독원이 최근 금융권에서 인공지능(AI)을 악용한 보안 위협이 커지자 대출중개법인에 정보기술(IT) 보안 ...",
    "url": "https://www.yna.co.kr/view/AKR20261204077200002",
    "time": "2026-12-04 15:00",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "随着人工智能黑客威胁的增加...金融监管局下令加强贷款经纪公司的安全",
+   "summary_zh": "（首尔=韩联社）记者Kang Ryu-na =随着金融领域滥用人工智能（AI）的安全威胁最近增加，金融监督院已责令贷款经纪公司提供信息技术（IT）安全...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5106,8 +5158,8 @@
    "summary": "(서울=연합뉴스) 김유아 기자 = 4일 오후 코스피와 코스닥이 낙폭을 확대 중인 가운데 양 시장에서 프로그램 매도호가 일시효력정지(매도 사이드카...",
    "url": "https://www.yna.co.kr/view/AKR20261204106451008",
    "time": "2026-12-04 14:56",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "继科斯达克之后，KOSPI也引发了大幅下跌的抛售边车（综合）",
+   "summary_zh": "（首尔=韩联社）记者Kim Yu-ah=4日下午，随着KOSPI和KOSDAQ跌幅扩大，两个市场的程序卖盘均暂停（卖sidecar...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5119,8 +5171,8 @@
    "summary": "GPU임대 네오클라우드 美람다 지난해 3월 시리즈D 투자 ‘대박’ AI보안·무인시스템 투자처 발굴신한투자증권이 미국 인공지능(AI) 인프라 기업 투자로 1년 만에 투자금의 두 배가..",
    "url": "https://www.mk.co.kr/news/stock/12225744",
    "time": "2026-12-04 14:56",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "【独家】“我吃了100%，一年赚了136亿韩元”……新韩证券的“幸运投资”是什么？",
+   "summary_zh": "GPU租赁 NeoCloud 美国 Lambda 去年 3 月 D 轮投资“大获成功” 发现 AI 安全和无人系统的投资目的地 新韩投资证券投资了一家美国人工智能 (AI) 基础设施公司，一年内投资额翻了一番。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5158,7 +5210,7 @@
    "summary": "",
    "url": "https://m.thebell.co.kr/m/newsview.asp?svccode=03&newskey=202612021337289960102229",
    "time": "2026-12-04 14:49",
-   "title_zh": "",
+   "title_zh": "[恢复扩张基金]三星管理层下订单，准备执行扩张基金...繁忙的管理行业",
    "summary_zh": "",
    "added": "2026-12-06 14:16"
   },
@@ -5171,8 +5223,8 @@
    "summary": "(",
    "url": "https://www.yna.co.kr/view/AKR20261204110800008",
    "time": "2026-12-04 14:44",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "【爆料】继科斯达克之后，KOSPI也抛售sidecar…暴跌4%区间",
+   "summary_zh": "（",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5197,8 +5249,8 @@
    "summary": "(서울=연합뉴스) 정주호 기자 = 오픈AI의 매출 성장이 최근 두 달간 정체돼 4분기 내부 목표에 못 미치고 있다고 월스트리트저널(WSJ)이 복...",
    "url": "https://www.yna.co.kr/view/AKR20261204106000009",
    "time": "2026-12-04 14:30",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "《华尔街日报》“开放式 AI 增长停滞……第四季度销售额未达到内部目标 20%”",
+   "summary_zh": "（首尔 = 韩联社）记者 Joo-ho Jeong = 《华尔街日报》（WSJ）报道称，过去两个月 OpenAI 的销售增长停滞不前，未达到第四季度的内部目标......",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5210,8 +5262,8 @@
    "summary": "(서울=연합뉴스) 강수지 기자 = 나이스신용평가가 2027년 대형 증권사의 실적이 올해보다 나빠질 것으로 4일 전망했다.",
    "url": "https://www.yna.co.kr/view/AKR20261204105000008",
    "time": "2026-12-04 14:30",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "尼斯信用评论“明年大型券商业绩将放缓……检查企业财务利润”",
+   "summary_zh": "（首尔=韩联社）记者Kang Su-ji=Nice信用评级4日预测，2027年大型证券公司的业绩将比今年更差。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5223,8 +5275,8 @@
    "summary": "(서울=연합뉴스) 코스닥 상장사 시큐레터[418250]는 운영자금 등 약 3억원을 조달하고자 제3자배정 유상증자를 결정했다고 4일 공시했다.",
    "url": "https://www.yna.co.kr/view/AKR20261204107200008",
    "time": "2026-12-04 14:28",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "SecuLetter，实收资本增资3亿韩元...转让给第三方租赁",
+   "summary_zh": "（首尔=韩联社）科斯达克上市公司SecuLetter[418250]4日宣布，决定通过第三方配股增加实收资本，筹集约3亿韩元（包括运营资金）。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5236,8 +5288,8 @@
    "summary": "(서울=연합뉴스) 황철환 기자 = 전 세계 인공지능(AI) 산업을 짓누르던 공포가 진정 국면에 접어들면서 6거래일 연속 우상향하던 코스피가 AI...",
    "url": "https://www.yna.co.kr/view/AKR20261204101400008",
    "time": "2026-12-04 14:26",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "原本上涨的KOSPI在“Open AI的礁石”上转向下跌……反弹会放缓吗？",
+   "summary_zh": "（首尔=韩联社）记者黄哲焕=随着全球人工智能（AI）行业的恐慌情绪进入平静阶段，连续6个交易日上涨的KOSPI指数...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5249,8 +5301,8 @@
    "summary": "(서울=연합뉴스) 김유아 기자 = 코스닥 지수가 4일 장중 5% 안팎의 급락세를 보이면서 코스닥 시장에서 프로그램 매도호가 일시효력정지(매도 사...",
    "url": "https://www.yna.co.kr/view/AKR20261204106400008",
    "time": "2026-12-04 14:24",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "科斯达克日间暴跌约 5%...激活卖出 sidecar",
+   "summary_zh": "（首尔=韩联社）记者Kim Yu-ah=由于科斯达克指数4日日间大幅下跌5%左右，科斯达克市场的卖出报价程序暂时中止（卖买...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5275,8 +5327,8 @@
    "summary": "(",
    "url": "https://www.yna.co.kr/view/AKR20261204104300008",
    "time": "2026-12-04 14:14",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "[突发新闻] 科斯达克指数暴跌 4.8%...激活卖出 sidecar",
+   "summary_zh": "（",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5288,8 +5340,8 @@
    "summary": "(서울=연합뉴스) 김유아 기자 = 4일 상승 출발했던 코스피가 장중 하락 전환했다.",
    "url": "https://www.yna.co.kr/view/AKR20261204081851008",
    "time": "2026-12-04 13:02",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "连续7个交易日上涨的KOSPI日内转跌……跌幅在2%范围内（综合）",
+   "summary_zh": "（首尔=韩联社）记者Kim Yu-ah=4日开始上涨的KOSPI指数在白天开始下跌。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5301,8 +5353,8 @@
    "summary": "(서울=연합뉴스) 박수현 기자 = 비트코인이 인공지능(AI) 발전으로 기존 암호 체계가 위협받을 수 있다는 우려에 급락하면서 한때 5만달러대까지...",
    "url": "https://www.yna.co.kr/view/AKR20261204080000002",
    "time": "2026-12-04 12:26",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "“AI威胁论”清算虚拟资产市场3万亿韩元……交易量“艾草”",
+   "summary_zh": "（首尔 = 韩联社）记者 Park Soo-hyun = 由于担心现有加密系统可能受到人工智能 (AI) 发展的威胁，比特币暴跌，一度跌至 5 万美元区间……",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5327,8 +5379,8 @@
    "summary": "(서울=연합뉴스) 김유아 기자 = 4일 상승 출발했던 코스피가 장중 하락 전환했다.",
    "url": "https://www.yna.co.kr/view/AKR20261204081800008",
    "time": "2026-12-04 12:03",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "连续7个交易日上涨的KOSPI日内转跌……跌幅1%",
+   "summary_zh": "（首尔=韩联社）记者Kim Yu-ah=4日开始上涨的KOSPI指数在白天开始下跌。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5340,8 +5392,8 @@
    "summary": "(서울=연합뉴스) 채새롬 기자 = 올해 3분기 국내 산업대출이 생산적 금융 확대와 기업 자금 수요 증가 등에 힘입어 34조원 넘게 늘면서 3년 ...",
    "url": "https://www.yna.co.kr/view/AKR20261204068500002",
    "time": "2026-12-04 12:00",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "第三季度工业贷款增加34.1万亿韩元...创3年来最大增幅",
+   "summary_zh": "（首尔=韩联社）记者Chae Sae-rom =今年第三季度，由于生产性金融扩张和企业资金需求增加，国内产业贷款增加超过34万亿韩元，连续三年增加...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5353,8 +5405,8 @@
    "summary": "(",
    "url": "https://www.yna.co.kr/view/AKR20261204081200008",
    "time": "2026-12-04 11:50",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "【突发新闻】KOSPI日内转跌并持平……科斯达克下跌2%",
+   "summary_zh": "（",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5366,8 +5418,8 @@
    "summary": "(서울=연합뉴스) 설원태 기자 = 올해 들어 3분기까지 S&amp;P 500 기업들이 자사주를 사상 최대 규모로 사들였다.",
    "url": "https://www.yna.co.kr/view/AKR20261204058300009",
    "time": "2026-12-04 11:46",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "标准普尔 500 指数公司创下今年最高股票回购纪录",
+   "summary_zh": "（首尔=韩联社）记者Seol Won-tae=今年第三季度，标准普尔500指数公司购买了历史上最大数量的库存股。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5379,8 +5431,8 @@
    "summary": "(서울=연합뉴스) 조현영 기자 = 코스피가 4일 7거래일 연속 상승 중인 가운데 '한국형 공포지수'로 불리는 코스피200 변동성지수(VKOSPI...",
    "url": "https://www.yna.co.kr/view/AKR20261204078600008",
    "time": "2026-12-04 11:43",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "KOSPI“波动率指数”连续7个交易日上涨而下跌",
+   "summary_zh": "（首尔=韩联社）记者Cho Hyun-young=随着KOSPI 4日连续7个交易日上涨，被称为“韩式恐惧指数”的KOSPI 200波动率指数（VKOSPI）...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5392,8 +5444,8 @@
    "summary": "(서울=연합뉴스) 4일 국고채 금리가 혼조세를 보이고 있다.",
    "url": "https://www.yna.co.kr/view/AKR20261204079800008",
    "time": "2026-12-04 11:42",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "国债利率参差不齐...3年期盘中年利率3.797%",
+   "summary_zh": "（首尔=韩联社）4日，国债利率呈现出好坏参半的走势。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5405,8 +5457,8 @@
    "summary": "(서울=연합뉴스) 정주호 기자 = 미국의 반도체 규제와 인공지능(AI) 안전 우려라는 이중 압박 속에서 중국 AI 업계가 첨단 모델의 공개 문턱...",
    "url": "https://www.yna.co.kr/view/AKR20261204074100009",
    "time": "2026-12-04 11:29",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "中国AI产业限制模型披露与实现芯片独立“双轨制”",
+   "summary_zh": "（首尔=韩联社）记者Joo-ho Jeong=在美国半导体法规和人工智能（AI）安全担忧的双重压力下，中国AI产业即将发布尖端模型……",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5418,8 +5470,8 @@
    "summary": "(서울=연합뉴스) 김유아 기자 = 코스피가 4일 장중 상승세를 이어가며 5,600선을 오르내리고 있다.",
    "url": "https://www.yna.co.kr/view/AKR20261204075600008",
    "time": "2026-12-04 11:28",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "KOSPI连续第7个交易日上涨，试图站稳5600点...上涨动力略显放缓",
+   "summary_zh": "（首尔=韩联社）记者Kim Yu-ah=KOSPI 4 日继续盘中上涨趋势，在 5600 点附近徘徊。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5431,8 +5483,8 @@
    "summary": "(샌프란시스코=연합뉴스) 권영전 특파원 = 인공지능(AI) 모델 '클로드' 개발사 앤트로픽의 주가가 6거래일 연속 상승세를 이어가며 신고가를 경...",
    "url": "https://www.yna.co.kr/view/AKR20261204075400091",
    "time": "2026-12-04 11:22",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "Antropic 股价再创新高……超越 Meta 市值，升至美国公司第 9 位",
+   "summary_zh": "（旧金山=韩联社）通讯员 Kwon Young-jeon = 人工智能（AI）模型“克劳德”开发商Antropic股价连续6个交易日持续上涨，创出新高...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5457,8 +5509,8 @@
    "summary": "(서울=연합뉴스) 정주호 기자 = 지난달 19일 나스닥에 상장한 앤트로픽이 한 달여 만에 나스닥100 지수에 편입된다.",
    "url": "https://www.yna.co.kr/view/AKR20261204069900009",
    "time": "2026-12-04 11:04",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "Antropic 21 日入选纳斯达克 100 指数...“被动资金需求：16 万亿韩元”",
+   "summary_zh": "（首尔=韩联社）记者Joo-ho Jeong=上个月19日在纳斯达克上市的Antropic，将在一个月左右被纳入纳斯达克100指数。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5470,8 +5522,8 @@
    "summary": "(전남광주=연합뉴스) 전승현 기자 = 광주은행은 전남광주통합특별시 신안군 흑산도에서 주민들에게 금융상담을 지원했다.",
    "url": "https://www.yna.co.kr/view/AKR20261204062900054",
    "time": "2026-12-04 11:02",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "光州银行、黑山岛金融咨询...寻找书籍和壁纸的支持",
+   "summary_zh": "（全南光州=韩联社）记者全承贤=光州银行为全罗南道新安郡黑山岛的居民提供金融咨询 光州统一特别市。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5483,8 +5535,8 @@
    "summary": "(서울=연합뉴스) 이도흔 기자 = IBK기업은행[024110]은 2026년 'IBK 혁신펀드' 위탁운용사 선정 계획을 공고하고 28일까지 제안서...",
    "url": "https://www.yna.co.kr/view/AKR20261204069400002",
    "time": "2026-12-04 10:59",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "韩国IBK产业银行2026年公开发行“IBK创新基金”受托管理至28日",
+   "summary_zh": "（首尔=韩联社）记者Lee Do-heun=韩国IBK产业银行[024110]宣布计划在2026年为“IBK创新基金”选择寄售经理，并于28日提交提案...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5509,8 +5561,8 @@
    "summary": "(서울=연합뉴스) 장하나 기자 = 한화시스템이 국방과학연구소와 초소형 위성체계 합성개구레이다(SAR) 군집위성 개발 계약을 맺었다고 4일 공시했...",
    "url": "https://www.yna.co.kr/view/AKR20261204061900003",
    "time": "2026-12-04 10:34",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "韩华系统公司签署价值3350亿韩元超小型SAR星座卫星开发合同",
+   "summary_zh": "（首尔=韩联社）记者张哈娜=韩华系统公司4日宣布，与国防发展厅签署了开发小型卫星系统合成孔径雷达（SAR）集群卫星的合同...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5522,8 +5574,8 @@
    "summary": "(서울=연합뉴스) 정주호 기자 = 틱톡 모회사인 중국 바이트댄스의 브라질 데이터센터 사업 대출이 차질을 빚고 있다고 블룸버그 통신이 복수의 소식...",
    "url": "https://www.yna.co.kr/view/AKR20261204029600009",
    "time": "2026-12-04 10:33",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "美国芯片监管蔓延至巴西……字节跳动数据中心贷款中断",
+   "summary_zh": "（首尔=韩联社）记者Joo-ho Jeong=彭博社多则消息称，TikTok的母公司中国字节跳动的巴西数据中心业务贷款遇到挫折……",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5535,8 +5587,8 @@
    "summary": "▲ 교보증권[030610]은 오는 8일 프리미어골드 대치센터에서 고객 초청 투자클래스를 개최한다고 4일 밝혔다. 1부에서는 박병창 MP파트너스 ...",
    "url": "https://www.yna.co.kr/view/AKR20261204060800008",
    "time": "2026-12-04 10:24",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "[公告板]教保证券在Premier Gold Daechi中心举办投资讲座",
+   "summary_zh": "▲教保证券[030610]4日宣布，将于8日在Premier Gold大地中心为客户举办投资讲座。在第 1 部分中，朴秉昌 MP Partners...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5548,8 +5600,8 @@
    "summary": "(서울=연합뉴스) 이도흔 기자 = 우리금융그룹은 우리은행과 우리PE자산운용이 프랑스 글로벌 투자은행 나틱시스(Natixis CIB)와 2억5천만...",
    "url": "https://www.yna.co.kr/view/AKR20261204058200002",
    "time": "2026-12-04 10:19",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "友利金融集团创建第二个全球私人贷款基金，价值3500亿韩元",
+   "summary_zh": "（首尔=韩联社）记者Lee Do-heun=友利金融集团、友利银行和友利PE资产管理公司与法国全球投资银行Natixis CIB签署了2.5亿韩元的合同...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5561,8 +5613,8 @@
    "summary": "(서울=연합뉴스) 이성한 기자 = 엔비디아가 주가 급락에 따른 핵심 인력의 이탈을 막기 위해 일부 직원들에게 2년 뒤 현금화할 수 있는 주식 보...",
    "url": "https://www.yna.co.kr/view/AKR20261204053300009",
    "time": "2026-12-04 10:13",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "NVIDIA“防止关键人员离职”……股票补偿",
+   "summary_zh": "（首尔=韩联社）记者Seonghan Lee=为了防止关键人员因股价大幅下跌而离职，NVIDIA给部分员工提供了两年后可以兑现的股票交易所...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5587,8 +5639,8 @@
    "summary": "(서울=연합뉴스) 임은진 기자 = 코스피가 연일 상승하며 연초 이후 최장 기간 랠리를 지속하고 있다.",
    "url": "https://www.yna.co.kr/view/AKR20261204049300008",
    "time": "2026-12-04 09:55",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "KOSPI连续7个交易日...年初以来最长涨势",
+   "summary_zh": "（首尔=韩联社）记者Eunjin Lim = KOSPI每天都在上涨，延续了年初以来最长的涨势。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5600,8 +5652,8 @@
    "summary": "▲ 대신자산운용은 정만성 대표가 불법사금융 피해를 예방하고 금융 취약계층을 보호하기 위한 '사람 살리는 금융' 릴레이 캠페인에 동참했다고 4일 ...",
    "url": "https://www.yna.co.kr/view/AKR20261204048900008",
    "time": "2026-12-04 09:49",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "[公告板]大新管理代表郑万成参加“金融救人”活动",
+   "summary_zh": "▲ 大信资产管理公司4日宣布，郑万成代表参加了“金融救人”接力活动，以防止非法民间融资造成的损害，保护经济弱势群体。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5613,8 +5665,8 @@
    "summary": "▲ 신협중앙회는 4일 저신용·저소득·저금리를 특징으로 하는 '3저(低) 맞춤형 신용대출' 상품을 출시했다고 밝혔다. 이번 상품은 차주별 신용도와...",
    "url": "https://www.yna.co.kr/view/AKR20261204047300002",
    "time": "2026-12-04 09:47",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "【公告栏】信用联社推出“低信用、低收入、低利率”三类信用贷款",
+   "summary_zh": "▲ 韩国信用社联合会4日宣布推出“三低定制信用贷款”产品，其特点是低信用、低收入、低利率。该产品基于每个借款人的信用评级...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5626,8 +5678,8 @@
    "summary": "(서울=연합뉴스) 임은진 이지헌 기자 = 사이버 보안 위협 우려로 미국 증시에서 양자컴퓨터주와 사이버 보안주가 상승한 영향에 국내 시장에서도 관...",
    "url": "https://www.yna.co.kr/view/AKR20261204038251008",
    "time": "2026-12-04 09:47",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "【精选个股】担心“AI加密系统威胁”，量子计算和安全股走强（综合）",
+   "summary_zh": "（首尔=韩联社）记者Lim Eun-jin、Lee Ji-heon=由于对网络安全威胁的担忧，美国股市量子计算机股和网络安全股上涨，国内市场也...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5639,8 +5691,8 @@
    "summary": "(서울=연합뉴스) 곽윤아 기자 = 내년도 지역화폐 예산이 확대 편성되자 코나아이[052400]가 4일 장 초반 8% 넘게 오르고 있다.",
    "url": "https://www.yna.co.kr/view/AKR20261204043900008",
    "time": "2026-12-04 09:40",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "[精选股票] Kona I，因本币预算扩张，早盘强势上涨 8%",
+   "summary_zh": "（首尔=韩联社）记者Kwak Yuna=随着明年本币预算扩大，Kona I[052400]4日早盘上涨逾8%。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5652,8 +5704,8 @@
    "summary": "(서울=연합뉴스) 김유아 기자 = 코스피가 4일 상승하며 장 초반 5,600선 안착을 시도하고 있다.",
    "url": "https://www.yna.co.kr/view/AKR20261204043100008",
    "time": "2026-12-04 09:39",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "KOSPI 连续第 7 个交易日上涨，日内重回 5,600 点大关...科斯达克指数持平（综合）",
+   "summary_zh": "（首尔=韩联社）记者Kim Yu-ah = KOSPI 4 日上涨，早盘试图稳定在 5,600 点水平。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5665,8 +5717,8 @@
    "summary": "(부산=연합뉴스) 오수희 기자 = 부산도시공사는 대저 공공주택지구 조성사업과 부산연구개발특구(첨단복합지구) 개발사업 추진과 관련해 행정안전부와 ...",
    "url": "https://www.yna.co.kr/view/AKR20261204044700051",
    "time": "2026-12-04 09:35",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "釜山城市开发公司获准发行5800亿韩元公共开发债券",
+   "summary_zh": "（釜山=韩联社）记者Soo-hee Oh=釜山市公社正在与行政安全部就大渚公共住房区创建项目和釜山R&D特区（高科技园区）开发项目进行合作...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5678,8 +5730,8 @@
    "summary": "▲ 가상자산 수탁기업 한국디지털에셋(KODA)은 한국은행 외환전산망과 연동하는 국경 간 가상자산 이전 보고 시스템을 자체 구축했다고 4일 밝혔다...",
    "url": "https://www.yna.co.kr/view/AKR20261204045100002",
    "time": "2026-12-04 09:34",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "[公告板]韩国数字资产建立与韩国银行外汇计算机网络连接的系统",
+   "summary_zh": "▲虚拟资产托管机构Korea Digital Asset（KODA）4日宣布，已建立与韩国银行外汇计算机网络相连的自有跨境虚拟资产转移报告系统...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5691,8 +5743,8 @@
    "summary": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 4일 장 초반 2∼4%대의 상승률을 보이며 7거래일 연속...",
    "url": "https://www.yna.co.kr/view/AKR20261204041300008",
    "time": "2026-12-04 09:27",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "【精选个股】三田、尼克斯早盘涨2-4%…连续7个交易日走强",
+   "summary_zh": "（首尔=韩联社）记者黄哲焕=三星电子[005930]和SK海力士[000660]4日早盘上涨2-4%，连续7个交易日...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5704,8 +5756,8 @@
    "summary": "(서울=연합뉴스) 조현영 기자 = 토스증권은 연금저축계좌 순입금액의 1%를 지원금으로 지급하는 이벤트를 진행한다고 4일 밝혔다.",
    "url": "https://www.yna.co.kr/view/AKR20261204037600008",
    "time": "2026-12-04 09:23",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "投币证券、养老金储蓄活动……“净存款额1%”缴3年",
+   "summary_zh": "（首尔=韩联社）记者赵贤英=托斯证券4日宣布，将举办养老金储蓄账户净存款额1%的活动作为补助。",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5717,8 +5769,8 @@
    "summary": "(서울=연합뉴스) 임은진 기자 = 사이버 보안 위협 우려로 미국 증시에서 양자컴퓨터주가 상승한 영향에 국내 시장에서도 관련주가 4일 장 초반 오...",
    "url": "https://www.yna.co.kr/view/AKR20261204038200008",
    "time": "2026-12-04 09:17",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "[特色股票]由于担心“人工智能加密系统威胁”，量子计算机股票表现强劲",
+   "summary_zh": "（首尔=韩联社）记者Eunjin Lim=由于担心网络安全威胁，美国股市量子计算机股票上涨，国内市场相关股票4日早盘也下跌...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5730,8 +5782,8 @@
    "summary": "(서울=연합뉴스) 송정은 기자 = 인공지능(AI) 수요에 힘입어 올해 3분기 글로벌 낸드플래시 매출이 역대 분기 최고치를 기록했다는 분석이 나왔...",
    "url": "https://www.yna.co.kr/view/AKR20261204037400003",
    "time": "2026-12-04 09:16",
-   "title_zh": "",
-   "summary_zh": "",
+   "title_zh": "“全球 NAND 第三季度销售额增长 23%，创历史新高……三星电子第一”",
+   "summary_zh": "（首尔=韩联社）记者Song Jeong-eun=分析显示，得益于人工智能（AI）需求，今年第三季度全球NAND闪存销量创下历史季度新高...",
    "added": "2026-12-06 14:16"
   },
   {
@@ -5795,7 +5847,7 @@
    "summary": "",
    "url": "https://m.thebell.co.kr/m/newsview.asp?svccode=07&newskey=202612011722198000107593",
    "time": "2026-12-04 07:48",
-   "title_zh": "",
+   "title_zh": "[thebell desk] CEO 阻止黑客攻击，当局予以反击",
    "summary_zh": "",
    "added": "2026-12-06 14:16"
   },
@@ -5834,7 +5886,7 @@
    "summary": "",
    "url": "https://m.thebell.co.kr/m/newsview.asp?svccode=01&newskey=202612021059509480101093",
    "time": "2026-12-04 07:00",
-   "title_zh": "",
+   "title_zh": "5家发电公司公债接近7万亿韩元……明年的采购也是负担。",
    "summary_zh": "",
    "added": "2026-12-06 14:16"
   },
@@ -5847,7 +5899,7 @@
    "summary": "",
    "url": "https://m.thebell.co.kr/m/newsview.asp?svccode=01&newskey=202612031709510680109528",
    "time": "2026-12-04 07:00",
-   "title_zh": "",
+   "title_zh": "韩国金融集团1.2万亿韩元公债需求确认，可能增加发行",
    "summary_zh": "",
    "added": "2026-12-06 14:16"
   },
@@ -5860,7 +5912,7 @@
    "summary": "",
    "url": "https://m.thebell.co.kr/m/newsview.asp?svccode=02&newskey=202612011017173960101821",
    "time": "2026-12-04 07:00",
-   "title_zh": "",
+   "title_zh": "[房屋分析| SK证券]新CEO制度之前的IB负责人更换...所有部门负责人均保留职务",
    "summary_zh": "",
    "added": "2026-12-06 14:16"
   },
@@ -5873,7 +5925,7 @@
    "summary": "",
    "url": "https://m.thebell.co.kr/m/newsview.asp?svccode=02&newskey=202612021021329640101817",
    "time": "2026-12-04 07:00",
-   "title_zh": "",
+   "title_zh": "[IPO Monitor] Siggenguru 选择 Kiwoom Securities 作为上市牵头经办人",
    "summary_zh": "",
    "added": "2026-12-06 14:16"
   },
@@ -5886,7 +5938,7 @@
    "summary": "",
    "url": "https://m.thebell.co.kr/m/newsview.asp?svccode=02&newskey=202612021529300400109462",
    "time": "2026-12-04 07:00",
-   "title_zh": "",
+   "title_zh": "[尤金集团证券扩张]李秉喆会长将其持有的Daol股份出售给尤金集团",
    "summary_zh": "",
    "added": "2026-12-06 14:16"
   },
@@ -6188,51 +6240,454 @@
    "title_zh": "11 月汽油价格下跌 16 便士，创有记录以来最大单月跌幅",
    "summary_zh": "尽管价格有所下降，但汽油和柴油价格仍然比美以与伊朗冲突之前贵得多。",
    "added": "2026-12-06 14:16"
+  },
+  {
+   "src": "bbc",
+   "name": "BBC 商业",
+   "region": "intl",
+   "lang": "en",
+   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+   "summary": "Publicly funded organisations and firms behind national infrastructure could be fined if they pay hackers.",
+   "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-03 09:52",
+   "title_zh": "医院、学校和发电厂将被禁止向黑客支付赎金",
+   "summary_zh": "国家基础设施背后的公共资助组织和公司如果向黑客付费，可能会被罚款。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU4aWk3VnMyQVBwYW9wQ1RMd28zaWtSYjZ4U0ZQVHFvV2pxclNRQUVQNEV6clc2cGM1a0lWQXhZZVhMQmR5OEtKMnBwdDlUWHM0elpYdlRHNzk1WDJwWVRVWHRpSlZjTURBRmtUYXBnb2c3THc1ZUdFZVdxNzVvdjFGRDlJTDFnV3BxT2h4WkttcFNsT3hqaHJ2dGJQTEQ4Uk9ya1dCYjI5OHZSSzdZY213MDBzVTVfNWhqMGRCd3lKdVVvbGdlRVRxdXhGTkx2OG9R?oc=5",
+   "time": "2026-12-03 09:40",
+   "title_zh": "据 The Information 报道，特斯拉因内存带宽问题而废弃 AI4.5 芯片",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "bbc",
+   "name": "BBC 商业",
+   "region": "intl",
+   "lang": "en",
+   "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+   "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+   "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-03 09:31",
+   "title_zh": "科技领袖表示，黄仁勋在英伟达的回归向女性发出了令人不安的信息",
+   "summary_zh": "这位科技巨头在上个月被迫辞职后，于 11 月 23 日再次回归领导 Nvidia。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "bbc",
+   "name": "BBC 商业",
+   "region": "intl",
+   "lang": "en",
+   "title": "'It used to be against my morals': The young defence entrepreneurs",
+   "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-03 09:08",
+   "title_zh": "“这曾经违背我的道德”：年轻的国防企业家",
+   "summary_zh": "乌克兰战争引发了全球年轻人创办国防部门初创企业的增长。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "bbc",
+   "name": "BBC 商业",
+   "region": "intl",
+   "lang": "en",
+   "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+   "summary": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+   "url": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-03 09:01",
+   "title_zh": "切尔西制造的杰米·莱恩：我花了很长时间才获得信誉",
+   "summary_zh": "Candy Kittens 创始人谈到走捷径和建立个人品牌的成本。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "EXCLUSIVE: China tested new space weapon in orbit in October, sources say",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOU1tdDN2VlRUX0ZvR2lqWi0xd3UxX0plTzY1Y1VvS1hUcEVzemFWSTNZUjJVWW9ZdEtpMTdJUE5iYnFTb01wS2J2Z3dEdFd6QUVqMTk2NUlSMHlnaE5nQVc3ajZJSHViYVpLTEluaV81cFIyb0FvX1lES0R5SDY4bFdkNlktYUxvTmZvck9SYzRtWW1aRTR1bnpFSWUwY1lBZlJmX3RrVDNta1F0TnI2dFF2bEY?oc=5",
+   "time": "2026-12-03 08:00",
+   "title_zh": "独家：消息人士称，中国十月在轨测试了新型太空武器",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "bbc",
+   "name": "BBC 商业",
+   "region": "intl",
+   "lang": "en",
+   "title": "Decision on Rosebank oil field likely to be pushed into next year",
+   "summary": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+   "url": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-03 07:37",
+   "title_zh": "罗斯班克油田的决定可能会推迟到明年",
+   "summary_zh": "事实证明，关于是否批准该油田的争论在工党议员中存在很大分歧。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "bbc",
+   "name": "BBC 商业",
+   "region": "intl",
+   "lang": "en",
+   "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+   "summary": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
+   "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-03 06:35",
+   "title_zh": "福特因潜在一氧化碳泄漏召回超过 700,000 辆汽车",
+   "summary_zh": "福特表示，车主“可以继续驾驶车辆”，但敦促人们对包括废气气味在内的问题保持警惕。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "Gulf oil exports edge down in November as ship attacks stay near record high",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1ZCTnhCbGRFOGljUWhYSXFtOHA1cXY0X2Q5QkNuVmJlamtJcmJ5UG5xZlVxTjdzTUFSWWQwNjdOMUxxWm92VDFNQ0dCa0h0dGU2LUhuQzhfbWt4OFNvX0ExcGc5WGxybDhMM1hNVGNxX2hVM1R0Tnl3RWIyUDVLX09YN3RGa1I0MllkaVJ0R3lvazMyb1lUN3k5VTRGSVVXU0g5SFUteTYwUlR0eUtBMXpvMXliaDB5VWRzejJnZw?oc=5",
+   "time": "2026-12-03 03:37",
+   "title_zh": "11月海湾石油出口小幅下降，因船舶袭击事件接近历史最高水平",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "bbc",
+   "name": "BBC 商业",
+   "region": "intl",
+   "lang": "en",
+   "title": "Open second bank account in case of cyber shutdown, Britons told",
+   "summary": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+   "url": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-02 23:48",
+   "title_zh": "英国人告诉我们，在网络关闭的情况下开设第二个银行账户",
+   "summary_zh": "人工智能部长告诉 BBC 人们应该考虑拥有两个银行账户作为预防措施。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "Fed to raise interest rates this month and again early next year",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
+   "time": "2026-12-02 22:49",
+   "title_zh": "美联储本月和明年初将再次加息",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "cnbc",
+   "name": "CNBC",
+   "region": "intl",
+   "lang": "en",
+   "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+   "summary": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
+   "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
+   "time": "2026-12-02 22:22",
+   "title_zh": "中国电动汽车公司表示，机器人将在短短 1-2 年内完成家务活",
+   "summary_zh": "小鹏汽车联合总裁顾布莱恩 (Brian Gu) 周四在接受 CNBC 采访时分享了他对人形机器人的预测。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "cnbc",
+   "name": "CNBC",
+   "region": "intl",
+   "lang": "en",
+   "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+   "summary": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
+   "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+   "time": "2026-12-02 22:21",
+   "title_zh": "黄仁勋回归英伟达表明中美人工智能竞赛不仅仅关乎芯片",
+   "summary_zh": "黄仁勋重新出任英伟达首席执行官表明，中美人工智能竞赛不仅关乎半导体，还关乎科技人才。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "cnbc",
+   "name": "CNBC",
+   "region": "intl",
+   "lang": "en",
+   "title": "China restricts exports of humanoid robots — and underlying tech",
+   "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+   "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "time": "2026-12-02 22:11",
+   "title_zh": "中国限制人形机器人及其基础技术的出口",
+   "summary_zh": "出口管制主要针对最强大的机器人，这是中国旨在限制本国技术走向海外的最新措施。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "bbc",
+   "name": "BBC 商业",
+   "region": "intl",
+   "lang": "en",
+   "title": "Warren Buffett: Not your average billionaire",
+   "summary": "The US magnate and philanthropist died aged 96 after a decades-long investing and business career that made him one of the wealthiest people on the planet.",
+   "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-02 14:40",
+   "title_zh": "沃伦·巴菲特：不是一般的亿万富翁",
+   "summary_zh": "这位美国大亨和慈善家在长达数十年的投资和商业生涯中去世，享年 96 岁，这使他成为地球上最富有的人之一。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "cnbc",
+   "name": "CNBC",
+   "region": "intl",
+   "lang": "en",
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "time": "2026-12-02 10:10",
+   "title_zh": "亿万富翁投资圣人沃伦·巴菲特去世，享年 96 岁",
+   "summary_zh": "沃伦·巴菲特是一位和蔼可亲的大亨和慈善家，成为世界上最富有和最受尊敬的投资者之一。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "bbc",
+   "name": "BBC 商业",
+   "region": "intl",
+   "lang": "en",
+   "title": "Could hackers take control of your car?",
+   "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+   "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-02 09:49",
+   "title_zh": "黑客可以控制你的汽车吗？",
+   "summary_zh": "汽车安全专家警告说，汽车受到黑客攻击的可能性越来越大。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "Tanker carrying Russian diesel moves away from US coast, shipping data shows",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc1ZOOFViNkZXWWFJaGEyZDI4UzhDRzlTckVmR1g2Z2ZuSk9DUE5iRlpxOXBRMGRlS0R3bFhRcVQwWUpZMDJGU0oxZVhnUHJXaUFnanBQYS1nZlU1eHZIaVFsM0lpaVU1aThJd2plLWRGNEZlN2dvdG5OcmM1MENMbk5TYzRQT2FIRG1DbEpzekFsSnBIOGtsektFRG1kbUZUS0JUUTZCZk1HN0FMdW8zUDdTQmpINHQ2RmZhcm1EVQ?oc=5",
+   "time": "2026-12-02 06:46",
+   "title_zh": "航运数据显示，装载俄罗斯柴油的油轮驶离美国海岸",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "NATO's new Arctic force drills with Finnish troops for first time",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOEQ2OERobVJULUlVek9hOUJ5UXpwTXp0N0FKUVdkLV83RXRhZEZaMFRKbmNscWRNQjQydk1nNzN3czZleHRMX0o3dllUX1VFTFh3LVJla2NIWlNzNkVuYVBOV0l6MXZ6VHF5UlQzdVdPZnJMcEFZZnVQZEdLWGxEZ2tOMlRtQ1RRNnFvLW90S1dWMnpnZWRIb0NGUjVFdDNiU2pjWmxtaVdKOG1VLVRXY0RSZWdBZHFmY3JsemNXZHM?oc=5",
+   "time": "2026-12-02 04:58",
+   "title_zh": "北约新北极部队首次与芬兰军队进行演习",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "EXCLUSIVE: Brazil eyes solo trade deal with Canada, breaking with Mercosur, sources say",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVh2MTk2Q3lkMzdibTlabDl5al9HVm84b2NTaU9XRUJpTldtdDF6Q0REeEhwckJsaWZxUmxRcXNFYlR2WlNoR3Z2SGNMMEg4eXRBQURqVDhVX2hwa2x1NkQ2NUwxdE13WlBlTk5pQkc3bXlzYmYxU3BlRGtiUWlGdkhhc05odmx2cVNVZFhYRkVtSUNfM0RVWXpCZU9sN1pVZVpwMld4eHRna00zNS1BVkYxYkQ5UndIaGRSUEVaNldETUFUbVFEc1VR?oc=5",
+   "time": "2026-12-02 03:49",
+   "title_zh": "独家：消息人士称，巴西考虑与加拿大达成单独贸易协议，与南方共同市场决裂",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "cnbc",
+   "name": "CNBC",
+   "region": "intl",
+   "lang": "en",
+   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+   "summary": "A Harris Poll commissioned by Dub found that 44% of Gen Z respondents had placed a sports bet in the past year, while just 29% invested.",
+   "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+   "time": "2026-12-02 02:09",
+   "title_zh": "民意调查发现，Z 世代更有可能投注体育而非投资",
+   "summary_zh": "Dub 委托进行的哈里斯民意调查发现，44% 的 Z 世代受访者在过去一年中进行过体育投注，而只有 29% 的人进行了投资。",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "Iceye open to Italian state role in Avio deal as Rome reviews bid, sources say",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ2g0ZnQwYVlfS1FQTkpfUWp5X04tN3NJLXRjVFU5ZFlNY0hQQzdNNTRZQ0R3eUxoX0czVS0tZjMxdm1odk9RZmsySjRuN2x4T09ELUhBU2pWMFd3WTZSVDd0NHJINmFvdnZQTWJRYTRQc0tJT2RicEp6OTlyTnp1aDF0dW05YTFDRVd3ZUpRbEI5UkRaNlhuRzBVdElNTDh0czFkT0NzU3JwT2RhYUxwQ3Iyd2E1Ym80NzFXWklqWjYtb19rZFhUeHRYOA?oc=5",
+   "time": "2026-12-02 02:00",
+   "title_zh": "消息人士称，随着罗马审查竞标，Iceye 对意大利政府在 Avio 交易中的角色持开放态度",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "bbc",
+   "name": "BBC 商业",
+   "region": "intl",
+   "lang": "en",
+   "title": "What in the World",
+   "summary": "The impact clothing dupes have on their original creators",
+   "url": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss",
+   "time": "2026-12-01 23:30",
+   "title_zh": "世界上有什么",
+   "summary_zh": "服装骗子对其原创者的影响",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "Nigeria's Dangote refinery shares jump 30% in record Africa IPO debut",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUkFBS3pJNkpjY3ZvNnR1eE4wbncyOFp0cV85bnVhdWdaNlJkclMtUzJMSkstdjZkOXM3cFcwQURsMjFLUUhzdDVoWUpOVEZzR3FIVUx2U1NNTVl0WG9VVV9VQnRMVGZuMkl6Z1h6cVdLWFJ5bjUyUFd5NURSWkRnRElOWE1qOUpQVkRQdm9PcFJjeW4xWjc3NE1qSnYwV2VlQ2ZZRlNQRE9iWk5HaUJVR3JTV29XQzN0QXg2WUJjVWVqZw?oc=5",
+   "time": "2026-12-01 23:28",
+   "title_zh": "尼日利亚丹格特炼油厂在非洲首次公开募股创纪录，股价上涨 30%",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "CVC, GIC in talks on $500 million Vietnam healthcare combination, sources say",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdGVaYzlla2NzNkw0ZUlKYUx0bm1nRGlnUDZCVk1yYTBwMHFVTzhYU3lFbUI1UDBkSzVjRnF0OG5VTmpKTUlHX2dzUFdpeURYRDlXaENnNFR0VEZ1THNqUE1pTnVhcGNHanRod1ZfdGNrZW8xUHFWSll4U2VTZTNyYjg3QmdxampqYkh2MU9POHBYU3hyNGNjY3JVY25wR0RpRHhWYzREdnpoRC1DZW1GZ2RVM1JBYUdfWFBackJfNDcydlYxTWNvSlJaRDc2QkpnOGYzRWJFYw?oc=5",
+   "time": "2026-12-01 19:47",
+   "title_zh": "消息人士称，CVC 与 GIC 正在就价值 5 亿美元的越南医疗保健合并进行谈判",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "German cybersecurity agency examines claim RSA-2048 encryption was cracked",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVpKdXF0UjlFMzMtT1J6TTNqSHZfV3F1Y1BickJuSmlzZm91cWppSEhiN2VsdDkzcTJ1UTVyOV9qTERIVVNteTYwSHZMeFd6eDVRV3lpdkl3UmlPMEc2QU5JSFJNS01hdmx3QkpwQlh3dWU2RklQdVB3UklQcVhEa2NmZFJDbmw4TzNVc0poTm9iTDVwV1U3ZHNWbHNhWFRjS2ZGOExiNmMwVXlMdUN2TFhqSHVmY0oxVFdTWUZXODRncFlLbjN5T29BN2dqZw?oc=5",
+   "time": "2026-12-01 01:16",
+   "title_zh": "德国网络安全机构正在调查 RSA-2048 加密被破解的说法",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "EXCLUSIVE: Ukraine considers grain transit by rail through Belarus to Baltic, sources say",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV0RPWUc5TFZJUndrRGVPbzZmZnY4bExXbEtpMVduUWxPZU82d3BDek5HQ25hUHpDTTNKZEkzM25PdnFOai1TOGx0MWpxQlpMVWZXMG5BZm5DYm85a3B5ZEZoNHg4dkxWbDNYTWJReFh2Y3kyMWVhQkZhaXRmMFdpaHJKdGtrXzRIOURRYk9ZVld5Z21MOVJNclRSSEFIdXlwaE9LdFI1U3plMnpRWDBHUVZmc244MlRlVFhwVFFGVDY4d3YxLVZFUEZR?oc=5",
+   "time": "2026-12-01 00:17",
+   "title_zh": "独家：消息人士称，乌克兰考虑通过白俄罗斯铁路将粮食运输到波罗的海",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "cnbc",
+   "name": "CNBC",
+   "region": "intl",
+   "lang": "en",
+   "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+   "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
+   "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+   "time": "2026-11-30 22:39",
+   "title_zh": "比尔·阿克曼 (Bill Ackman) 预计 2026 年年底将出现“牛市”",
+   "summary_zh": "这就是潘兴广场 (Pershing Square) 的比尔·阿克曼 (Bill Ackman) 认为今年将以强劲收官的原因",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "Tehran plans daily power cuts as Iran faces energy shortages",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDgwWk5vNzh2WFBPb3hTTjdsTkZkd3ZuYVctSjNzUXpfQmpYM3hsVGYybGFMZGMwbjltNGdiOUY1X2hBd2pvbnUzV0k3aEUtQkl3QkNoV0RVZHNxdGtyOU8wVThtUUZ4Q0NOd0N3UmgyVnlHNDFiTjM1MU9xbVhyS1owVTJTMC04TFdwdDRJSEZaQUJRMDBPTkgzWm9RSDRvYlAtNTlkTHF5Q2Vmb2c?oc=5",
+   "time": "2026-11-30 22:23",
+   "title_zh": "由于伊朗面临能源短缺，德黑兰计划每日断电",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "Morning Bid: Mr Huang goes to Washington",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjRHNmVIUUlGVmJ2Rm1heTI2Mk5aNEwxQVFFZUgzREpjNVpmRW52WlRTTDVBMXFnWmViaHZvcm9VN1ZtN21FSlhBZUVTTUxSLWRRN1pHR01HUzVBalRSa2h1bDBxX296dUlYN0JtUWVKNXpCZjJJWmwtMHlObjdDZkxIQQ?oc=5",
+   "time": "2026-11-30 14:31",
+   "title_zh": "早申：黄先生前往华盛顿",
+   "summary_zh": "",
+   "added": "2026-12-06 14:46"
+  },
+  {
+   "src": "bbc",
+   "name": "BBC 商业",
+   "region": "intl",
+   "lang": "en",
+   "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+   "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+   "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+   "time": "2026-11-30 09:20",
+   "title_zh": "为什么瓶装水恐慌暴露了印度在安全饮用水方面的挣扎",
+   "summary_zh": "印度最大的水品牌在监管机构称他们发现该品牌的样品不安全后做出了反击。",
+   "added": "2026-12-06 14:46"
   }
  ],
  "sources": [
   {
    "src": "cnbc",
    "name": "CNBC",
-   "new": 37,
+   "new": 6,
    "status": "ok",
    "note": ""
   },
   {
    "src": "bbc",
    "name": "BBC 商业",
-   "new": 29,
+   "new": 11,
    "status": "ok",
    "note": ""
   },
   {
    "src": "reuters",
    "name": "Reuters",
-   "new": 84,
+   "new": 14,
    "status": "ok",
    "note": ""
   },
   {
    "src": "yna",
    "name": "연합뉴스",
-   "new": 213,
+   "new": 0,
    "status": "ok",
    "note": ""
   },
   {
    "src": "mk",
    "name": "매일경제",
-   "new": 98,
+   "new": 4,
    "status": "ok",
    "note": ""
   },
   {
    "src": "thebell",
    "name": "thebell",
-   "new": 15,
+   "new": 0,
    "status": "ok",
    "note": ""
   }
  ],
- "untranslated": 76
+ "untranslated": 0
 }
