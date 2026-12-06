@@ -20,7 +20,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans SC
 .strip{background:#87CEFA;color:#fff;text-shadow:0 1px 2px rgba(20,70,120,.35);padding:calc(16px + env(safe-area-inset-top)) max(5vw,16px) 14px}
 .strip h1{margin:0;font:600 clamp(24px,6.4vw,32px)/1.15 "Space Grotesk","Noto Sans SC",sans-serif}
 .strip p{margin:4px 0 0;font-size:14px;opacity:.92}
-.top{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px max(4vw,14px) 8px;border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(10px + env(safe-area-inset-top)) max(4vw,14px) 8px;border-bottom:1px solid var(--line)}
 .search{width:100%;font:inherit;font-size:16px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--zone);color:var(--ink)}
 .search:focus{outline:2px solid var(--hit);outline-offset:1px}
 .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:8px;background:var(--zone);border-radius:12px;padding:4px}
@@ -75,9 +75,6 @@ details.bk summary{padding:12px 14px;color:var(--mute);cursor:pointer;min-height
 </style>
 </head>
 <body>
-<div class="strip">
-  <h1>韩语收集</h1>
-</div>
 
 <div class="top">
   <input class="search" id="q" type="search" placeholder="搜索中文或韩语…" autocomplete="off">
@@ -160,7 +157,7 @@ function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');cle
 function hl(s){const e=esc(s);if(!Q)return e;const q=esc(Q).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return e.replace(new RegExp(q,'gi'),m=>`<mark>${m}</mark>`)}
 
 const CAT_COLOR={'回复·确认':'#5AA9E6','汇报·共享':'#3CC4B0','请假':'#9CCC65','请求':'#7E9CD8',
-  '日常对话':'#F5C542','感情·撒娇':'#F48FB1','网络用语·俚语':'#FFA45B','单词':'#7BD389',
+  '日常对话':'#F5C542','感情·撒娇':'#F48FB1','网络用语·俚语':'#B39DDB','单词':'#7BD389',
   '改正的句子':'#F07167','语法笔记':'#4FC3F7','发音':'#C8A27A'};
 const EXTRA=['#FFB4A2','#80CBC4','#B5D99C','#F7D794','#90CAF9','#FFAB91','#A5D6A7','#CE93D8'];
 function colorOf(c){if(!c)return '#B0BEC5';if(CAT_COLOR[c])return CAT_COLOR[c];let h=0;for(const ch of c)h=(h*31+ch.charCodeAt(0))>>>0;return EXTRA[h%EXTRA.length]}
