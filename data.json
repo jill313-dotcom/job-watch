@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-06 11:44",
+ "lastChecked": "2026-12-06 12:32",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "35 条正文打不开，只按列表文字判断"
+   "note": "10 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -165,6 +165,15 @@
    "deadline": "2026-12-10",
    "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136659",
    "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴직원 채용",
+   "company": "유진자산운용(주)",
+   "date": "2026-12-04",
+   "deadline": "2026-12-07",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743637",
+   "found": "2026-12-06 12:32"
   }
  ],
  "newgrads": [
@@ -428,6 +437,141 @@
    "deadline": "2026-12-18",
    "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5268",
    "found": "2026-12-06 11:44"
+  },
+  {
+   "source": "사람인",
+   "title": "[유진자산운용] 기업투자본부 신입직원(계약직) 채용 공고",
+   "company": "유진자산운용(주)",
+   "date": "2026-12-04",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743899",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "[구로디지털단지역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)넥스젠파이낸스대부",
+   "date": "2026-12-04",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743853",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "[구로디지털단지역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)엔씨파이낸스대부",
+   "date": "2026-12-04",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743811",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "[KB손해보험] 인보험 서면심사/접수입력/세부입력 신입 및 경력 채용",
+   "company": "미래손해사정(주)",
+   "date": "2026-12-03",
+   "deadline": "2026-12-31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55742320",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "보험 금융 무경력에서 차세대 금융리더까지",
+   "company": "인카금융서비스(주)",
+   "date": "2026-12-03",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55740857",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "[중앙신용정보] NPL자산관리업무지원(Admin) 신입·경력 채용",
+   "company": "중앙신용정보(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55734702",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "2026년 하반기 부문별 채용",
+   "company": "삼진제약(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733791",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "[키움투자자산운용] 경영전략본부 팀원 모집",
+   "company": "키움투자자산운용(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55733773",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "보람손해사정(주) 신입사원 모집",
+   "company": "보람화재특종손해사정(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732827",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "[중앙신용정보] NPL자산관리(AM) 신입·경력 채용",
+   "company": "중앙신용정보(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732813",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "글로벌상품영업부문 신입/경력 채용",
+   "company": "엔에이치선물(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732065",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "해외영업부문 신입/경력 채용",
+   "company": "엔에이치선물(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731955",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "에스테틱사업팀, 개발팀, 제제연구1팀, QC팀, 공장지원팀 채용",
+   "company": "대화제약(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731778",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "리테일영업부문 신입/경력 채용",
+   "company": "엔에이치선물(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731757",
+   "found": "2026-12-06 12:32"
+  },
+  {
+   "source": "사람인",
+   "title": "기관영업부문 신입/경력 채용",
+   "company": "엔에이치선물(주)",
+   "date": "2026-12-03",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731571",
+   "found": "2026-12-06 12:32"
   }
  ],
  "matches": [
@@ -1336,6 +1480,70 @@
   },
   {
    "time": "2026-12-06 11:44",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 12:32",
+   "source": "사람인",
+   "checked": 56,
+   "hits": 6,
+   "status": "ok",
+   "note": "10 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-06 12:32",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 12:32",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-06 12:32",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 12:32",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 12:32",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 12:32",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 12:32",
    "source": "토스",
    "checked": 0,
    "hits": 0,
