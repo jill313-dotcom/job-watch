@@ -67,3 +67,15 @@ jobs:
           path: _site
       - id: pages
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # GitHub Pages 偶尔会临时出错：等一会儿自动再试，最多再试两次
+      - if: steps.pages.outcome == 'failure'
+        run: sleep 60
+      - id: pages2
+        if: steps.pages.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.pages.outcome == 'failure' && steps.pages2.outcome == 'failure'
+        run: sleep 120
+      - if: steps.pages.outcome == 'failure' && steps.pages2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
