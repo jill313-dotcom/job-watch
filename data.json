@@ -1,5 +1,5 @@
 {
- "lastChecked": "2026-12-06 11:33",
+ "lastChecked": "2026-12-06 11:37",
  "since": "2026-12-03",
  "sources": [
   {
@@ -1023,45 +1023,6 @@
    "found": "2026-12-04 08:54"
   },
   {
-   "source": "Deloitte 안진",
-   "title": "[딜로이트관세법인] 관세사 신입/경력",
-   "company": "딜로이트",
-   "date": "2026-12-04",
-   "period": "2026-12-04 ~ 2026-12-18",
-   "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5268",
-   "keywords": [
-    "글로벌"
-   ],
-   "snippet": "은 법적으로 독립된 별개의 법인입니다. DTTL(또한 “딜로이트 글로벌”이라 언급되는)은 고객에 대한 서비스 자체를 제공하지는 않습니다",
-   "found": "2026-12-04 20:12"
-  },
-  {
-   "source": "Deloitte 안진",
-   "title": "회계감사부문 국제통상그룹 인턴",
-   "company": "딜로이트",
-   "date": "2026-12-04",
-   "period": "2026-12-04 ~ 2027-01-01",
-   "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5267",
-   "keywords": [
-    "글로벌"
-   ],
-   "snippet": "은 법적으로 독립된 별개의 법인입니다. DTTL(또한 “딜로이트 글로벌”이라 언급되는)은 고객에 대한 서비스 자체를 제공하지는 않습니다",
-   "found": "2026-12-04 20:12"
-  },
-  {
-   "source": "Deloitte 안진",
-   "title": "세무자문본부 서류 검토 아르바이트",
-   "company": "딜로이트",
-   "date": "2026-12-04",
-   "period": "2026-12-04 ~ 2026-12-17",
-   "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5265",
-   "keywords": [
-    "글로벌"
-   ],
-   "snippet": "은 법적으로 독립된 별개의 법인입니다. DTTL(또한 “딜로이트 글로벌”이라 언급되는)은 고객에 대한 서비스 자체를 제공하지는 않습니다",
-   "found": "2026-12-04 20:12"
-  },
-  {
    "source": "EY 한영",
    "title": "금융컨설팅본부 비즈니스 전략 컨설팅 인턴",
    "company": "EY한영",
@@ -1727,6 +1688,70 @@
   },
   {
    "time": "2026-12-06 11:33",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:37",
+   "source": "사람인",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:37",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:37",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-06 11:37",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:37",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:37",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:37",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:37",
    "source": "토스",
    "checked": 0,
    "hits": 0,
