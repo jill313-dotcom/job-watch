@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="财经新闻">
+<meta name="theme-color" content="#ffffff">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>财经新闻</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e151b);--ink:light-dark(#14212b,#e6eef4);--mute:light-dark(#5b6b78,#9aacba);--zone:light-dark(#EEF7FD,#142430);--line:light-dark(#D3EAF8,#21384a);--hit:light-dark(#1C6EA4,#7cc4f2);--cream:light-dark(#FFF6D5,#2a2516);--cline:light-dark(#F3E3A6,#4a4020)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,"PingFang SC","Noto Sans SC","Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(10px + env(safe-area-inset-top)) max(4vw,14px) 8px;border-bottom:1px solid var(--line)}
+.search{width:100%;font:inherit;font-size:16px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--zone);color:var(--ink)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:8px;background:var(--zone);border-radius:12px;padding:4px}
+.seg button{font:inherit;font-size:14px;border:0;border-radius:9px;padding:7px 0;background:transparent;color:var(--mute);min-height:38px}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.mlab{font-size:12px;color:var(--mute);margin:8px 2px 0}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font:inherit;font-size:13px;border-radius:99px;padding:5px 12px;min-height:34px;background:var(--bg);border:1px solid var(--line);color:var(--ink);white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--hit);color:#fff;border-color:var(--hit)}
+.chip.s{border-color:var(--c)}.chip.s::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:6px;vertical-align:1px}
+.chip.s[aria-pressed=true]{background:var(--c);color:#14212b}.chip.s[aria-pressed=true]::before{background:#fff}
+.band{padding:6px max(4vw,14px) calc(40px + env(safe-area-inset-bottom));max-width:820px;margin:0 auto}
+.today{margin-top:10px;border-radius:14px;background:var(--zone);padding:12px 14px}
+.today b{font-size:14px}
+.today .w{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.wc{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:6px 10px;font-size:14px}
+.wc span{color:var(--mute);margin-left:6px;font-size:13px}
+details.box{border:1px solid var(--line);border-radius:14px;margin-top:10px}
+details.box>summary{list-style:none;cursor:pointer;padding:12px 14px;min-height:48px;display:flex;align-items:center;gap:8px;font-weight:600}
+details.box>summary::-webkit-details-marker{display:none}
+details.box>summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid var(--mute);border-bottom:2px solid var(--mute);transform:rotate(45deg)}
+details.box[open]>summary::after{transform:rotate(-135deg)}
+details.box>summary small{font-weight:400;color:var(--mute)}
+details.nb{background:var(--cream);border-color:var(--cline)}
+.kb{padding:0 14px 12px}
+.nbr{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:8px 0;border-top:1px solid var(--cline);font-size:15px}
+.nbr small{grid-column:1;color:var(--mute);font-size:12px}
+.nbr button{grid-row:1/3;grid-column:2;font:inherit;font-size:12px;border:1px solid var(--cline);background:var(--bg);border-radius:8px;color:#C2410C;min-height:34px;padding:0 10px}
+.btn{font:inherit;font-size:14px;min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--hit);padding:0 14px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.tip{font-size:12px;color:var(--mute);margin-top:6px;line-height:1.5}
+.day{font-size:13px;color:var(--mute);font-weight:600;margin:18px 2px 4px}
+.it{border-top:1px solid var(--line);padding:12px 2px;display:grid;grid-template-columns:1fr auto;gap:2px 8px}
+.t1{font-size:17px;line-height:1.45;font-weight:600}
+.t1 a{color:var(--ink);text-decoration:none}
+.t2{font-size:14px;color:var(--mute);margin-top:3px}
+.sum{font-size:14px;margin-top:5px;opacity:.85;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.reveal{font:inherit;font-size:13px;margin-top:6px;border:1px dashed var(--line);background:var(--zone);color:var(--mute);border-radius:8px;padding:5px 10px;min-height:34px;justify-self:start}
+.meta{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:12px;color:var(--mute);margin-top:6px}
+.meta .src::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c);margin-right:5px;vertical-align:1px}
+.meta a{color:var(--hit);text-decoration:none}
+.star{appearance:none;border:0;background:transparent;font-size:22px;width:44px;height:44px;margin:-8px -8px 0 0;color:light-dark(#b9c3cc,#4d5d6b)}
+.star[aria-pressed=true]{color:#F2B416}
+.new{display:inline-block;font:700 11px/1 -apple-system,sans-serif;color:#fff;background:#E53935;border-radius:5px;padding:3px 6px;margin-right:6px;vertical-align:2px;letter-spacing:.5px}
+.hitk{display:inline-block;font-size:11px;color:#fff;background:#1C6EA4;border-radius:6px;padding:1px 6px;margin-right:4px}
+.term{border-bottom:2px dotted var(--hit);cursor:pointer}
+.term.saved{background:light-dark(#FFF0B8,#4a3f12);border-radius:3px}
+.pop{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(92vw,420px);background:var(--bg);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 30px rgba(20,40,60,.25);padding:14px 16px;z-index:20}
+.pop[hidden]{display:none}
+.pop b{font-size:20px}
+.pop .zh{font-size:16px;margin-top:2px}
+.pop .row{display:flex;gap:8px;margin-top:12px}
+.pop button{flex:1;font:inherit;font-size:14px;min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.pop button.pri{background:#1C6EA4;border-color:#1C6EA4;color:#fff}
+.cbar{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--mute);font-size:13px;padding:14px 2px 2px}
+.cbar label{display:flex;align-items:center;gap:6px;white-space:nowrap}.cbar input{width:18px;height:18px;accent-color:#1C6EA4}
+.kwl{display:flex;flex-wrap:wrap;gap:6px}
+.kwc{display:inline-flex;align-items:center;border-radius:99px;border:1px solid var(--hit);background:var(--zone);overflow:hidden}
+.kwc[aria-pressed=true]{background:var(--hit)}.kwc[aria-pressed=true] .kn{color:#fff}
+.kwc .kn{font:inherit;font-size:13px;border:0;background:transparent;color:var(--ink);padding:6px 4px 6px 12px;min-height:34px}
+.kwc .kx{font:inherit;font-size:13px;border:0;background:transparent;color:var(--mute);padding:6px 10px 6px 6px;min-height:34px}
+.kwc[aria-pressed=true] .kx{color:#d6e9f8}
+.kadd{display:flex;gap:8px;margin-top:10px}
+.kadd input{flex:1;font:inherit;font-size:16px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--zone);color:var(--ink)}
+.ksug h4{font-size:12px;color:var(--mute);margin:12px 0 6px;font-weight:600}
+.ksug .g{display:flex;flex-wrap:wrap;gap:6px}
+.ksug button{font:inherit;font-size:13px;border-radius:99px;padding:4px 10px;min-height:32px;border:1px dashed var(--line);background:var(--bg);color:var(--ink)}
+.fl{font-size:13px;color:var(--hit);padding:6px 2px 0}
+.empty{color:var(--mute);text-align:center;padding:40px 10px}
+.foot{margin-top:24px;font-size:12px;color:var(--mute);text-align:center}
+textarea.bk{width:100%;min-height:80px;margin-top:8px;font:12px/1.4 ui-monospace,monospace;border-radius:10px;border:1px solid var(--line);background:var(--zone);color:var(--ink);padding:8px}
+.toast{position:fixed;left:50%;bottom:calc(30px + env(safe-area-inset-bottom));transform:translateX(-50%);background:rgba(20,33,43,.92);color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<div class="top">
+  <input class="search" id="q" type="search" placeholder="搜索新闻（中文、英文、韩文都可以）" autocomplete="off">
+  <div class="seg" id="seg">
+    <button type="button" data-r="all" aria-pressed="true">全部</button>
+    <button type="button" data-r="intl" aria-pressed="false">International</button>
+    <button type="button" data-r="kr" aria-pressed="false">한국</button>
+  </div>
+  <div class="mlab">阅读方式</div>
+  <div class="seg" id="mode">
+    <button type="button" data-m="zh" aria-pressed="false">中文</button>
+    <button type="button" data-m="bi" aria-pressed="true">原文 + 中文</button>
+    <button type="button" data-m="ch" aria-pressed="false">原文</button>
+  </div>
+  <div class="chips" id="srcs"></div>
+</div>
+
+<div class="band">
+  <div class="today"><b>📌 今天新闻里的高频词</b><div class="w" id="today"></div></div>
+
+  <details class="box" id="kwBox"><summary>🔑 关键词 <small id="kwN"></small></summary>
+    <div class="kb">
+      <div class="tip" style="margin:0 0 8px">点关键词：只看这个词的新闻；点 ✕：删除。</div>
+      <div class="kwl" id="kwList"></div>
+      <div class="kadd"><input id="kwIn" placeholder="自己加：배터리/battery/电池"><button type="button" class="btn" id="kwAdd">添加</button></div>
+      <div class="tip">第一个是名字，用「/」隔开同一个意思的不同写法，中文、英文、韩文都能一起找到。</div>
+      <div class="ksug" id="kwSug"></div>
+    </div>
+  </details>
+
+  <details class="box nb" id="nbBox"><summary>📒 生词本 <small id="nbN"></small></summary>
+    <div class="kb"><div id="nbList"></div>
+      <div class="btns"><button type="button" class="btn" id="toKr">复制给韩语收集</button></div>
+      <div class="tip">点「复制给韩语收集」→ 打开韩语收集 →「备份 / 恢复」→ 粘贴 →「恢复」，韩语的词就会加进「公司用 · 财经词汇」。</div>
+    </div>
+  </details>
+
+  <details class="box" id="favBox"><summary>⭐ 收藏的新闻 <small id="favN"></small></summary><div class="kb" id="favList"></div></details>
+
+  <div class="cbar"><span id="cnt"></span><label><input type="checkbox" id="onlyKw">只看关键词</label></div>
+  <div class="fl" id="kwFilter" hidden></div>
+  <div id="list"></div>
+
+  <details class="box" style="margin-top:28px"><summary style="font-weight:400;color:var(--mute)">备份 / 恢复</summary>
+    <div class="kb"><div class="tip" style="margin-top:0">关键词、生词本、收藏都存在这台手机上。换手机前点「复制备份」，存到备忘录里；以后粘贴回来点「恢复」。</div>
+      <div class="btns"><button type="button" class="btn" id="exp">复制备份</button><button type="button" class="btn" id="imp">恢复</button></div>
+      <textarea class="bk" id="bkt" placeholder="恢复时把备份内容粘贴到这里"></textarea></div>
+  </details>
+  <div class="foot" id="foot"></div>
+</div>
+
+<div class="pop" id="pop" hidden>
+  <b id="pW"></b> <span id="pL" style="color:var(--mute);font-size:13px"></span>
+  <div class="zh" id="pZ"></div>
+  <div class="row"><button type="button" id="pClose">关闭</button><button type="button" class="pri" id="pSave">加入生词本</button></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),1800)};
+const COLOR={cnbc:'#5AA9E6',bbc:'#F07167',reuters:'#FFA45B',yna:'#3CC4B0',mk:'#F5C542',thebell:'#B39DDB'};
+const GL={
+ '기준금리':'基准利率','금리':'利率','환율':'汇率','코스피':'KOSPI 综合指数','코스닥':'KOSDAQ 指数','외국인':'外国人 / 外资','순매수':'净买入','순매도':'净卖出',
+ '상장':'上市','공모':'公开募集','유상증자':'有偿增资（增发）','인수':'收购','합병':'合并','실적':'业绩','영업이익':'营业利润','매출':'销售额','반도체':'半导体',
+ '물가':'物价','수출':'出口','수입':'进口','증권':'证券','자산운용':'资产管理','사모펀드':'私募基金','채권':'债券','부동산':'房地产','대출':'贷款','투자':'投资',
+ '주가':'股价','시가총액':'市值','배당':'分红','적자':'亏损 / 赤字','흑자':'盈利 / 顺差','금융위':'金融委员会','한국은행':'韩国银行（央行）','은행':'银行','보험':'保险',
+ '조기정산':'提前结算','보조금':'补贴','증설':'扩建','경제':'经济','성장률':'增长率','관세':'关税','무역':'贸易','부채':'负债','지분':'股份','매각':'出售','단독':'独家',
+ 'inflation':'通货膨胀','interest rate':'利率','rates':'利率','Fed':'美联储','earnings':'财报 / 盈利','revenue':'营收','tariff':'关税','tariffs':'关税','stocks':'股票',
+ 'shares':'股价 / 股份','bond':'债券','bonds':'债券','yield':'收益率','yields':'收益率','recession':'经济衰退','IPO':'首次公开募股','merger':'合并','acquisition':'收购',
+ 'deal':'交易','outlook':'前景','rally':'上涨','slump':'暴跌','tumble':'大跌','deficit':'赤字','GDP':'国内生产总值','oil':'石油','crude':'原油','central bank':'央行',
+ 'layoffs':'裁员','valuation':'估值','investors':'投资者','Wall Street':'华尔街','S&P 500':'标普 500 指数','Nasdaq':'纳斯达克','stimulus':'刺激政策',
+ 'supply chain':'供应链','chip':'芯片','chips':'芯片','AI':'人工智能','market':'市场','markets':'市场','economy':'经济','growth':'增长','debt':'债务','profit':'利润',
+ 'sanctions':'制裁','exports':'出口','bitcoin':'比特币','crypto':'加密货币','bank':'银行','banks':'银行','trade':'贸易','prices':'价格','jobs':'就业'
+};
+const SUGG={
+ 'IB·资本市场':{'主承销':['주관사','대표주관','공동주관','underwriter','bookrunner'],'IPO流程':['수요예측','공모가','예비심사','상장예비심사','증권신고서','book building','bookbuilding'],
+   '增发·发债':['유상증자','회사채','전환사채','교환사채','메자닌','CB','EB','BW','bond issuance','share sale','follow-on'],'收购融资':['인수금융','LBO','leveraged buyout','acquisition financing'],
+   'M&A流程':['우선협상대상자','본입찰','예비입찰','공개매수','경영권','매각주관','tender offer','bidder'],'估值·尽调':['밸류에이션','기업가치','실사','valuation','due diligence'],
+   '重组':['구조조정','워크아웃','기업회생','restructuring','bankruptcy'],'SPAC':['스팩','SPAC'],
+   '韩国券商IB':['한국투자증권','NH투자증권','미래에셋증권','KB증권','삼성증권'],'外资投行':['Goldman Sachs','Morgan Stanley','JPMorgan','골드만삭스','모건스탠리','JP모간'],
+   '监管·交易所':['금융감독원','금감원','한국거래소','KRX','SEC'],'排名':['리그테이블','league table']},
+ '投资·交易':{'投资':['투자','invest'],'并购':['M&A','인수','합병','acquisition','merger','takeover'],'出售':['매각','divest','sale of'],'IPO':['IPO','상장','공모','listing'],'私募基金':['사모펀드','PEF','private equity'],'风投':['VC','벤처캐피탈','venture capital','스타트업','startup']},
+ '宏观':{'利率':['금리','기준금리','interest rate','rate cut','rate hike','rates'],'汇率':['환율','달러','exchange rate','dollar','won'],'通胀':['물가','인플레이션','inflation','CPI'],'美联储':['Fed','FOMC','연준','Powell'],'韩国央行':['한국은행','한은','Bank of Korea'],'关税':['관세','tariff']},
+ '市场':{'股市':['코스피','코스닥','증시','주가','stocks','Wall Street','S&P','Nasdaq'],'债券':['채권','국채','bond','yield','Treasury'],'原油':['유가','원유','oil','crude','OPEC']},
+ '中国':{'中国':['중국','China','Chinese','中国','베이징','Beijing'],'人民币':['위안','yuan','renminbi'],'香港':['홍콩','Hong Kong']},
+ '行业':{'半导体':['반도체','chip','semiconductor','삼성전자','SK하이닉스','Nvidia'],'AI':['AI','인공지능'],'电池':['배터리','이차전지','battery'],'证券业':['증권','자산운용','브로커','securities','asset management']}
+};
+const ALLSUG=Object.assign({},...Object.values(SUGG));
+const DEFAULT_KW=['主承销','IPO流程','M&A流程','增发·发债','收购融资','韩国券商IB','投资','并购','出售','IPO','私募基金','风投','利率','汇率','通胀','美联储','韩国央行','关税','股市','债券','原油'];
+const TERMS=Object.keys(GL).sort((a,b)=>b.length-a.length);
+const reEsc=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const TRE=new RegExp(TERMS.map(t=>/^[A-Za-z&0-9 ]+$/.test(t)?'\\b'+reEsc(t)+'\\b':reEsc(t)).join('|'),'g');
+const key=t=>TERMS.find(k=>k.toLowerCase()===t.toLowerCase())||t;
+
+let D={items:[]},R='all',M=ls.get('nw_mode','bi'),S='',Q='',KF='';
+let KW=ls.get('nw_kw',null)||DEFAULT_KW.map(n=>({name:n,terms:ALLSUG[n]||[]}));
+let FAV=ls.get('nw_fav',[]),NB=ls.get('nw_nb',[]);
+const PREV_SEEN=ls.get('nw_seen','');   // last data version the user saw
+const SHOWN=new Set();
+$('onlyKw').checked=ls.get('nw_only',false);
+[...$('mode').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===M));
+
+const saveKw=()=>ls.set('nw_kw',KW),saveFav=()=>ls.set('nw_fav',FAV),saveNb=()=>ls.set('nw_nb',NB);
+const nowKST=()=>new Date(Date.now()+9*36e5).toISOString().slice(0,16).replace('T',' ');
+const ago=t=>{const d=new Date(t.replace(' ','T')+':00+09:00'),m=Math.round((Date.now()-d)/6e4);
+  if(m<1)return '刚刚';if(m<60)return m+' 分钟前';if(m<1440)return Math.floor(m/60)+' 小时前';return t.slice(5,16)};
+const dayLabel=t=>{const k=t.slice(0,10),n=nowKST().slice(0,10),y=new Date(Date.now()+9*36e5-864e5).toISOString().slice(0,10);
+  return k===n?'今天':k===y?'昨天':k.slice(5).replace('-','月')+'日'};
+const txt=x=>[x.title,x.summary,x.title_zh,x.summary_zh].join(' ').toLowerCase();
+function matchK(k,t){return [k.name,...(k.terms||[])].some(w=>{const lw=String(w).toLowerCase();if(!lw)return false;
+  return /^[a-z&0-9 .]+$/.test(lw)&&lw.length<=4?new RegExp('\\b'+reEsc(lw)+'\\b').test(t):t.includes(lw)})}
+const kwHit=x=>{const t=txt(x);return KW.filter(k=>matchK(k,t)).map(k=>k.name)};
+const isNew=x=>PREV_SEEN&&x.added&&x.added>PREV_SEEN;
+const saved=w=>NB.some(n=>n.w===w);
+const mark=s=>esc(s).replace(TRE,m=>{const k=key(m);return `<span class="term${saved(k)?' saved':''}" data-t="${esc(k)}">${m}</span>`});
+
+function card(x){
+  const o=x.title,z=x.title_zh||x.title,os=x.summary||'',zs=x.summary_zh||'',show=SHOWN.has(x.url),hk=kwHit(x);
+  const nw=isNew(x)?'<span class="new">NEW</span>':'';
+  const link=h=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${h}</a>`;
+  let b='';
+  if(M==='zh') b=`<div class="t1">${nw}${link(esc(z))}</div>${x.title_zh?`<div class="t2">${mark(o)}</div>`:''}${(zs||os)?`<div class="sum">${esc(zs||os)}</div>`:''}`;
+  else if(M==='bi') b=`<div class="t1">${nw}${link(mark(o))}</div>${x.title_zh?`<div class="t2">${esc(z)}</div>`:''}${os?`<div class="sum">${mark(os)}</div>`:''}`;
+  else b=`<div class="t1">${nw}${link(mark(o))}</div>${os?`<div class="sum">${mark(os)}</div>`:''}`+
+    (show?`<div class="t2">${esc(z)}</div>${zs?`<div class="sum" style="color:var(--mute)">${esc(zs)}</div>`:''}`:`<button class="reveal" type="button" data-show="${esc(x.url)}">看中文</button>`);
+  return `<div class="it"><div style="display:grid">${hk.length?`<div>${hk.map(k=>`<span class="hitk">${esc(k)}</span>`).join('')}</div>`:''}${b}</div>
+   <button class="star" type="button" data-fav="${esc(x.url)}" aria-pressed="${FAV.some(f=>f.url===x.url)}" aria-label="收藏">★</button>
+   <div class="meta"><span class="src" style="--c:${COLOR[x.src]||'#90A4AE'}">${esc(x.name)}</span><span>${esc(ago(x.time))}</span>${link('原文')}</div></div>`;
+}
+function render(){
+  const all=D.items||[];
+  const srcs=[...new Map(all.filter(x=>R==='all'||x.region===R).map(x=>[x.src,x.name]))];
+  if(S&&!srcs.some(([k])=>k===S))S='';
+  $('srcs').innerHTML=`<button class="chip" type="button" data-s="" aria-pressed="${!S}">全部来源</button>`+srcs.map(([k,n])=>`<button class="chip s" type="button" data-s="${k}" style="--c:${COLOR[k]||'#90A4AE'}" aria-pressed="${S===k}">${esc(n)}</button>`).join('');
+  if(KF&&!KW.some(k=>k.name===KF))KF='';
+  const only=$('onlyKw').checked,q=Q.toLowerCase(),kf=KW.find(k=>k.name===KF);
+  const L=all.filter(x=>(R==='all'||x.region===R)&&(!S||x.src===S)&&(!q||txt(x).includes(q))&&(!kf||matchK(kf,txt(x)))&&(!only||kf||kwHit(x).length));
+  const nNew=all.filter(isNew).length;
+  $('cnt').textContent=`${L.length} 条新闻`+(nNew?` · ${nNew} 条 NEW`:'');
+  $('kwFilter').hidden=!kf;$('kwFilter').textContent=kf?`只看「${kf.name}」· 再点一次这个关键词取消`:'';
+  let h='',cur='';L.forEach(x=>{const d=dayLabel(x.time);if(d!==cur){cur=d;h+=`<div class="day">${d}</div>`}h+=card(x)});
+  $('list').innerHTML=h||`<div class="empty">${Q?'没有找到「'+esc(Q)+'」':'暂时没有符合条件的新闻'}</div>`;
+  // frequent words of the last 24 hours
+  const since=new Date(Date.now()+9*36e5-864e5).toISOString().slice(0,16).replace('T',' ');
+  const fc={};all.filter(x=>(R==='all'||x.region===R)&&x.time>=since).forEach(x=>{(x.title+' '+(x.summary||'')).replace(TRE,m=>{const k=key(m);fc[k]=(fc[k]||0)+1})});
+  $('today').innerHTML=Object.entries(fc).sort((a,b)=>b[1]-a[1]).slice(0,8).map(([k,n])=>`<span class="wc term" data-t="${esc(k)}">${esc(k)}<span>${esc(GL[k])} · ${n}</span></span>`).join('')||'<span style="font-size:13px;color:var(--mute)">还没有</span>';
+  // keywords
+  $('kwN').textContent=`${KW.length} 个`;
+  $('kwList').innerHTML=KW.map(k=>`<span class="kwc" aria-pressed="${KF===k.name}"><button type="button" class="kn" data-kf="${esc(k.name)}">${esc(k.name)}</button><button type="button" class="kx" data-delkw="${esc(k.name)}" aria-label="删除">✕</button></span>`).join('')||'<span style="font-size:13px;color:var(--mute)">还没有关键词</span>';
+  $('kwSug').innerHTML=Object.entries(SUGG).map(([g,o])=>{const b=Object.keys(o).filter(n=>!KW.some(k=>k.name===n));return b.length?`<h4>推荐 · ${esc(g)}</h4><div class="g">${b.map(n=>`<button type="button" data-addkw="${esc(n)}">＋ ${esc(n)}</button>`).join('')}</div>`:''}).join('');
+  // notebook + favourites
+  $('nbN').textContent=`${NB.length} 个`;
+  $('nbList').innerHTML=NB.length?NB.map(w=>`<div class="nbr"><span><b>${esc(w.w)}</b> ${esc(w.zh)}</span><small>出自：${esc(w.from)}</small><button type="button" data-delnb="${esc(w.w)}">删除</button></div>`).join('')
+    :'<div style="font-size:14px;color:var(--mute)">点新闻里带虚线的词，选「加入生词本」。</div>';
+  $('favN').textContent=`${FAV.length} 条`;
+  $('favList').innerHTML=FAV.length?FAV.map(card).join(''):'<div style="font-size:14px;color:var(--mute)">点新闻右边的 ★ 收藏，新闻过 7 天从列表里消失后，这里还会留着。</div>';
+  $('foot').textContent=D.updated?`最后更新：${D.updated}（首尔时间）· 每天 9 点、12 点、18 点左右自动更新`:'';
+}
+
+let CUR=null;
+function openPop(t,from){CUR={w:t,zh:GL[t]||'',from,lang:/[가-힣]/.test(t)?'ko':'en'};$('pW').textContent=t;$('pL').textContent=CUR.lang==='ko'?'韩语':'英语';
+  $('pZ').textContent=GL[t]||'';$('pSave').textContent=saved(t)?'已在生词本里':'加入生词本';$('pop').hidden=false}
+function addKw(raw){const parts=String(raw||'').split('/').map(s=>s.trim()).filter(Boolean);if(!parts.length)return;
+  const name=parts[0];if(KW.some(k=>k.name===name)){toast('已经有这个关键词');return}
+  KW.push({name,terms:ALLSUG[name]||parts.slice(1)});saveKw();render();toast('已添加「'+name+'」')}
+
+$('q').addEventListener('input',e=>{Q=e.target.value.trim();render()});
+$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;R=b.dataset.r;[...$('seg').children].forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+$('mode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;M=b.dataset.m;ls.set('nw_mode',M);SHOWN.clear();[...$('mode').children].forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+$('onlyKw').addEventListener('change',e=>{ls.set('nw_only',e.target.checked);render()});
+$('kwAdd').addEventListener('click',()=>{addKw($('kwIn').value);$('kwIn').value=''});
+$('kwIn').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();addKw($('kwIn').value);$('kwIn').value=''}});
+$('pClose').addEventListener('click',()=>$('pop').hidden=true);
+$('pSave').addEventListener('click',()=>{if(CUR&&!saved(CUR.w)){NB.unshift(CUR);saveNb();toast('已加入生词本')}$('pop').hidden=true;render()});
+document.addEventListener('click',e=>{
+  const t=e.target.closest('.term');if(t){e.preventDefault();const it=t.closest('.it');openPop(t.dataset.t,it?it.querySelector('.t1').textContent.replace(/^NEW/,'').slice(0,40):'今日高频词');return}
+  const s=e.target.closest('[data-s]');if(s){S=s.dataset.s===S?'':s.dataset.s;render();return}
+  const sh=e.target.closest('[data-show]');if(sh){SHOWN.add(sh.dataset.show);render();return}
+  const f=e.target.closest('[data-fav]');if(f){const u=f.dataset.fav;if(FAV.some(x=>x.url===u))FAV=FAV.filter(x=>x.url!==u);else{const x=(D.items||[]).find(i=>i.url===u);if(x)FAV.unshift(x)}saveFav();render();return}
+  const a=e.target.closest('[data-addkw]');if(a){addKw(a.dataset.addkw);return}
+  const kx=e.target.closest('[data-delkw]');if(kx){KW=KW.filter(k=>k.name!==kx.dataset.delkw);saveKw();render();return}
+  const kf=e.target.closest('[data-kf]');if(kf){KF=KF===kf.dataset.kf?'':kf.dataset.kf;render();if(KF)$('cnt').scrollIntoView({behavior:'smooth',block:'start'});return}
+  const dn=e.target.closest('[data-delnb]');if(dn){NB=NB.filter(n=>n.w!==dn.dataset.delnb);saveNb();render();return}
+});
+$('toKr').addEventListener('click',()=>{
+  const ko=NB.filter(n=>n.lang==='ko');if(!ko.length){toast('生词本里还没有韩语的词');return}
+  const s=JSON.stringify({phrases:ko.map(n=>({type:'work',cat:'财经词汇',ko:n.w,zh:n.zh,note:'出自新闻：'+n.from}))});
+  navigator.clipboard?.writeText(s).then(()=>toast(`已复制 ${ko.length} 个词，去韩语收集里恢复`),()=>{$('bkt').value=s;toast('复制失败，内容放在页面最下面的备份框里')});
+});
+$('exp').addEventListener('click',()=>{const s=JSON.stringify({app:'news',kw:KW,fav:FAV,nb:NB});$('bkt').value=s;
+  navigator.clipboard?.writeText(s).then(()=>toast('备份已复制，存到备忘录吧'),()=>toast('请手动复制下面框里的内容'))});
+$('imp').addEventListener('click',()=>{try{const d=JSON.parse($('bkt').value.trim());if(d.app!=='news')throw 0;
+  if(Array.isArray(d.kw)){d.kw.forEach(k=>{if(k&&k.name&&!KW.some(x=>x.name===k.name))KW.push({name:String(k.name),terms:(k.terms||[]).map(String)})});saveKw()}
+  if(Array.isArray(d.fav)){d.fav.forEach(f=>{if(f&&f.url&&!FAV.some(x=>x.url===f.url))FAV.push(f)});saveFav()}
+  if(Array.isArray(d.nb)){d.nb.forEach(n=>{if(n&&n.w&&!saved(n.w))NB.push(n)});saveNb()}
+  $('bkt').value='';render();toast('已恢复')}catch(e){toast('备份内容格式不对')}});
+
+function load(){fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;render();
+    // remember what was seen, so next time only newer items get NEW
+    setTimeout(()=>ls.set('nw_seen',D.updated||''),1500)})
+  .catch(()=>{$('list').innerHTML='<div class="empty">暂时读不到新闻，请检查网络后重新打开</div>'})}
+load();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')load()});
+}
+</script>
+</body>
+</html>
