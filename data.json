@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-06 07:52",
+ "lastChecked": "2026-12-06 11:29",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "1 条正文打不开，只按列表文字判断"
+   "note": "4 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -900,19 +900,6 @@
  "matches": [
   {
    "source": "사람인",
-   "title": "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴직원 채용",
-   "company": "유진자산운용(주)",
-   "date": "2026-12-03",
-   "period": "",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743637",
-   "keywords": [
-    "해외"
-   ],
-   "snippet": "상품 제안서, 운용보고서 등 자료작성 지원 📋 자격요건 · 국내/해외대학(4년제) 재학생(졸업예정자 포함) · MS오피스 활용능력(워",
-   "found": "2026-12-03 14:47"
-  },
-  {
-   "source": "사람인",
    "title": "보험 금융 무경력에서 차세대 금융리더까지",
    "company": "인카금융서비스(주)",
    "date": "2026-12-03",
@@ -1036,45 +1023,6 @@
    "found": "2026-12-04 08:54"
   },
   {
-   "source": "사람인",
-   "title": "[교보생명 서면심사] 아세아손해사정 /서울/경력 팀원",
-   "company": "아세아손해사정(주)",
-   "date": "2026-12-04",
-   "period": "",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758459",
-   "keywords": [
-    "해외"
-   ],
-   "snippet": "장기근속수당 • 지원금/보험 : 건강검진, 각종 경조사 지원, 해외여행 지원 • 선물 : 명절선물/귀향비, 생일선물/파티 • 근무",
-   "found": "2026-12-04 20:12"
-  },
-  {
-   "source": "사람인",
-   "title": "[한화손해보험 서면심사] 아세아손해사정 서울 /심사 팀원",
-   "company": "아세아손해사정(주)",
-   "date": "2026-12-04",
-   "period": "",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758429",
-   "keywords": [
-    "해외"
-   ],
-   "snippet": "자격수당 지급 • 지원금/보험 : 건강검진, 각종 경조사 지원, 해외여행 지원, 자격증 취득지원, 자녀 입학축하금 • 선물 : 명절선",
-   "found": "2026-12-04 20:12"
-  },
-  {
-   "source": "사람인",
-   "title": "아세아손해사정 서울 / 신체손사 서면심사직(생보/손보)",
-   "company": "아세아손해사정(주)",
-   "date": "2026-12-04",
-   "period": "",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758414",
-   "keywords": [
-    "해외"
-   ],
-   "snippet": "장기근속수당 • 지원금/보험 : 건강검진, 각종 경조사 지원, 해외여행 지원 • 선물 : 명절선물/귀향비, 생일선물/파티 • 근무",
-   "found": "2026-12-04 20:12"
-  },
-  {
    "source": "Deloitte 안진",
    "title": "[딜로이트관세법인] 관세사 신입/경력",
    "company": "딜로이트",
@@ -1084,7 +1032,7 @@
    "keywords": [
     "글로벌"
    ],
-   "snippet": "te는 우리의 고객이 일관되고 탁월한 서비스를 경험할 수 있도록 글로벌 비즈니스 품질 수준을 세계적으로 균일하게 유지함을 목표로 합니다",
+   "snippet": "세계적으로 균일하게 유지함을 목표로 합니다. Talent 에서는 글로벌 공통 기준에 의거한 Function별, 직급별 Global Co",
    "found": "2026-12-04 20:12"
   },
   {
@@ -1098,7 +1046,7 @@
     "해외",
     "글로벌"
    ],
-   "snippet": "된 문서를 읽는 데에 거부감이 없는 자 (사전 사용 가능) - 해외 여행에 결격사유가 없는 자 (과거 해외 어학연수 혹은 유학 기간",
+   "snippet": "없는 자 (사전 사용 가능) - 에 결격사유가 없는 자 (과거 해외 어학연수 혹은 유학 기간 중 불법체류 기간 존재로 인해 입국 거",
    "found": "2026-12-04 20:12"
   },
   {
@@ -1111,7 +1059,7 @@
    "keywords": [
     "글로벌"
    ],
-   "snippet": "te는 우리의 고객이 일관되고 탁월한 서비스를 경험할 수 있도록 글로벌 비즈니스 품질 수준을 세계적으로 균일하게 유지함을 목표로 합니다",
+   "snippet": "세계적으로 균일하게 유지함을 목표로 합니다. Talent 에서는 글로벌 공통 기준에 의거한 Function별, 직급별 Global Co",
    "found": "2026-12-04 20:12"
   },
   {
@@ -1127,32 +1075,6 @@
    ],
    "snippet": "[담당업무] - 국내 금융기관 전략 프로젝트 수행 (전사전략, 해외사업, 신사업, 디지털전환, M&A 등) - 국내외 벤치마킹을 위",
    "found": "2026-12-04 20:12"
-  },
-  {
-   "source": "EY 한영",
-   "title": "컨설팅부문 데이터 분석 전문가 (Data Scientist)",
-   "company": "EY한영",
-   "date": "2026-12-04",
-   "period": "",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131957",
-   "keywords": [
-    "글로벌"
-   ],
-   "snippet": "자문, 컨설팅 서비스 전문가들이 활동하고 있는 회계컨설팅 분야의 글로벌 리더입니다. EY에서는 글로벌 규모, 지원, 포용성 있는 문화",
-   "found": "2026-12-04 20:12"
-  },
-  {
-   "source": "사람인",
-   "title": "중소기업경영연구소 법인영업 및 경영 컨설턴트 모집",
-   "company": "중소기업경영연구소",
-   "date": "2026-12-04",
-   "period": "",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751976",
-   "keywords": [
-    "해외"
-   ],
-   "snippet": "멘토링 및 노하우 전수 [복지] 1. 매년 2~5회 성과에 따른 해외여행 시책 2. 관리팀 운영되고 있어 계약 고객의 질 좋은 사후",
-   "found": "2026-12-05 08:00"
   }
  ],
  "log": [
@@ -1678,6 +1600,70 @@
   },
   {
    "time": "2026-12-06 07:52",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:29",
+   "source": "사람인",
+   "checked": 6,
+   "hits": 0,
+   "status": "ok",
+   "note": "4 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-06 11:29",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:29",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-06 11:29",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:29",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:29",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:29",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 11:29",
    "source": "토스",
    "checked": 0,
    "hits": 0,
