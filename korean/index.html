@@ -75,6 +75,19 @@ details.bk{margin-top:28px;border:1px solid var(--line);border-radius:12px;font-
 details.bk summary{padding:12px 14px;color:var(--mute);cursor:pointer;min-height:44px}
 .bkb{padding:0 14px 14px;color:var(--mute)}
 .bkb textarea{width:100%;min-height:90px;font:12px/1.4 ui-monospace,monospace;border-radius:10px;border:1px solid var(--line);background:var(--zone);color:var(--ink);padding:8px}
+.mhint{font-size:13px;color:var(--mute);margin:0 0 6px}
+.mg h3{font-size:15px;margin:16px 0 6px;color:var(--mute);font-weight:600}
+.mrow{display:grid;grid-template-columns:auto 1fr auto auto;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.dot{width:34px;height:34px;border-radius:50%;border:2px solid var(--bg);box-shadow:0 0 0 1px var(--line);background:var(--c);padding:0}
+.mrow input{font:inherit;font-size:16px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--zone);color:var(--ink);width:100%}
+.mrow .n{font-size:12px;color:var(--mute);white-space:nowrap}
+.mrow .x{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--bg);color:#C2410C;border-radius:8px;min-height:36px;padding:0 10px}
+.pal{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;padding:6px 0 4px}
+.pal button{width:32px;height:32px;border-radius:50%;border:0;background:var(--c);box-shadow:0 0 0 1px var(--line)}
+.pal button[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+.addc{display:flex;gap:8px;margin-top:8px}
+.addc input{flex:1;font:inherit;font-size:16px;padding:8px 10px;border-radius:8px;border:1px solid var(--line);background:var(--zone);color:var(--ink)}
+.addc button{font:inherit;font-size:14px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--hit);padding:0 12px;min-height:40px}
 .toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translateX(-50%);background:rgba(20,33,43,.92);color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.show{opacity:1}
 </style>
@@ -133,6 +146,14 @@ details.bk summary{padding:12px 14px;color:var(--mute);cursor:pointer;min-height
     </div>
   </form>
 </div>
+<div class="sheet" id="mgr" hidden>
+  <div class="panel">
+    <h2>管理分类</h2>
+    <p class="mhint">点色块换颜色，改名字后点别处保存。删除分类不会删掉句子，句子会变成「无分类」。</p>
+    <div id="mgrBody"></div>
+    <div class="row"><button class="btn pri" type="button" id="mgrDone">完成</button></div>
+  </div>
+</div>
 <div class="toast" id="toast"></div>
 
 <script>
@@ -166,17 +187,22 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){toast('
 function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),1600)}
 function hl(s){const e=esc(s);if(!Q)return e;const q=esc(Q).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return e.replace(new RegExp(q,'gi'),m=>`<mark>${m}</mark>`)}
 
-const CAT_COLOR={'回复·确认':'#5AA9E6','汇报·共享':'#3CC4B0','请假':'#9CCC65','请求':'#7E9CD8',
+const CAT_COLOR={'回复·确认':'#5AA9E6','汇报·共享':'#3CC4B0','请假':'#9CCC65','请求':'#FFB74D',
   '日常对话':'#F5C542','感情·撒娇':'#F48FB1','网络用语·俚语':'#B39DDB','单词':'#7BD389',
   '改正的句子':'#F07167','语法笔记':'#4FC3F7','发音':'#C8A27A'};
 const EXTRA=['#FFB4A2','#80CBC4','#B5D99C','#F7D794','#90CAF9','#FFAB91','#A5D6A7','#CE93D8'];
-function colorOf(c){if(!c)return '#B0BEC5';if(CAT_COLOR[c])return CAT_COLOR[c];let h=0;for(const ch of c)h=(h*31+ch.charCodeAt(0))>>>0;return EXTRA[h%EXTRA.length]}
+const PALETTE=['#5AA9E6','#4FC3F7','#3CC4B0','#7BD389','#9CCC65','#F5C542','#FFB74D','#FFA45B','#F07167','#F48FB1','#B39DDB','#C8A27A','#90A4AE'];
+let META={colors:{},extra:{work:[],life:[]}};
+try{const m=JSON.parse(localStorage.getItem(KEY+'_cats')||'null');if(m)META={colors:m.colors||{},extra:{work:(m.extra||{}).work||[],life:(m.extra||{}).life||[]}}}catch(e){}
+const saveMeta=()=>{try{localStorage.setItem(KEY+'_cats',JSON.stringify(META))}catch(e){}};
+function catsOf(t){return [...new Set([...P.filter(p=>t==='all'||p.type===t).map(p=>p.cat).filter(Boolean),...(t==='all'?[...META.extra.work,...META.extra.life]:META.extra[t])])]}
+function colorOf(c){if(!c)return '#B0BEC5';if(META.colors[c])return META.colors[c];if(CAT_COLOR[c])return CAT_COLOR[c];let h=0;for(const ch of c)h=(h*31+ch.charCodeAt(0))>>>0;return EXTRA[h%EXTRA.length]}
 function cats(){
-  const pool=P.filter(p=>T==='all'||p.type===T);
-  const list=[...new Set(pool.map(p=>p.cat).filter(Boolean))];
+  const list=catsOf(T);
   if(C&&C!=='★'&&!list.includes(C))C='';
   $('cats').innerHTML=[`<button type="button" class="chip" data-c="" aria-pressed="${!C}">全部分类</button>`,
     `<button type="button" class="chip" data-c="★" aria-pressed="${C==='★'}">★ 收藏</button>`,
+    `<button type="button" class="chip" data-manage="1">⚙ 管理分类</button>`,
     ...list.map(c=>`<button type="button" class="chip" data-c="${esc(c)}" style="--c:${colorOf(c)}" aria-pressed="${C===c}">${esc(c)}</button>`)].join('');
 }
 function render(){
@@ -192,7 +218,6 @@ function render(){
       ${pr?`<div class="zh hide" data-id="${esc(p.id)}">点一下看中文</div>`:`<div class="zh">${hl(p.zh)}</div>`}
       ${p.note?`<div class="note">${hl(p.note)}</div>`:''}
       <div class="foot"><span class="tag" style="--c:${colorOf(p.cat)}"><i></i>${TYPE[p.type]||''}${p.cat?' · '+esc(p.cat):''}</span>
-        <button class="ic" type="button" data-a="say" data-id="${esc(p.id)}" aria-label="朗读">🔊</button>
         <button class="ic" type="button" data-a="copy" data-id="${esc(p.id)}" aria-label="复制韩语">⧉</button>
         <button class="ic${p.fav?' on':''}" type="button" data-a="fav" data-id="${esc(p.id)}" aria-label="收藏">★</button>
         <button class="ic" type="button" data-a="edit" data-id="${esc(p.id)}" aria-label="修改">✎</button>
@@ -203,7 +228,7 @@ function render(){
 function setType(t){$('fType').value=t;[...$('fTypeSeg').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));drawPick()}
 function drawPick(){
   const t=$('fType').value,cur=$('fCat').value.trim();
-  const list=[...new Set(P.filter(p=>p.type===t).map(p=>p.cat).filter(Boolean))];
+  const list=catsOf(t);
   $('fCatPick').innerHTML=list.map(c=>`<button type="button" class="chip" data-pick="${esc(c)}" style="--c:${colorOf(c)}" aria-pressed="${c===cur}">${esc(c)}</button>`).join('');
 }
 function openForm(p){
@@ -217,23 +242,17 @@ function openForm(p){
 }
 function closeForm(){$('sheet').hidden=true;EDIT=null}
 
-function say(text){
-  try{const u=new SpeechSynthesisUtterance(text);u.lang='ko-KR';u.rate=.9;
-    const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.startsWith('ko'));if(v)u.voice=v;
-    speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){toast('这台设备不支持朗读')}
-}
 
 $('q').addEventListener('input',e=>{Q=e.target.value.trim();render()});
 $('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;T=b.dataset.t;
   [...$('seg').children].forEach(x=>x.setAttribute('aria-pressed',x===b));C='';render()});
-$('cats').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;C=b.dataset.c===C?'':b.dataset.c;render()});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;if(b.dataset.manage){openMgr();return}C=b.dataset.c===C?'':b.dataset.c;render()});
 $('practice').addEventListener('change',render);
 $('list').addEventListener('click',e=>{
   const z=e.target.closest('.zh.hide');if(z){const p=P.find(x=>x.id===z.dataset.id);if(p){z.innerHTML=hl(p.zh);z.classList.remove('hide')}return}
   const b=e.target.closest('.ic');if(!b)return;const p=P.find(x=>x.id===b.dataset.id);if(!p)return;
   const a=b.dataset.a;
-  if(a==='say')say(p.ko);
-  else if(a==='copy'){navigator.clipboard?.writeText(p.ko).then(()=>toast('已复制韩语'),()=>toast('复制失败'))}
+  if(a==='copy'){navigator.clipboard?.writeText(p.ko).then(()=>toast('已复制韩语'),()=>toast('复制失败'))}
   else if(a==='fav'){p.fav=!p.fav;save();render()}
   else if(a==='edit')openForm(p);
 });
@@ -254,15 +273,57 @@ $('form').addEventListener('submit',e=>{
   save();closeForm();render();toast(EDIT?'已修改':'已添加');
 });
 ['fKo','fZh'].forEach(id=>$(id).addEventListener('input',()=>$('fErr').hidden=true));
-$('exp').addEventListener('click',()=>{const s=JSON.stringify(P);$('bkt').value=s;
+$('exp').addEventListener('click',()=>{const s=JSON.stringify({phrases:P,cats:META});$('bkt').value=s;
   navigator.clipboard?.writeText(s).then(()=>toast('备份已复制，存到备忘录吧'),()=>toast('请手动复制下面的内容'))});
 $('imp').addEventListener('click',()=>{
-  try{const d=JSON.parse($('bkt').value.trim());if(!Array.isArray(d)||!d.every(x=>x&&x.ko&&x.zh))throw 0;
+  try{let d=JSON.parse($('bkt').value.trim());
+    if(d&&!Array.isArray(d)&&Array.isArray(d.phrases)){if(d.cats){Object.assign(META.colors,d.cats.colors||{});['work','life'].forEach(t=>META.extra[t]=[...new Set([...META.extra[t],...((d.cats.extra||{})[t]||[])])]);saveMeta()}d=d.phrases}
+    if(!Array.isArray(d)||!d.every(x=>x&&x.ko&&x.zh))throw 0;
     const have=new Set(P.map(p=>p.ko+'|'+p.zh));let n=0;
     d.forEach(x=>{if(!have.has(x.ko+'|'+x.zh)){P.push({id:'u'+Date.now()+'_'+n,fav:!!x.fav,t:x.t||Date.now(),type:x.type==='life'?'life':'work',cat:String(x.cat||''),ko:String(x.ko),zh:String(x.zh),note:String(x.note||'')});n++}});
     save();render();$('bkt').value='';toast(`已恢复 ${n} 条`)}catch(e){toast('备份内容格式不对')}
 });
-if('speechSynthesis' in window)speechSynthesis.getVoices();
+let OPENPAL='',ARMDEL='';
+function openMgr(){OPENPAL='';ARMDEL='';drawMgr();$('mgr').hidden=false}
+function drawMgr(){
+  $('mgrBody').innerHTML=['work','life'].map(t=>`<div class="mg"><h3>${TYPE[t]}</h3>${catsOf(t).map(c=>{
+      const n=P.filter(p=>p.type===t&&p.cat===c).length,key=t+'|'+c;
+      return `<div class="mrow" data-t="${t}" data-c="${esc(c)}">
+        <button type="button" class="dot" style="--c:${colorOf(c)}" data-act="pal" aria-label="换颜色"></button>
+        <input value="${esc(c)}" data-act="name" aria-label="分类名称">
+        <span class="n">${n} 条</span>
+        <button type="button" class="x" data-act="del">${ARMDEL===key?'确定删除':'删除'}</button>
+        ${OPENPAL===key?`<div class="pal">${PALETTE.map(col=>`<button type="button" style="--c:${col}" data-col="${col}" aria-pressed="${colorOf(c)===col}" aria-label="颜色"></button>`).join('')}</div>`:''}
+      </div>`}).join('')}
+      <div class="addc"><input placeholder="新分类名称" data-new="${t}"><button type="button" data-addcat="${t}">添加</button></div></div>`).join('');
+}
+function renameCat(t,from,to){
+  to=to.trim();if(!to||to===from)return;
+  P.forEach(p=>{if(p.type===t&&p.cat===from)p.cat=to});
+  META.extra[t]=META.extra[t].map(c=>c===from?to:c);
+  if(META.colors[from]&&!META.colors[to]){META.colors[to]=META.colors[from]}
+  else if(!META.colors[to])META.colors[to]=colorOf(from);
+  if(C===from)C=to;save();saveMeta();
+}
+$('mgrBody').addEventListener('click',e=>{
+  const row=e.target.closest('.mrow');
+  const add=e.target.closest('[data-addcat]');
+  if(add){const t=add.dataset.addcat,inp=$('mgrBody').querySelector(`[data-new="${t}"]`),v=inp.value.trim();
+    if(v&&!catsOf(t).includes(v)){META.extra[t].push(v);saveMeta();toast('已添加分类')}drawMgr();return}
+  if(!row)return;const t=row.dataset.t,c=row.dataset.c,key=t+'|'+c;
+  const col=e.target.closest('[data-col]');
+  if(col){META.colors[c]=col.dataset.col;saveMeta();drawMgr();render();return}
+  const act=e.target.closest('[data-act]')?.dataset.act;
+  if(act==='pal'){OPENPAL=OPENPAL===key?'':key;ARMDEL='';drawMgr()}
+  else if(act==='del'){
+    if(ARMDEL!==key){ARMDEL=key;drawMgr();return}
+    P.forEach(p=>{if(p.type===t&&p.cat===c)p.cat=''});META.extra[t]=META.extra[t].filter(x=>x!==c);
+    if(C===c)C='';ARMDEL='';save();saveMeta();drawMgr();render();toast('分类已删除，句子保留')}
+});
+$('mgrBody').addEventListener('change',e=>{const i=e.target.closest('[data-act="name"]');if(!i)return;const row=i.closest('.mrow');
+  renameCat(row.dataset.t,row.dataset.c,i.value);drawMgr();render()});
+$('mgrDone').addEventListener('click',()=>{document.activeElement?.blur();setTimeout(()=>{$('mgr').hidden=true;render()},50)});
+$('mgr').addEventListener('click',e=>{if(e.target===$('mgr')){$('mgr').hidden=true;render()}});
 load();render();
 }
 </script>
