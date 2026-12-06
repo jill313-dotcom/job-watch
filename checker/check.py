@@ -143,7 +143,7 @@ def consider(src, pid, title, text, url, date, rule, *, company="",
             "source": NAME[extra_src or src], "title": clean(title),
             "company": company, "date": date, "period": period,
             "url": url, "keywords": kws, "snippet": snippet(full, kws),
-            "found": NOW_S,
+            "deadline": deadline, "found": NOW_S,
         })
         hits = 1
     if track_lists:

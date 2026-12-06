@@ -57,6 +57,18 @@ details[open] .hint{display:none}
 .row b{display:block;font-weight:600;font-size:16px;line-height:1.35}
 .row span{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;color:var(--mute);margin-top:2px}
 .none{color:var(--mute);font-size:14px;padding:4px 2px 8px}
+.it{display:grid;grid-template-columns:1fr auto;gap:0 8px;align-items:start}
+.fav{appearance:none;border:0;background:transparent;font-size:22px;line-height:1;width:44px;height:44px;margin:-6px -8px 0 0;color:light-dark(#b9c3cc,#4d5d6b);cursor:pointer}
+.fav[aria-pressed=true]{color:#F2B416}
+.dd{display:inline-block;font:600 12px/1 Inter,sans-serif;padding:4px 8px;border-radius:6px;background:var(--zone);color:var(--hit);border:1px solid var(--line);white-space:nowrap;align-self:start}
+.dd.soon{background:light-dark(#FFE9E3,#3a1f1a);color:light-dark(#C2410C,#ff9b7a);border-color:light-dark(#F8C9B8,#5a2e24)}
+.dd.over{background:transparent;color:var(--mute)}
+.ttl{display:flex;gap:8px;align-items:flex-start;flex-wrap:wrap}
+button.chip{font:inherit;font-size:13px;cursor:pointer;min-height:32px}
+button.chip[aria-pressed=true]{background:var(--hit);color:#fff;border-color:var(--hit)}
+button.chip[aria-pressed=true] i{color:#fff}
+details.favs{background:light-dark(#FFFBEF,#211d12);border-color:light-dark(#F2D57A,#4a4020)}
+.fl{font-size:13px;color:var(--mute);padding:8px 2px 0}
 
 details.logbox{margin-top:24px;border:1px solid var(--line);border-radius:10px;font-size:13px}
 details.logbox summary{padding:10px 14px;cursor:pointer;color:var(--mute);min-height:44px;display:flex;align-items:center}
@@ -78,13 +90,21 @@ th{color:var(--mute);font-weight:600}
 <div class="band">
   <div class="figs" id="figs"></div>
 
+  <details class="sec favs" id="secF">
+    <summary>
+      <span class="st"><b>⭐ 我的收藏</b><span class="n" id="fCount"></span></span>
+      <span class="hint">点开查看全部</span>
+    </summary>
+    <div class="body" id="favs"></div>
+  </details>
+
   <details class="sec main" id="secM">
     <summary>
       <span class="st"><b>符合条件的招聘公告</b><span class="n" id="mCount"></span><span class="new" id="mNew"></span></span>
       <span class="kwrow" id="mKw"></span>
       <span class="hint">点开查看全部</span>
     </summary>
-    <div class="body" id="matches"></div>
+    <div class="body"><div class="fl" id="mFilter" hidden></div><div id="matches"></div></div>
   </details>
 
   <details class="sec yel" id="secI">
@@ -114,7 +134,22 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const today=(()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')})();
 const byNew=(a,b)=>String(b.found||b.date).localeCompare(String(a.found||a.date))||String(b.date).localeCompare(String(a.date));
 
+let FILTER='',ITEMS={},LAST=null;
+const FAV=new Map();
+try{(JSON.parse(localStorage.getItem('jw_fav')||'[]')).forEach(x=>FAV.set(x.url+'|'+x.title,x))}catch(e){}
+const saveFav=()=>{try{localStorage.setItem('jw_fav',JSON.stringify([...FAV.values()]))}catch(e){}};
+
+document.addEventListener('click',e=>{
+  const f=e.target.closest('.fav');
+  if(f){e.preventDefault();e.stopPropagation();const k=f.dataset.k;
+    if(FAV.has(k))FAV.delete(k);else{const x=ITEMS[k]||[...FAV.values()].find(v=>v.url+'|'+v.title===k);if(x)FAV.set(k,{...x,savedAt:new Date().toISOString()})}
+    saveFav();if(LAST)render(LAST);return}
+  const c=e.target.closest('button.chip[data-kw]');
+  if(c){e.preventDefault();e.stopPropagation();FILTER=FILTER===c.dataset.kw?'':c.dataset.kw;$('secM').open=true;if(LAST)render(LAST);}
+});
+
 function render(D){
+  LAST=D;
   const lc=String(D.lastChecked).slice(0,10);
   const isNew=x=>String(x.found||x.date||'').slice(0,10)===lc;
   const live=a=>[...(a||[])].filter(x=>!x.deadline||String(x.deadline)>=today);
@@ -130,25 +165,45 @@ function render(D){
   $('figs').innerHTML=[[nM,'新命中'],[M.length,'符合条件'],[`${okN}/${S.length}`,'来源正常'],[String(D.lastChecked).slice(5,10),'最后检查']]
     .map(([b,s])=>`<div class="fig"><b>${esc(b)}</b><span>${s}</span></div>`).join('');
 
-  // matches summary: count + keyword breakdown
+  // ---- deadlines
+  const dl={};[...(D.interns||[]),...(D.newgrads||[])].forEach(x=>{if(x.deadline)dl[x.url]=x.deadline});
+  const deadlineOf=m=>m.deadline||(String(m.period||'').match(/(\d{4})[.-](\d{1,2})[.-](\d{1,2})\s*$/)||[]).slice(1).map((v,i)=>i?v.padStart(2,'0'):v).join('-')||dl[m.url]||'';
+  const dday=d=>{if(!d)return '';const t=new Date(today+'T00:00:00'),e=new Date(d+'T00:00:00');const n=Math.round((e-t)/864e5);
+    if(n<0)return '<span class="dd over">已截止</span>';if(n===0)return '<span class="dd soon">D-Day</span>';return `<span class="dd${n<=3?' soon':''}">D-${n}</span>`};
+
+  // ---- favourites (kept on this phone)
+  const favBtn=x=>`<button class="fav" type="button" aria-label="收藏" aria-pressed="${FAV.has(x.url+'|'+x.title)}" data-k="${esc(x.url+'|'+x.title)}">★</button>`;
+  const itemHTML=(m,showKw)=>{const d=deadlineOf(m);return `<div class="item it"><div style="display:grid;gap:6px">
+      <div class="ttl"><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a>${showKw?dday(d):''}</div>
+      <div class="meta"><span>${esc(m.source)}</span>${m.company?`<span>${esc(m.company)}</span>`:''}<span>发布 ${esc(m.date)}</span>${d?`<span>截止 ${esc(d)}</span>`:''}</div>
+      ${showKw&&(m.keywords||[]).length?`<div class="chips">${m.keywords.map(k=>`<span class="chip">${esc(k)}</span>`).join('')}</div>`:''}
+      ${showKw&&m.snippet?`<div class="snip">…${esc(m.snippet)}…</div>`:''}</div>${favBtn(m)}</div>`};
+  const rowHTML=x=>`<div class="it" style="border-top:1px solid light-dark(#F1E2AE,#433a1e)"><a class="row" style="border:0" href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.title)}</b><span><span>${esc(x.source)}</span>${x.company?`<span>${esc(x.company)}</span>`:''}<span>发布 ${esc(x.date)}</span>${x.deadline?`<span>截止 ${esc(x.deadline)}</span>`:''}</span></a>${favBtn(x)}</div>`;
+
+  // ---- matches: count + keyword filter chips
+  const norm=k=>/^(intern|trainee)/i.test(k)?k.replace(/(s|ship|ships)$/i,'').replace(/^./,c=>c.toUpperCase()):k;
+  const kws=m=>[...new Set((m.keywords||[]).map(norm).filter(k=>k!=='중국어'))];
   $('mCount').textContent=`${M.length} 条`;
   $('mNew').textContent=nM?`今天新增 ${nM}`:'';
-  const kc={};M.forEach(m=>(m.keywords||[]).forEach(k=>{const key=/^(intern|trainee)/i.test(k)?k.replace(/s$|ship$|ships$/i,'').replace(/^./,c=>c.toUpperCase()):k;kc[key]=(kc[key]||0)+1}));
-  $('mKw').innerHTML=Object.entries(kc).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<span class="chip">${esc(k)}<i>${n}</i></span>`).join('');
-  $('matches').innerHTML=M.length?M.map(m=>`<div class="item">
-      <a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a>
-      <div class="meta"><span>${esc(m.source)}</span>${m.company?`<span>${esc(m.company)}</span>`:''}<span>发布 ${esc(m.date)}</span>${m.period?`<span>${esc(m.period)}</span>`:''}</div>
-      <div class="chips">${(m.keywords||[]).map(k=>`<span class="chip">${esc(k)}</span>`).join('')}</div>
-      ${m.snippet?`<div class="snip">…${esc(m.snippet)}…</div>`:''}</div>`).join('')
-    :'<div class="none">目前还没有符合条件的公告</div>';
+  const kc={};M.forEach(m=>kws(m).forEach(k=>kc[k]=(kc[k]||0)+1));
+  $('mKw').innerHTML=Object.entries(kc).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`<button type="button" class="chip" data-kw="${esc(k)}" aria-pressed="${FILTER===k}">${esc(k)}<i>${n}</i></button>`).join('');
+  const shown=FILTER?M.filter(m=>kws(m).includes(FILTER)):M;
+  $('mFilter').hidden=!FILTER;$('mFilter').textContent=FILTER?`只显示「${FILTER}」${shown.length} 条 · 再点一次关键词取消`:'';
+  $('matches').innerHTML=shown.length?shown.map(m=>itemHTML(m,true)).join(''):'<div class="none">目前还没有符合条件的公告</div>';
 
+  // ---- 인턴 / 신입
   const list=(id,cid,nid,L,n)=>{
     $(cid).textContent=`${L.length} 条`;$(nid).textContent=n?`今天新增 ${n}`:'';
-    $(id).innerHTML=L.length?L.map(x=>`<a class="row" href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.title)}</b><span><span>${esc(x.source)}</span>${x.company?`<span>${esc(x.company)}</span>`:''}<span>发布 ${esc(x.date)}</span>${x.deadline?`<span>截止 ${esc(x.deadline)}</span>`:''}</span></a>`).join('')
-      :'<div class="none">目前没有</div>';
+    $(id).innerHTML=L.length?L.map(rowHTML).join(''):'<div class="none">目前没有</div>';
   };
   list('interns','iCount','iNew',I,nI);
   list('newgrads','nCount','nNew',N,nN);
+
+  // ---- favourites list
+  const F=[...FAV.values()].sort((a,b)=>String(b.savedAt).localeCompare(String(a.savedAt)));
+  $('fCount').textContent=`${F.length} 条`;
+  $('favs').innerHTML=F.length?F.map(m=>m.keywords?itemHTML(m,true):rowHTML(m)).join(''):'<div class="none">还没有收藏。点公告右边的 ★ 就能收藏</div>';
+  ITEMS={};[...I,...N,...M].forEach(x=>ITEMS[x.url+'|'+x.title]=x);
 
   $('log').innerHTML=[...(D.log||[])].reverse().slice(0,60).map(l=>`<tr><td data-l="检查时间">${esc(l.time)}</td><td data-l="来源">${esc(l.source)}</td><td data-l="新公告数">${esc(l.checked)}</td><td data-l="命中">${esc(l.hits)}</td><td data-l="状态" class="${l.status==='ok'?'ok':'bad'}">${esc(l.note||(l.status==='ok'?'正常':'失败'))}</td></tr>`).join('');
 }
