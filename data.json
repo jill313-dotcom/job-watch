@@ -1,5 +1,5 @@
 {
- "lastChecked": "2026-12-06 13:34",
+ "lastChecked": "2026-12-06 13:42",
  "since": "2026-12-03",
  "sources": [
   {
@@ -1672,6 +1672,70 @@
   },
   {
    "time": "2026-12-06 13:34",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 13:42",
+   "source": "사람인",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 13:42",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 13:42",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-06 13:42",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 13:42",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 13:42",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 13:42",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 13:42",
    "source": "토스",
    "checked": 0,
    "hits": 0,
