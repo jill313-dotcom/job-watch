@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="韩语收集">
+<meta name="theme-color" content="#87CEFA">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>韩语收集</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=Noto+Sans+KR:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e151b);--ink:light-dark(#14212b,#e6eef4);--mute:light-dark(#5b6b78,#9aacba);--zone:light-dark(#EEF7FD,#142430);--line:light-dark(#D3EAF8,#21384a);--hit:light-dark(#1C6EA4,#7cc4f2);--yel:light-dark(#FFF6D5,#2a2516);--yline:light-dark(#F3E3A6,#4a4020)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans SC","Noto Sans KR",system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+.strip{background:#87CEFA;color:#fff;text-shadow:0 1px 2px rgba(20,70,120,.35);padding:calc(16px + env(safe-area-inset-top)) max(5vw,16px) 14px}
+.strip h1{margin:0;font:600 clamp(24px,6.4vw,32px)/1.15 "Space Grotesk","Noto Sans SC",sans-serif}
+.strip p{margin:4px 0 0;font-size:14px;opacity:.92}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px max(4vw,14px) 8px;border-bottom:1px solid var(--line)}
+.search{width:100%;font:inherit;font-size:16px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--zone);color:var(--ink)}
+.search:focus{outline:2px solid var(--hit);outline-offset:1px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:8px;background:var(--zone);border-radius:12px;padding:4px}
+.seg button{font:inherit;font-size:15px;border:0;border-radius:9px;padding:8px 0;background:transparent;color:var(--mute);min-height:40px}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.cats{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.chip{flex:none;font:inherit;font-size:13px;border-radius:99px;padding:5px 12px;min-height:34px;background:var(--bg);border:1px solid var(--line);color:var(--hit);white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--hit);color:#fff;border-color:var(--hit)}
+.band{padding:8px max(4vw,14px) calc(96px + env(safe-area-inset-bottom));max-width:820px;margin:0 auto}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--mute);font-size:13px;padding:6px 2px}
+.bar label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.bar input{width:18px;height:18px;accent-color:#1C6EA4}
+.card{border:1px solid var(--line);border-radius:14px;padding:14px 14px 10px;margin-top:10px}
+.card.work{border-left:4px solid #87CEFA}
+.card.life{border-left:4px solid #F2D57A}
+.ko{font:600 19px/1.45 "Noto Sans KR",sans-serif;word-break:keep-all}
+.zh{margin-top:4px;font-size:15px;color:var(--ink)}
+.zh.hide{display:inline-block;color:var(--mute);font-size:13px;background:var(--zone);border-radius:8px;padding:4px 10px;cursor:pointer}
+.note{margin-top:4px;font-size:13px;color:var(--mute)}
+.foot{display:flex;align-items:center;gap:4px;margin-top:8px}
+.tag{font-size:12px;color:var(--mute);background:var(--zone);border-radius:6px;padding:2px 8px;margin-right:auto}
+.ic{appearance:none;border:0;background:transparent;width:40px;height:40px;border-radius:10px;font-size:18px;color:var(--mute);cursor:pointer}
+.ic:active{background:var(--zone)}
+.ic.on{color:#F2B416}
+mark{background:light-dark(#FFE68A,#5a4a12);color:inherit;border-radius:3px}
+.empty{color:var(--mute);text-align:center;padding:40px 10px}
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));width:60px;height:60px;border-radius:50%;border:0;background:#1C6EA4;color:#fff;font-size:32px;line-height:1;box-shadow:0 6px 18px rgba(20,70,120,.35);z-index:10}
+.sheet{position:fixed;inset:0;background:rgba(10,20,30,.45);display:flex;align-items:flex-end;justify-content:center;z-index:20}
+.sheet[hidden]{display:none}
+.panel{background:var(--bg);width:100%;max-width:560px;border-radius:18px 18px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));max-height:92vh;overflow:auto}
+.panel h2{margin:0 0 12px;font:600 20px/1.2 "Space Grotesk","Noto Sans SC",sans-serif}
+.panel label{display:block;font-size:13px;color:var(--mute);margin:10px 0 4px}
+.panel input,.panel textarea,.panel select{width:100%;font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--zone);color:var(--ink)}
+.panel textarea{min-height:70px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.row{display:flex;gap:8px;margin-top:16px}
+.btn{flex:1;font:inherit;font-size:16px;min-height:46px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.btn.pri{background:#1C6EA4;border-color:#1C6EA4;color:#fff;font-weight:600}
+.btn.del{flex:0 0 auto;padding:0 16px;color:#C2410C}
+.err{color:#C2410C;font-size:13px;margin-top:6px}
+details.bk{margin-top:28px;border:1px solid var(--line);border-radius:12px;font-size:14px}
+details.bk summary{padding:12px 14px;color:var(--mute);cursor:pointer;min-height:44px}
+.bkb{padding:0 14px 14px;color:var(--mute)}
+.bkb textarea{width:100%;min-height:90px;font:12px/1.4 ui-monospace,monospace;border-radius:10px;border:1px solid var(--line);background:var(--zone);color:var(--ink);padding:8px}
+.toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translateX(-50%);background:rgba(20,33,43,.92);color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<div class="strip">
+  <h1>韩语收集</h1>
+  <p id="sub">公司用 · 生活用，中韩对照</p>
+</div>
+
+<div class="top">
+  <input class="search" id="q" type="search" placeholder="搜索中文或韩语…" autocomplete="off">
+  <div class="seg" id="seg">
+    <button type="button" data-t="all" aria-pressed="true">全部</button>
+    <button type="button" data-t="work" aria-pressed="false">公司用</button>
+    <button type="button" data-t="life" aria-pressed="false">生活用</button>
+  </div>
+  <div class="cats" id="cats"></div>
+</div>
+
+<div class="band">
+  <div class="bar"><span id="count"></span><label><input type="checkbox" id="practice">遮住中文练习</label></div>
+  <div id="list"></div>
+
+  <details class="bk">
+    <summary>备份 / 恢复</summary>
+    <div class="bkb">
+      <p>收集的内容保存在这台手机上。换手机或清理 Safari 数据前，先点「复制备份」，把内容存到备忘录里；以后粘贴回来点「恢复」就行。</p>
+      <div class="row" style="margin-top:8px"><button class="btn" type="button" id="exp">复制备份</button><button class="btn" type="button" id="imp">恢复</button></div>
+      <textarea id="bkt" placeholder="恢复时把备份内容粘贴到这里，再点「恢复」" style="margin-top:8px"></textarea>
+    </div>
+  </details>
+</div>
+
+<button class="fab" id="add" type="button" aria-label="添加">＋</button>
+
+<div class="sheet" id="sheet" hidden>
+  <form class="panel" id="form" novalidate>
+    <h2 id="fTitle">添加</h2>
+    <label for="fKo">韩语</label>
+    <textarea id="fKo" lang="ko" placeholder="예: 확인 부탁드립니다."></textarea>
+    <label for="fZh">中文</label>
+    <textarea id="fZh" placeholder="例：麻烦您确认一下。"></textarea>
+    <div class="two">
+      <div><label for="fType">用在哪里</label><select id="fType"><option value="work">公司用</option><option value="life">生活用</option></select></div>
+      <div><label for="fCat">小分类</label><input id="fCat" list="catList" placeholder="例：邮件"><datalist id="catList"></datalist></div>
+    </div>
+    <label for="fNote">备注（可不填）</label>
+    <input id="fNote" placeholder="例：比较正式，适合对上司">
+    <div class="err" id="fErr" hidden>韩语和中文都要填</div>
+    <div class="row">
+      <button class="btn del" type="button" id="fDel" hidden>删除</button>
+      <button class="btn" type="button" id="fCancel">取消</button>
+      <button class="btn pri" type="submit">保存</button>
+    </div>
+  </form>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const KEY='kr_phrases_v1';
+const SEED=[
+ ['work','寒暄','좋은 아침입니다.','早上好。',''],
+ ['work','寒暄','수고하셨습니다.','辛苦了。','下班或工作结束时说'],
+ ['work','寒暄','먼저 들어가 보겠습니다.','我先走了。','比同事先下班时说'],
+ ['work','寒暄','잠시 시간 괜찮으세요?','您现在方便吗？','找人说事之前'],
+ ['work','邮件','안녕하세요, ○○팀 ○○○입니다.','您好，我是○○组的○○○。','邮件开头'],
+ ['work','邮件','첨부 파일 확인 부탁드립니다.','请查收附件。',''],
+ ['work','邮件','검토 후 회신 부탁드립니다.','请审阅后回复。',''],
+ ['work','邮件','회신이 늦어 죄송합니다.','抱歉回复晚了。',''],
+ ['work','邮件','감사합니다. ○○○ 드림','谢谢。○○○ 敬上','邮件结尾'],
+ ['work','会议·汇报','회의 일정 조율 부탁드립니다.','麻烦协调一下会议时间。',''],
+ ['work','会议·汇报','오늘 회의 내용 공유드립니다.','分享一下今天的会议内容。',''],
+ ['work','会议·汇报','진행 상황 보고드리겠습니다.','我来汇报一下进展。',''],
+ ['work','会议·汇报','다시 한번 말씀해 주시겠어요?','能再说一遍吗？',''],
+ ['work','电话','잠시만 기다려 주세요.','请稍等。',''],
+ ['work','电话','지금 자리에 안 계십니다.','他/她现在不在座位上。',''],
+ ['work','电话','메모 남겨 드릴까요?','需要我帮您留言吗？',''],
+ ['life','餐厅','여기 주문할게요.','这里要点餐。',''],
+ ['life','餐厅','덜 맵게 해 주세요.','请做得不那么辣。',''],
+ ['life','餐厅','포장해 주세요.','请打包。',''],
+ ['life','餐厅','계산할게요.','我要结账。',''],
+ ['life','购物','이거 얼마예요?','这个多少钱？',''],
+ ['life','购物','카드 돼요?','可以刷卡吗？',''],
+ ['life','购物','교환이나 환불 돼요?','可以换货或退款吗？',''],
+ ['life','购物','봉투는 필요 없어요.','不需要袋子。',''],
+ ['life','交通','이 버스 ○○ 가요?','这辆公交车去○○吗？',''],
+ ['life','交通','여기서 내려 주세요.','请在这里停车。','坐出租车时'],
+ ['life','交通','영수증 주세요.','请给我收据。',''],
+ ['life','医院·药店','머리가 아파요.','我头疼。',''],
+ ['life','医院·药店','감기약 있어요?','有感冒药吗？',''],
+ ['life','医院·药店','진료 예약하고 싶어요.','我想预约看诊。',''],
+ ['life','办事·租房','외국인등록증 재발급하러 왔어요.','我来补办外国人登录证。','出入境办事处'],
+ ['life','办事·租房','관리비는 얼마예요?','管理费（物业费）是多少？',''],
+ ['life','办事·租房','보일러가 고장 났어요.','地暖（锅炉）坏了。','联系房东时'],
+];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TYPE={work:'公司用',life:'生活用'};
+let P=[],T='all',C='',Q='',EDIT=null;
+
+function load(){
+  try{const s=localStorage.getItem(KEY);if(s){P=JSON.parse(s);return}}catch(e){}
+  P=SEED.map(([type,cat,ko,zh,note],i)=>({id:'s'+i,type,cat,ko,zh,note,fav:false,t:-i}));
+  save();
+}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){toast('保存失败：手机存储不可用')}}
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),1600)}
+function hl(s){const e=esc(s);if(!Q)return e;const q=esc(Q).replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return e.replace(new RegExp(q,'gi'),m=>`<mark>${m}</mark>`)}
+
+function cats(){
+  const pool=P.filter(p=>T==='all'||p.type===T);
+  const list=[...new Set(pool.map(p=>p.cat).filter(Boolean))];
+  if(C&&C!=='★'&&!list.includes(C))C='';
+  $('cats').innerHTML=[`<button type="button" class="chip" data-c="" aria-pressed="${!C}">全部分类</button>`,
+    `<button type="button" class="chip" data-c="★" aria-pressed="${C==='★'}">★ 收藏</button>`,
+    ...list.map(c=>`<button type="button" class="chip" data-c="${esc(c)}" aria-pressed="${C===c}">${esc(c)}</button>`)].join('');
+  $('catList').innerHTML=[...new Set(P.map(p=>p.cat).filter(Boolean))].map(c=>`<option value="${esc(c)}">`).join('');
+}
+function render(){
+  cats();
+  const q=Q.toLowerCase();
+  const L=P.filter(p=>(T==='all'||p.type===T)&&(!C||(C==='★'?p.fav:p.cat===C))&&
+    (!q||[p.ko,p.zh,p.note,p.cat].some(v=>String(v||'').toLowerCase().includes(q))))
+    .sort((a,b)=>(b.t||0)-(a.t||0));
+  const pr=$('practice').checked;
+  $('count').textContent=`${L.length} 条`;
+  $('sub').textContent=`共 ${P.length} 条 · 公司用 ${P.filter(p=>p.type==='work').length} · 生活用 ${P.filter(p=>p.type==='life').length}`;
+  $('list').innerHTML=L.length?L.map(p=>`<div class="card ${p.type}">
+      <div class="ko" lang="ko">${hl(p.ko)}</div>
+      ${pr?`<div class="zh hide" data-id="${esc(p.id)}">点一下看中文</div>`:`<div class="zh">${hl(p.zh)}</div>`}
+      ${p.note?`<div class="note">${hl(p.note)}</div>`:''}
+      <div class="foot"><span class="tag">${TYPE[p.type]||''}${p.cat?' · '+esc(p.cat):''}</span>
+        <button class="ic" type="button" data-a="say" data-id="${esc(p.id)}" aria-label="朗读">🔊</button>
+        <button class="ic" type="button" data-a="copy" data-id="${esc(p.id)}" aria-label="复制韩语">⧉</button>
+        <button class="ic${p.fav?' on':''}" type="button" data-a="fav" data-id="${esc(p.id)}" aria-label="收藏">★</button>
+        <button class="ic" type="button" data-a="edit" data-id="${esc(p.id)}" aria-label="修改">✎</button>
+      </div></div>`).join('')
+    :`<div class="empty">${Q?'没有找到「'+esc(Q)+'」':'这里还没有内容，点右下角 ＋ 添加'}</div>`;
+}
+
+function openForm(p){
+  EDIT=p||null;
+  $('fTitle').textContent=p?'修改':'添加';
+  $('fKo').value=p?p.ko:'';$('fZh').value=p?p.zh:'';$('fNote').value=p?p.note||'':'';
+  $('fType').value=p?p.type:(T==='all'?'work':T);
+  $('fCat').value=p?p.cat||'':(C&&C!=='★'?C:'');
+  $('fDel').hidden=!p;$('fErr').hidden=true;
+  $('sheet').hidden=false;setTimeout(()=>$('fKo').focus(),50);
+}
+function closeForm(){$('sheet').hidden=true;EDIT=null}
+
+function say(text){
+  try{const u=new SpeechSynthesisUtterance(text);u.lang='ko-KR';u.rate=.9;
+    const v=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.startsWith('ko'));if(v)u.voice=v;
+    speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){toast('这台设备不支持朗读')}
+}
+
+$('q').addEventListener('input',e=>{Q=e.target.value.trim();render()});
+$('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;T=b.dataset.t;
+  [...$('seg').children].forEach(x=>x.setAttribute('aria-pressed',x===b));C='';render()});
+$('cats').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;C=b.dataset.c===C?'':b.dataset.c;render()});
+$('practice').addEventListener('change',render);
+$('list').addEventListener('click',e=>{
+  const z=e.target.closest('.zh.hide');if(z){const p=P.find(x=>x.id===z.dataset.id);if(p){z.innerHTML=hl(p.zh);z.classList.remove('hide')}return}
+  const b=e.target.closest('.ic');if(!b)return;const p=P.find(x=>x.id===b.dataset.id);if(!p)return;
+  const a=b.dataset.a;
+  if(a==='say')say(p.ko);
+  else if(a==='copy'){navigator.clipboard?.writeText(p.ko).then(()=>toast('已复制韩语'),()=>toast('复制失败'))}
+  else if(a==='fav'){p.fav=!p.fav;save();render()}
+  else if(a==='edit')openForm(p);
+});
+$('add').addEventListener('click',()=>openForm(null));
+$('fCancel').addEventListener('click',closeForm);
+$('sheet').addEventListener('click',e=>{if(e.target===$('sheet'))closeForm()});
+$('fDel').addEventListener('click',()=>{if(!EDIT)return;const keep=EDIT;P=P.filter(p=>p!==keep);save();closeForm();render();
+  toast('已删除')});
+$('form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const ko=$('fKo').value.trim(),zh=$('fZh').value.trim();
+  if(!ko||!zh){$('fErr').hidden=false;return}
+  const v={ko,zh,type:$('fType').value,cat:$('fCat').value.trim(),note:$('fNote').value.trim()};
+  if(EDIT)Object.assign(EDIT,v);else P.push({id:'u'+Date.now(),fav:false,t:Date.now(),...v});
+  save();closeForm();render();toast(EDIT?'已修改':'已添加');
+});
+['fKo','fZh'].forEach(id=>$(id).addEventListener('input',()=>$('fErr').hidden=true));
+$('exp').addEventListener('click',()=>{const s=JSON.stringify(P);$('bkt').value=s;
+  navigator.clipboard?.writeText(s).then(()=>toast('备份已复制，存到备忘录吧'),()=>toast('请手动复制下面的内容'))});
+$('imp').addEventListener('click',()=>{
+  try{const d=JSON.parse($('bkt').value.trim());if(!Array.isArray(d)||!d.every(x=>x&&x.ko&&x.zh))throw 0;
+    const have=new Set(P.map(p=>p.ko+'|'+p.zh));let n=0;
+    d.forEach(x=>{if(!have.has(x.ko+'|'+x.zh)){P.push({id:'u'+Date.now()+'_'+n,fav:!!x.fav,t:x.t||Date.now(),type:x.type==='life'?'life':'work',cat:String(x.cat||''),ko:String(x.ko),zh:String(x.zh),note:String(x.note||'')});n++}});
+    save();render();$('bkt').value='';toast(`已恢复 ${n} 条`)}catch(e){toast('备份内容格式不对')}
+});
+if('speechSynthesis' in window)speechSynthesis.getVoices();
+load();render();
+}
+</script>
+</body>
+</html>

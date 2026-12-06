@@ -13,7 +13,7 @@ on:
         default: "0"
   push:
     branches: [main]
-    paths: ["index.html", "manifest.webmanifest", "*.png"]
+    paths: ["index.html", "manifest.webmanifest", "*.png", "korean/**"]
 permissions:
   contents: write
   pages: write
@@ -60,6 +60,7 @@ jobs:
         run: |
           mkdir _site
           cp index.html data.json manifest.webmanifest apple-touch-icon.png icon-192.png icon-512.png _site/
+          cp -r korean _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
