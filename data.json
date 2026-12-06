@@ -1,5 +1,5 @@
 {
- "lastChecked": "2026-12-06 14:44",
+ "lastChecked": "2026-12-06 18:19",
  "since": "2026-12-03",
  "sources": [
   {
@@ -702,38 +702,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-03 11:40",
-   "source": "금융투자협회",
-   "checked": 4,
-   "hits": 0,
-   "status": "ok",
-   "note": "今天 4 条均不符合"
-  },
-  {
-   "time": "2026-12-03 11:40",
-   "source": "네이버 카페",
-   "checked": 0,
-   "hits": 0,
-   "status": "error",
-   "note": "浏览器无法打开 Naver 카페"
-  },
-  {
-   "time": "2026-12-03 14:42",
-   "source": "사람인",
-   "checked": 0,
-   "hits": 0,
-   "status": "error",
-   "note": "读取失败：ConnectTimeout"
-  },
-  {
-   "time": "2026-12-03 14:42",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-03 14:42",
    "source": "금융투자협회（经 Telegram）",
@@ -1864,6 +1832,70 @@
   },
   {
    "time": "2026-12-06 14:44",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 18:19",
+   "source": "사람인",
+   "checked": 9,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 18:19",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 18:19",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-06 18:19",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 18:19",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 18:19",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 18:19",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-06 18:19",
    "source": "토스",
    "checked": 0,
    "hits": 0,
