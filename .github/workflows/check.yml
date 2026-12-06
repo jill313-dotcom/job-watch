@@ -1,18 +1,31 @@
 name: 每日检查招聘公告
 on:
   schedule:
-    - cron: "13 22 * * *"   # 首尔时间 07:13
-    - cron: "13 10 * * *"   # 首尔时间 19:13
+    # GitHub 的定时任务常常会晚 10～60 分钟才开始，所以都提前 30 分钟排上
+    - cron: "30 23 * * *"   # 首尔时间 08:30（目标 09:00）
+    - cron: "30 2 * * *"    # 首尔时间 11:30（目标 12:00）
+    - cron: "30 8 * * *"    # 首尔时间 17:30（目标 18:00）
   workflow_dispatch:
+    inputs:
+      recheck:
+        description: "按最新规则重新检查已收集的公告（1=是）"
+        required: false
+        default: "0"
+  push:
+    branches: [main]
+    paths: ["index.html", "manifest.webmanifest", "*.png"]
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency:
   group: check
   cancel-in-progress: false
 jobs:
   check:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,6 +35,8 @@ jobs:
           cache-dependency-path: checker/requirements.txt
       - run: pip install -r checker/requirements.txt && python -m playwright install --with-deps chromium
       - run: python checker/check.py
+        env:
+          RECHECK: ${{ github.event.inputs.recheck }}
       - name: 保存结果
         run: |
           git config user.name "github-actions[bot]"
@@ -29,3 +44,25 @@ jobs:
           git add data.json checker/state.json
           git commit -m "Update data $(TZ=Asia/Seoul date +%F_%H%M)" || exit 0
           git pull --rebase -q && git push
+
+  deploy:
+    needs: check
+    if: always() && (needs.check.result == 'success' || needs.check.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: 准备网页文件
+        run: |
+          mkdir _site
+          cp index.html data.json manifest.webmanifest apple-touch-icon.png icon-192.png icon-512.png _site/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: pages
+        uses: actions/deploy-pages@v4

@@ -7,6 +7,7 @@ checker/state.json (which postings were already seen).
 """
 import asyncio
 import json
+import os
 import re
 import sys
 import time
@@ -53,18 +54,35 @@ def clean(s):
     return re.sub(r"\s+", " ", s or "").strip()
 
 
-BOILER = [r"해외\s*여행[^.\n]{0,15}결격", r"해외\s*출국[^.\n]{0,15}결격", r"분야의\s*글로벌\s*리더"]
+# Phrases that contain a keyword but say nothing about the job itself.
+BOILER = [
+    r"해외\s*여행",                                   # 해외여행 결격사유 / 해외여행 지원·시책
+    r"해외\s*출국[^.\n]{0,15}결격",
+    r"해외\s*(소재\s*)?(4년제\s*)?대학(교|원)?",          # 국내/해외대학 재학생 등
+    r"분야의\s*글로벌\s*리더",                         # EY 회사 소개
+    r"EY에서는\s*글로벌\s*규모",
+    r"글로벌\s*비즈니스\s*품질",                       # Deloitte 회사 소개
+]
+
+
+def strip_boiler(text):
+    for b in BOILER:
+        text = re.sub(b, " ", text)
+    return text
 
 
 def found_kw(text, words):
-    for b in BOILER:
-        text = re.sub(b, " ", text)
+    text = strip_boiler(text)
     return [w for w in words if w in text]
 
 
 def snippet(text, words, width=36):
+    text = strip_boiler(text)
     for w in words:
         i = text.find(w)
+        if i < 0:
+            m = re.search(re.escape(w), text, re.I)
+            i = m.start() if m else -1
         if i >= 0:
             return clean(text[max(0, i - width): i + len(w) + width])[:80]
     return ""
@@ -146,7 +164,7 @@ def rule_cn(t):
 
 
 def rule_tg(t):
-    return sorted({m.group(0) for m in TG_RE.finditer(t)}, key=str.lower)
+    return sorted({m.group(0) for m in TG_RE.finditer(strip_boiler(t))}, key=str.lower)
 
 
 def get(url, tries=3, **kw):
@@ -574,6 +592,53 @@ async def record_async(src, coro_fn, ctx):
         status[src] = ("error", f"读取失败：{type(e).__name__}", 0, 0)
 
 
+async def recheck(ctx):
+    """Re-read every stored match and re-apply the current rules (run once after rule changes)."""
+    by_name = {v: k for k, v in NAME.items()}
+    keep = []
+    for m in data["matches"]:
+        src = by_name.get(m.get("source"), "")
+        title, url = m.get("title", ""), m.get("url", "")
+        body = None
+        try:
+            if src == "saramin":
+                rec = re.search(r"rec_idx=(\d+)", url)
+                body = saramin_detail(rec.group(1)) if rec else None
+                rule = rule_newbie_cn(["중국어"])
+                time.sleep(1.5)
+            elif src == "deloitte":
+                ds = BeautifulSoup(get(url), "html.parser")
+                for t in ds(["script", "style"]):
+                    t.decompose()
+                body = clean(ds.get_text(" "))
+                i = body.find("Posted")
+                body = body[i:] if i > 0 else body
+                rule = rule_cn
+            elif src in ("ey", "pwc", "toss"):
+                body = await page_text(ctx, url)
+                rule = rule_cn
+            elif src == "telegram":
+                body, rule = "", rule_tg
+            elif src == "kofia":
+                body, rule = "", rule_newbie_cn()
+            else:
+                keep.append(m)
+                continue
+        except Exception as e:
+            print("RECHECK fail", title[:30], e)
+            body = None
+        if body is None:
+            keep.append(m)
+            continue
+        full = clean(title + " " + body)
+        kws = [] if EXCLUDE in full else rule(full)
+        print("RECHECK", "KEEP" if kws else "DROP", src, title[:40], kws)
+        if kws:
+            m["keywords"], m["snippet"] = kws, snippet(full, kws)
+            keep.append(m)
+    data["matches"] = keep
+
+
 async def main():
     record("saramin", run_saramin)
     record("telegram", run_telegram)
@@ -585,6 +650,8 @@ async def main():
         ctx = await b.new_context(user_agent=UA, locale="ko-KR")
         for src, fn in (("pwc", run_pwc), ("ey", run_ey), ("kpmg", run_kpmg), ("toss", run_toss)):
             await record_async(src, fn, ctx)
+        if os.environ.get("RECHECK") == "1":
+            await recheck(ctx)
         await b.close()
 
     def merge(old, new):
