@@ -66,6 +66,11 @@ mark{background:light-dark(#FFE68A,#5a4a12);color:inherit;border-radius:3px}
 .btn.pri{background:#1C6EA4;border-color:#1C6EA4;color:#fff;font-weight:600}
 .btn.del{flex:0 0 auto;padding:0 16px;color:#C2410C}
 .err{color:#C2410C;font-size:13px;margin-top:6px}
+#fTypeSeg{grid-template-columns:1fr 1fr}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.pick .chip{--c:#B0BEC5;border-color:var(--c);color:var(--ink)}
+.pick .chip::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:6px;vertical-align:1px}
+.pick .chip[aria-pressed=true]{background:var(--c);color:#14212b}
 details.bk{margin-top:28px;border:1px solid var(--line);border-radius:12px;font-size:14px}
 details.bk summary{padding:12px 14px;color:var(--mute);cursor:pointer;min-height:44px}
 .bkb{padding:0 14px 14px;color:var(--mute)}
@@ -109,10 +114,15 @@ details.bk summary{padding:12px 14px;color:var(--mute);cursor:pointer;min-height
     <textarea id="fKo" lang="ko" placeholder="예: 확인 부탁드립니다."></textarea>
     <label for="fZh">中文</label>
     <textarea id="fZh" placeholder="例：麻烦您确认一下。"></textarea>
-    <div class="two">
-      <div><label for="fType">用在哪里</label><select id="fType"><option value="work">公司用</option><option value="life">生活用</option></select></div>
-      <div><label for="fCat">小分类</label><input id="fCat" list="catList" placeholder="例：邮件"><datalist id="catList"></datalist></div>
+    <label>用在哪里</label>
+    <div class="seg" id="fTypeSeg" style="margin-top:0">
+      <button type="button" data-t="work" aria-pressed="true">公司用</button>
+      <button type="button" data-t="life" aria-pressed="false">生活用</button>
     </div>
+    <input type="hidden" id="fType" value="work">
+    <label for="fCat">小分类（点下面选，或者直接打一个新的）</label>
+    <input id="fCat" placeholder="例：邮件、面试…" autocomplete="off">
+    <div class="pick" id="fCatPick"></div>
     <label for="fNote">备注（可不填）</label>
     <input id="fNote" placeholder="例：比较正式，适合对上司">
     <div class="err" id="fErr" hidden>韩语和中文都要填</div>
@@ -168,7 +178,6 @@ function cats(){
   $('cats').innerHTML=[`<button type="button" class="chip" data-c="" aria-pressed="${!C}">全部分类</button>`,
     `<button type="button" class="chip" data-c="★" aria-pressed="${C==='★'}">★ 收藏</button>`,
     ...list.map(c=>`<button type="button" class="chip" data-c="${esc(c)}" style="--c:${colorOf(c)}" aria-pressed="${C===c}">${esc(c)}</button>`)].join('');
-  $('catList').innerHTML=[...new Set(P.map(p=>p.cat).filter(Boolean))].map(c=>`<option value="${esc(c)}">`).join('');
 }
 function render(){
   cats();
@@ -191,12 +200,18 @@ function render(){
     :`<div class="empty">${Q?'没有找到「'+esc(Q)+'」':'这里还没有内容，点右下角 ＋ 添加'}</div>`;
 }
 
+function setType(t){$('fType').value=t;[...$('fTypeSeg').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));drawPick()}
+function drawPick(){
+  const t=$('fType').value,cur=$('fCat').value.trim();
+  const list=[...new Set(P.filter(p=>p.type===t).map(p=>p.cat).filter(Boolean))];
+  $('fCatPick').innerHTML=list.map(c=>`<button type="button" class="chip" data-pick="${esc(c)}" style="--c:${colorOf(c)}" aria-pressed="${c===cur}">${esc(c)}</button>`).join('');
+}
 function openForm(p){
   EDIT=p||null;
   $('fTitle').textContent=p?'修改':'添加';
   $('fKo').value=p?p.ko:'';$('fZh').value=p?p.zh:'';$('fNote').value=p?p.note||'':'';
-  $('fType').value=p?p.type:(T==='all'?'work':T);
   $('fCat').value=p?p.cat||'':(C&&C!=='★'?C:'');
+  setType(p?p.type:(T==='all'?'work':T));
   $('fDel').hidden=!p;$('fErr').hidden=true;
   $('sheet').hidden=false;setTimeout(()=>$('fKo').focus(),50);
 }
@@ -223,6 +238,9 @@ $('list').addEventListener('click',e=>{
   else if(a==='edit')openForm(p);
 });
 $('add').addEventListener('click',()=>openForm(null));
+$('fTypeSeg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setType(b.dataset.t)});
+$('fCatPick').addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(!b)return;const v=b.dataset.pick;$('fCat').value=$('fCat').value.trim()===v?'':v;drawPick()});
+$('fCat').addEventListener('input',drawPick);
 $('fCancel').addEventListener('click',closeForm);
 $('sheet').addEventListener('click',e=>{if(e.target===$('sheet'))closeForm()});
 $('fDel').addEventListener('click',()=>{if(!EDIT)return;const keep=EDIT;P=P.filter(p=>p!==keep);save();closeForm();render();
