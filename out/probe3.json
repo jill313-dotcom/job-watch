@@ -1,0 +1,463 @@
+{
+ "cnbc_world_rss": {
+  "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+  "status": 200,
+  "len": 20881,
+  "ctype": "application/xml",
+  "items": [
+   [
+    "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+    "Sat, 05 Dec 2026 12:00:01 GMT",
+    "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+   ],
+   [
+    "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+    "Sat, 05 Dec 2026 15:23:35 GMT",
+    "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+   ],
+   [
+    "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+    "Sat, 05 Dec 2026 12:15:49 GMT",
+    "https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html"
+   ],
+   [
+    "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+    "Sat, 05 Dec 2026 06:00:01 GMT",
+    "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html"
+   ]
+  ],
+  "n": 30,
+  "has_desc": true
+ },
+ "cnbc_top_rss": {
+  "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+  "status": 200,
+  "len": 20973,
+  "ctype": "application/xml",
+  "items": [
+   [
+    "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+    "Sat, 05 Dec 2026 12:00:01 GMT",
+    "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+   ],
+   [
+    "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+    "Sat, 05 Dec 2026 15:23:35 GMT",
+    "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+   ],
+   [
+    "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+    "Sat, 05 Dec 2026 16:58:33 GMT",
+    "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html"
+   ],
+   [
+    "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+    "Sat, 05 Dec 2026 21:33:46 GMT",
+    "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html"
+   ]
+  ],
+  "n": 30,
+  "has_desc": true
+ },
+ "cnbc_world_page": {
+  "url": "https://www.cnbc.com/world/?region=world",
+  "status": 200,
+  "len": 3056788,
+  "ctype": "text/html; charset=utf-8",
+  "title": "International Business, World News & Global Stock Market Analysis",
+  "links": [
+   [
+    "Prediction Markets",
+    "/prediction-markets/"
+   ],
+   [
+    "Futures & Commodities",
+    "/futures-and-commodities/"
+   ],
+   [
+    "Health & Science",
+    "/health-and-science/"
+   ],
+   [
+    "Personal Finance",
+    "/personal-finance/"
+   ],
+   [
+    "Financial Advisors",
+    "/financial-advisors/"
+   ],
+   [
+    "CNBC Disruptor 50",
+    "/cnbc-disruptors/"
+   ],
+   [
+    "Politics & Policy",
+    "/politics/"
+   ],
+   [
+    "Expanding Opportunity",
+    "/expanding-opportunity/"
+   ],
+   [
+    "Live TV Schedule",
+    "/live-tv/schedule/"
+   ],
+   [
+    "CNBC Documentaries",
+    "/documentaries/"
+   ],
+   [
+    "Digital Originals",
+    "/digital-original/"
+   ],
+   [
+    "Calls of the Day",
+    "/analyst-calls-of-the-day/"
+   ]
+  ]
+ },
+ "wsj_world_rss": {
+  "url": "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
+  "status": 200,
+  "len": 13317,
+  "ctype": "application/rss+xml;charset=UTF-8",
+  "items": [
+   [
+    "Palestinians Stream Back to Northern Gaza on Foot",
+    "Mon, 27 Jan 2025 14:23:00 -0500",
+    "https://www.wsj.com/articles/palestinians-flock-back-to-northern-gaza-on-foot-after-hostage-release-breakthrough-3f60e2db"
+   ],
+   [
+    "Leading China Property Developer Reports Huge loss, in Sign of Widening Real-Estate Woes",
+    "Mon, 27 Jan 2025 12:32:00 -0500",
+    "https://www.wsj.com/articles/even-chinas-property-stalwart-isnt-immune-from-the-crisis-19799863"
+   ],
+   [
+    "Freed Israeli Hostages Still Had Shrapnel in Their Bodies From Oct. 7 Attack",
+    "Mon, 27 Jan 2025 12:12:00 -0500",
+    "https://www.wsj.com/articles/freed-israeli-hostages-still-had-shrapnel-in-their-bodies-from-oct-7-attack-3de8cd1e"
+   ],
+   [
+    "Suspected Sabotage of Deep-Sea Cable Triggers First NATO-Led Response",
+    "Mon, 27 Jan 2025 11:22:00 -0500",
+    "https://www.wsj.com/articles/suspected-sabotage-of-deep-sea-cable-triggers-first-nato-led-response-337119ba"
+   ]
+  ],
+  "n": 20,
+  "has_desc": true
+ },
+ "wsj_markets_rss": {
+  "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+  "status": 200,
+  "len": 12752,
+  "ctype": "application/rss+xml;charset=UTF-8",
+  "items": [
+   [
+    "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
+    "Mon, 27 Jan 2025 14:26:00 -0500",
+    "https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main"
+   ],
+   [
+    "Comex Gold, Silver Settle Lower",
+    "Mon, 27 Jan 2025 14:01:00 -0500",
+    "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main"
+   ],
+   [
+    "DeepSeek Won't Sink U.S. AI Titans",
+    "Mon, 27 Jan 2025 13:12:00 -0500",
+    "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main"
+   ],
+   [
+    "Financial Services Roundup: Market Talk",
+    "Mon, 27 Jan 2025 12:27:00 -0500",
+    "https://www.wsj.com/articles/financial-services-roundup-market-talk-94f52cba?mod=rss_markets_main"
+   ]
+  ],
+  "n": 20,
+  "has_desc": true
+ },
+ "wsj_home": {
+  "url": "https://www.wsj.com/",
+  "status": 401,
+  "len": 770,
+  "ctype": "text/html;charset=utf-8",
+  "title": "wsj.com",
+  "links": []
+ },
+ "thebell_m": {
+  "url": "https://m.thebell.co.kr/m/",
+  "status": 200,
+  "len": 24131,
+  "ctype": "text/html; Charset=utf-8",
+  "title": "thebell Free",
+  "links": [
+   [
+    "Service & Content",
+    "thebellNews.asp"
+   ],
+   [
+    "[IB 풍향계] 롯데케미칼 PRS 조기정산 가능성, IB업계는 '글쎄' 26.12.06 07:00",
+    "newsview.asp?svccode=00&newskey=202612031559437160108765"
+   ],
+   [
+    "[Company Watch] 삼양식품, 원주공장 증설 보조금 확보 '투자부담 완화' 26.12.05 07:00",
+    "newsview.asp?svccode=00&newskey=202612030956316960103637"
+   ],
+   [
+    "[인사이드 헤지펀드] 인사이트운용, 이현택 전 대표 운용 복귀 협의 26.12.04 19:06",
+    "newsview.asp?svccode=00&newskey=202612021557450840104252"
+   ],
+   [
+    "[IB 풍향계] 롯데케미칼 PRS 조기정산 가능성, IB업계는 '글쎄' 26.12.06 07:00",
+    "newsview.asp?svccode=01&newskey=202612031559437160108765"
+   ],
+   [
+    "발전5사, 공모채 7조 육박…내년 조달도 부담 26.12.04 07:00",
+    "newsview.asp?svccode=01&newskey=202612021059509480101093"
+   ],
+   [
+    "한국금융지주 공모채 1.2조 수요 확인, 증액발행 유력 26.12.04 07:00",
+    "newsview.asp?svccode=01&newskey=202612031709510680109528"
+   ],
+   [
+    "[하우스 분석 | SK증권] 새 대표 체제 앞두고 IB총괄 교체…본부장 전원 유임 26.12.04 07:00",
+    "newsview.asp?svccode=02&newskey=202612011017173960101821"
+   ],
+   [
+    "[IPO 모니터] 시그젠구루, 상장 대표주관에 키움증권 선정 26.12.04 07:00",
+    "newsview.asp?svccode=02&newskey=202612021021329640101817"
+   ],
+   [
+    "[유진그룹 증권 확장] 이병철 회장, 다올 지분 유진그룹에 매각한 이유는 26.12.04 07:00",
+    "newsview.asp?svccode=02&newskey=202612021529300400109462"
+   ],
+   [
+    "[인사이드 헤지펀드] 인사이트운용, 이현택 전 대표 운용 복귀 협의 26.12.04 19:06",
+    "newsview.asp?svccode=03&newskey=202612021557450840104252"
+   ],
+   [
+    "[증안펀드 재가동] 출자금 내기 전부터 자본비율 부담 26.12.04 17:15",
+    "newsview.asp?svccode=03&newskey=202612021543265760104727"
+   ]
+  ]
+ },
+ "thebell_www": {
+  "url": "https://www.thebell.co.kr/free/content/Article.asp",
+  "status": 200,
+  "len": 2168,
+  "ctype": "text/html",
+  "title": "404 - 파일 또는 디렉터리를 찾을 수 없습니다.",
+  "links": []
+ },
+ "thebell_rss": {
+  "url": "https://www.thebell.co.kr/free/content/rss.asp",
+  "status": 200,
+  "len": 2168,
+  "ctype": "text/html",
+  "title": "404 - 파일 또는 디렉터리를 찾을 수 없습니다.",
+  "links": []
+ },
+ "yna_economy": {
+  "url": "https://www.yna.co.kr/rss/economy.xml",
+  "status": 200,
+  "len": 97782,
+  "ctype": "application/xml;charset=UTF-8",
+  "items": [
+   [
+    "신대방역 일대 복합 역세권으로…지구단위계획 열람공고",
+    "Sun, 6 Dec 2026 13:56:01 +0900",
+    "https://www.yna.co.kr/view/AKR20261206029200004"
+   ],
+   [
+    "함안군, 말레이시아서 단감 판촉…연 100만달러 농산물 수출협약",
+    "Sun, 6 Dec 2026 13:36:25 +0900",
+    "https://www.yna.co.kr/view/AKR20261206028400052"
+   ],
+   [
+    "롯데, 한일 대학생·대학원생 대상 첫 공동 디자인 공모전",
+    "Sun, 6 Dec 2026 12:25:07 +0900",
+    "https://www.yna.co.kr/view/AKR20261206025800030"
+   ],
+   [
+    "세계 주요국 뷰티용품 특허등록, 한국이 26.8%로 1위",
+    "Sun, 6 Dec 2026 12:00:14 +0900",
+    "https://www.yna.co.kr/view/AKR20261204131900063"
+   ]
+  ],
+  "n": 120,
+  "has_desc": true
+ },
+ "yna_market": {
+  "url": "https://www.yna.co.kr/rss/market.xml",
+  "status": 200,
+  "len": 86481,
+  "ctype": "application/xml;charset=UTF-8",
+  "items": [
+   [
+    "주가 상승에 금융자산 10억 이상 부자 50만명 첫 돌파",
+    "Sun, 6 Dec 2026 09:00:04 +0900",
+    "https://www.yna.co.kr/view/AKR20261205045700002"
+   ],
+   [
+    "현대차 싼타페 하이브리드 미국서 '질주'…연간 최다 판매 경신",
+    "Sun, 6 Dec 2026 07:01:00 +0900",
+    "https://www.yna.co.kr/view/AKR20261204173300003"
+   ],
+   [
+    "[뉴욕증시-주간전망] 소문난 올해 마지막 FOMC와 미래 가늠자 CPI",
+    "Sun, 6 Dec 2026 07:00:00 +0900",
+    "https://www.yna.co.kr/view/AKR20261206006100009"
+   ],
+   [
+    "금융당국, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
+    "Sun, 6 Dec 2026 06:45:01 +0900",
+    "https://www.yna.co.kr/view/AKR20261205049000002"
+   ]
+  ],
+  "n": 120,
+  "has_desc": true
+ },
+ "hankyung_economy": {
+  "url": "https://www.hankyung.com/feed/economy",
+  "status": 403,
+  "len": 5400,
+  "ctype": "text/html; charset=UTF-8",
+  "title": "Just a moment...",
+  "links": []
+ },
+ "hankyung_finance": {
+  "url": "https://www.hankyung.com/feed/finance",
+  "status": 403,
+  "len": 5397,
+  "ctype": "text/html; charset=UTF-8",
+  "title": "Just a moment...",
+  "links": []
+ },
+ "mk_economy": {
+  "url": "https://www.mk.co.kr/rss/30100041/",
+  "status": 200,
+  "len": 38718,
+  "ctype": "application/xml;charset=UTF-8",
+  "items": [
+   [
+    "대출 문의했더니 불법사금융 전화 폭탄…‘불법사금융 통로’ 된 대부중개사이트",
+    "Sun, 06 Dec 2026 13:25:05 +09:00",
+    "https://www.mk.co.kr/news/economy/12227062"
+   ],
+   [
+    "베테랑 부장의 노하우를 AI에 담는다…신한금융, 내년 그룹 전체로 확대",
+    "Sun, 06 Dec 2026 13:06:42 +09:00",
+    "https://www.mk.co.kr/news/economy/12227055"
+   ],
+   [
+    "한국 부자, 1년새 7만명 늘었다...‘금융자산 10억’ 국민 100명 중 1명",
+    "Sun, 06 Dec 2026 11:58:03 +09:00",
+    "https://www.mk.co.kr/news/economy/12227051"
+   ],
+   [
+    "엔화의 끝없는 추락...100엔에 700원대 전망까지 나와",
+    "Sun, 06 Dec 2026 11:37:57 +09:00",
+    "https://www.mk.co.kr/news/economy/12227049"
+   ]
+  ],
+  "n": 50,
+  "has_desc": true
+ },
+ "mk_stock": {
+  "url": "https://www.mk.co.kr/rss/50200011/",
+  "status": 200,
+  "len": 40436,
+  "ctype": "application/xml;charset=UTF-8",
+  "items": [
+   [
+    "[단독] 센트로이드PE, 잭니클라우스GC 인수 추진",
+    "Sun, 06 Dec 2026 13:10:25 +09:00",
+    "https://www.mk.co.kr/news/stock/12227059"
+   ],
+   [
+    "베테랑 부장의 노하우를 AI에 담는다…신한금융, 내년 그룹 전체로 확대",
+    "Sun, 06 Dec 2026 13:06:42 +09:00",
+    "https://www.mk.co.kr/news/economy/12227055"
+   ],
+   [
+    "“다른 데 말고 미장으로 오세요”...나스닥, 이제 하루 23시간 거래된다",
+    "Sun, 06 Dec 2026 11:00:49 +09:00",
+    "https://www.mk.co.kr/news/world/12227030"
+   ],
+   [
+    "스페이스X는 왜 지수 편입 날 빠졌나ㅣ월가는 이렇게 읽는다(5화) [매플 인뎁스]",
+    "Sun, 06 Dec 2026 10:53:57 +09:00",
+    "https://www.mk.co.kr/news/stock/12227026"
+   ]
+  ],
+  "n": 50,
+  "has_desc": true
+ },
+ "mt_rss": {
+  "url": "https://rss.mt.co.kr/mt_news.xml",
+  "status": 200,
+  "len": 141605,
+  "ctype": "application/xml",
+  "items": [
+   [
+    "&quot;진짜 사귀나&quot; 김선호·고윤정 객석 속 달달함…눈치챈 배종옥?",
+    "Sun, 06 Dec 2026 14:03:24 +0900",
+    "https://www.mt.co.kr/entertainment/2026/12/06/2026120613384847883"
+   ],
+   [
+    "글로벌 스타트업 축제 개막…컴업 2026, 55개국 463개사 참여",
+    "Sun, 06 Dec 2026 14:00:00 +0900",
+    "https://www.mt.co.kr/future/2026/12/06/2026120611260693590"
+   ],
+   [
+    "경찰, &#039;김용남 모친 사채업&#039; 의혹 제기 시사타파TV 운영자 불송치",
+    "Sun, 06 Dec 2026 13:58:32 +0900",
+    "https://www.mt.co.kr/society/2026/12/06/2026120613404241297"
+   ],
+   [
+    "G마켓, 18년간 중소셀러 성장 지원…누적 거래액 1.3조 돌파",
+    "Sun, 06 Dec 2026 13:45:32 +0900",
+    "https://www.mt.co.kr/living/2026/12/06/2026120613263029125"
+   ]
+  ],
+  "n": 100,
+  "has_desc": true
+ },
+ "edaily_rss": {
+  "url": "http://rss.edaily.co.kr/edaily_news.xml",
+  "status": 200,
+  "len": 44121,
+  "ctype": "text/xml",
+  "items": [
+   [
+    "파카, 트럭 교체 수요 확대 기대...투자의견 '상향'-제프리스",
+    "Fri, 04 Dec 2026 23:53:24 +0900",
+    "https://www.edaily.co.kr/News/Read?newsId=04549366645675240"
+   ],
+   [
+    "3살 아들 돌침대에 던져 숨지게 한 친부…징역 30년 받자 결국",
+    "Fri, 04 Dec 2026 23:46:26 +0900",
+    "https://www.edaily.co.kr/News/Read?newsId=04546086645675240"
+   ],
+   [
+    "[美특징주]앤스로픽, 21일 나스닥100지수 편입…주가는 하락",
+    "Fri, 04 Dec 2026 23:45:48 +0900",
+    "https://www.edaily.co.kr/News/Read?newsId=04542806645675240"
+   ],
+   [
+    "SK하이닉스, 美 60조 규모 낸드공장 접나…뉴욕주 \"트럼프 탓\"",
+    "Fri, 04 Dec 2026 23:40:44 +0900",
+    "https://www.edaily.co.kr/News/Read?newsId=04539526645675240"
+   ]
+  ],
+  "n": 50,
+  "has_desc": true
+ },
+ "gt_en": {
+  "status": 200,
+  "text": "随着通胀降温美联储维持利率稳定"
+ },
+ "gt_ko": {
+  "error": "Expecting value: line 1 column 1 (char 0)"
+ }
+}
