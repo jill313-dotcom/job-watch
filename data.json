@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-07 18:50",
+ "lastChecked": "2026-12-08 09:18",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "11 条正文打不开，只按列表文字判断"
+   "note": "3 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -141,15 +141,6 @@
   },
   {
    "source": "EY 한영",
-   "title": "금융컨설팅본부 AI&Data팀 단기인턴(AI&PI)",
-   "company": "EY한영",
-   "date": "2026-12-04",
-   "deadline": "2026-12-07",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136666",
-   "found": "2026-12-06 11:44"
-  },
-  {
-   "source": "EY 한영",
    "title": "세무부문 FY26 연말정산 인턴",
    "company": "EY한영",
    "date": "2026-12-03",
@@ -165,15 +156,6 @@
    "deadline": "2026-12-10",
    "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136659",
    "found": "2026-12-06 11:44"
-  },
-  {
-   "source": "사람인",
-   "title": "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴직원 채용",
-   "company": "유진자산운용(주)",
-   "date": "2026-12-04",
-   "deadline": "2026-12-07",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55743637",
-   "found": "2026-12-06 12:32"
   },
   {
    "source": "KPMG 삼정",
@@ -815,6 +797,24 @@
    "deadline": "2026-12-11",
    "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136784",
    "found": "2026-12-07 18:50"
+  },
+  {
+   "source": "사람인",
+   "title": "일반직 신입사원 채용",
+   "company": "한화손해사정(주)",
+   "date": "2026-12-07",
+   "deadline": "2026-12-20",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55774130",
+   "found": "2026-12-08 09:18"
+  },
+  {
+   "source": "사람인",
+   "title": "[KODA] Business Development Manager(사업개발 매니저)",
+   "company": "(주)한국디지털에셋",
+   "date": "2026-12-07",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55773671",
+   "found": "2026-12-08 09:18"
   }
  ],
  "matches": [
@@ -970,73 +970,23 @@
    "snippet": "ty Policy, 세액보전(Tax Equalization) 및 해외파견자 보상체계 설계·개선 자문 지원 - 기업 임원, 운동선수,",
    "deadline": "2026-12-11",
    "found": "2026-12-07 18:50"
+  },
+  {
+   "source": "사람인",
+   "title": "외국인 채권관리 및 회수 업무 담당자 모집(BK채권관리팀 /서울)",
+   "company": "(주)전북은행",
+   "date": "2026-12-07",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776601",
+   "keywords": [
+    "외국인"
+   ],
+   "snippet": "외국인 채권관리 및 회수 업무 담당자 모집(BK채권관리팀 /서울) 외국",
+   "deadline": "",
+   "found": "2026-12-08 09:18"
   }
  ],
  "log": [
-  {
-   "time": "2026-12-04 08:54",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-04 08:54",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-04 08:54",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-04 08:54",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-04 08:54",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-04 08:54",
-   "source": "토스",
-   "checked": 1,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-04 20:12",
-   "source": "사람인",
-   "checked": 80,
-   "hits": 3,
-   "status": "ok",
-   "note": "16 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-04 20:12",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 38,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-04 20:12",
    "source": "금융투자협회（经 Telegram）",
@@ -2167,6 +2117,70 @@
   },
   {
    "time": "2026-12-07 18:50",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-08 09:18",
+   "source": "사람인",
+   "checked": 19,
+   "hits": 1,
+   "status": "ok",
+   "note": "3 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-08 09:18",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-08 09:18",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-08 09:18",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-08 09:18",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-08 09:18",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-08 09:18",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-08 09:18",
    "source": "토스",
    "checked": 0,
    "hits": 0,
