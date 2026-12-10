@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-09 19:18",
+ "lastChecked": "2026-12-10 09:33",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "7 条正文打不开，只按列表文字判断"
+   "note": "2 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -246,6 +246,15 @@
    "deadline": "2026-12-31",
    "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5269",
    "found": "2026-12-09 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "KIDB자금중개(주) 자금시장본부 Back Office 신입 (채용 연계형 인턴) 채용 공고",
+   "company": "케이아이디비자금중개(주)",
+   "date": "2026-12-09",
+   "deadline": "2026-12-20",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797776",
+   "found": "2026-12-10 09:33"
   }
  ],
  "newgrads": [
@@ -1130,6 +1139,24 @@
    "deadline": "2026-12-25",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795488",
    "found": "2026-12-09 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "KIDB자금중개(주) 자금시장본부 Back Office 신입 (채용 연계형 인턴) 채용 공고",
+   "company": "케이아이디비자금중개(주)",
+   "date": "2026-12-09",
+   "deadline": "2026-12-20",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797776",
+   "found": "2026-12-10 09:33"
+  },
+  {
+   "source": "사람인",
+   "title": "[서울/인천] 장기렌트카 영업직 신입/경력 공개채용",
+   "company": "(주)카베이",
+   "date": "2026-12-09",
+   "deadline": "2026-12-23",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794521",
+   "found": "2026-12-10 09:33"
   }
  ],
  "matches": [
@@ -1344,70 +1371,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-06 11:29",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-06 11:29",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 11:29",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 11:29",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 11:29",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 11:29",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 11:33",
-   "source": "사람인",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 11:33",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-06 11:33",
    "source": "금융투자협회（经 Telegram）",
@@ -2538,6 +2501,70 @@
   },
   {
    "time": "2026-12-09 19:18",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-10 09:33",
+   "source": "사람인",
+   "checked": 16,
+   "hits": 0,
+   "status": "ok",
+   "note": "2 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-10 09:33",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-10 09:33",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-10 09:33",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-10 09:33",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-10 09:33",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-10 09:33",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-10 09:33",
    "source": "토스",
    "checked": 0,
    "hits": 0,
