@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-11 09:33",
+ "lastChecked": "2026-12-11 13:07",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "5 条正文打不开，只按列表文字判断"
+   "note": "4 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -1364,6 +1364,60 @@
    "deadline": "",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55728655",
    "found": "2026-12-11 09:33"
+  },
+  {
+   "source": "사람인",
+   "title": "[태평양손해사정] 대인배상 조사직 채용 (신입/경력)",
+   "company": "태평양손해사정(주)",
+   "date": "2026-12-11",
+   "deadline": "2027-01-10",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816845",
+   "found": "2026-12-11 13:07"
+  },
+  {
+   "source": "사람인",
+   "title": "보험금 지급 분쟁 및 미수금 채권추심/법무행정 담당자 채용",
+   "company": "신자산관리(주)",
+   "date": "2026-12-11",
+   "deadline": "2027-02-09",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816140",
+   "found": "2026-12-11 13:07"
+  },
+  {
+   "source": "사람인",
+   "title": "[케이탑리츠] 자산운용본부 신입사원 모집",
+   "company": "(주)케이탑자기관리부동산투자회사",
+   "date": "2026-12-11",
+   "deadline": "2027-01-10",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815768",
+   "found": "2026-12-11 13:07"
+  },
+  {
+   "source": "사람인",
+   "title": "[케이탑리츠] 투자사업본부 신입 및 경력사원 모집",
+   "company": "(주)케이탑자기관리부동산투자회사",
+   "date": "2026-12-11",
+   "deadline": "2027-01-10",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815765",
+   "found": "2026-12-11 13:07"
+  },
+  {
+   "source": "사람인",
+   "title": "메리츠화재 손해사정 신체 4종(질병,상해) 보상",
+   "company": "씨엔에스손해사정(주)",
+   "date": "2026-12-11",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55814353",
+   "found": "2026-12-11 13:07"
+  },
+  {
+   "source": "사람인",
+   "title": "보험 금융 무경력에서 차세대 금융리더까지",
+   "company": "인카금융서비스(주)",
+   "date": "2026-12-11",
+   "deadline": "2027-01-10",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55814284",
+   "found": "2026-12-11 13:07"
   }
  ],
  "matches": [
@@ -1603,73 +1657,39 @@
    "snippet": "rtment, Global Corporate Sales team Intern",
    "deadline": "",
    "found": "2026-12-10 19:23"
+  },
+  {
+   "source": "사람인",
+   "title": "얼터너티브자산운용 펀드회계·인사총무 채용",
+   "company": "(주)얼터너티브투자자문자산운용",
+   "date": "2026-12-11",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815065",
+   "keywords": [
+    "중국",
+    "중국어"
+   ],
+   "snippet": "2,3년)이상 📋 우대사항 • 운용전문인력 우대 • 영어·일본어·중국어 어학능력 우수자 우대 🏠 근무조건 • 고용형태 : 정규직 (수",
+   "deadline": "",
+   "found": "2026-12-11 13:07"
+  },
+  {
+   "source": "사람인",
+   "title": "얼터너티브자산운용 운용지원팀 채용",
+   "company": "(주)얼터너티브투자자문자산운용",
+   "date": "2026-12-11",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55814957",
+   "keywords": [
+    "중국",
+    "중국어"
+   ],
+   "snippet": "2,3년)이상 📋 우대사항 • 운용전문인력 우대 • 영어·일본어·중국어 어학능력 우수자 우대 🏠 근무조건 • 고용형태 : 정규직 (수",
+   "deadline": "",
+   "found": "2026-12-11 13:07"
   }
  ],
  "log": [
-  {
-   "time": "2026-12-06 11:44",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 41,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-06 11:44",
-   "source": "Deloitte 안진",
-   "checked": 5,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 11:44",
-   "source": "PwC 삼일",
-   "checked": 2,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 11:44",
-   "source": "EY 한영",
-   "checked": 5,
-   "hits": 1,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 11:44",
-   "source": "KPMG 삼정",
-   "checked": 4,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 11:44",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 12:32",
-   "source": "사람인",
-   "checked": 56,
-   "hits": 6,
-   "status": "ok",
-   "note": "10 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-06 12:32",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-06 12:32",
    "source": "금융투자협회（经 Telegram）",
@@ -2800,6 +2820,70 @@
   },
   {
    "time": "2026-12-11 09:33",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-11 13:07",
+   "source": "사람인",
+   "checked": 36,
+   "hits": 2,
+   "status": "ok",
+   "note": "4 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-11 13:07",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-11 13:07",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-11 13:07",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-11 13:07",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-11 13:07",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-11 13:07",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-11 13:07",
    "source": "토스",
    "checked": 0,
    "hits": 0,
