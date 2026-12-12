@@ -385,7 +385,7 @@ function renderDay(){
   const lbl=SEL===TODAY?'今天':SEL===addD(TODAY,1)?'明天':md(SEL);
   $('bkTip').innerHTML=(LOG.length&&(!BK||diff(BK,TODAY)>=7))?`<div class="bkt">💾 ${BK?`上次备份是 ${diff(BK,TODAY)} 天前`:'还没备份过'}，记录只存在这台手机里<button type="button" class="chipb" id="bkNow">现在备份</button></div>`:'';
   $('todayBtn').hidden=SEL===TODAY;$('pickD').value=SEL;
-  $('dT').innerHTML=`${lbl} <small>周${WD[dObj.getDay()]}${SEL<TODAY?' · 当天完成的记录':''}</small>`;
+  $('dT').innerHTML=`${lbl} <small>周${WD[dObj.getDay()]}${SEL<TODAY?' · 当天完成的记录':''}${SEL===TODAY&&iso(new Date())!==TODAY?` · 现在凌晨 ${new Date().getHours()} 点，4 点前还算 ${mdS(TODAY)}`:''}</small>`;
   $('dLoad').innerHTML=(SEL>=TODAY&&L.length)?`<div class="load${pm>bd+1?' over':''}"><i style="width:${Math.min(100,bd?pm/bd*100:100)}%"></i></div><div class="lt${pm>bd+1?' over':''}">预计 ${hrs(pm)} / 可用 ${hrs(bd)}${pm>bd+1?' · 排太满了，可以到「设置」里把每天的量调小':''}</div>`:'';
   let h='';
   if(OFF.includes(SEL))h='<div class="none">这天标记为「有事，不学习」，原本的任务已经自动顺延到后面了。</div>';
