@@ -99,6 +99,7 @@ textarea.bk{width:100%;min-height:80px;font:12px/1.4 ui-monospace,monospace;bord
 .sug{margin:6px 0 2px;font-size:13px;line-height:1.5;color:#444;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.sug .chipb{padding:4px 10px;font-size:13px}.ovc{padding:12px 14px}.ovc b{font-size:15px}.ovc.warn b{color:#c0392b}
 .mvb{display:inline-flex;gap:4px;margin-left:6px}.mvb button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line,#dde3ea);background:#fff;font-size:16px;line-height:1;color:#555;padding:0}.mvb button:disabled{opacity:.3}.ph{border:1px dashed #cfd8e1;border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;gap:6px}.phh{display:flex;gap:8px;align-items:flex-end}.phh label{flex:1}
 .tot{display:flex;align-items:center;gap:10px;margin-top:4px}.tot .bar{flex:1;height:12px;border-radius:6px;background:var(--zone);overflow:hidden}.tot .bar i{display:block;height:100%;background:var(--c);border-radius:6px}.tot b{font-size:17px;color:var(--c);min-width:46px;text-align:right}.calc{background:#f6f8fb;border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:6px}.cR{font-size:14px;line-height:1.5}
+.dh{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.dh h2{margin:14px 0 6px}.dhb{display:flex;gap:6px}.pick{position:relative;overflow:hidden}.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;font-size:16px}.linkb{border:0;background:none;color:#3B8FD6;font:inherit;text-decoration:underline;padding:0}
 .toast{position:fixed;left:50%;bottom:calc(30px + env(safe-area-inset-bottom));transform:translateX(-50%);background:rgba(20,33,43,.92);color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
 .toast.show{opacity:1}
 [hidden]{display:none!important}
@@ -131,7 +132,7 @@ details.pd[open]>summary .t span:first-child::after{content:" ⌄"}
   <section id="vDay">
     <div class="cd" id="cd"></div>
     <div class="wk"><button type="button" id="pw" aria-label="上一周">‹</button><div class="days" id="days"></div><button type="button" id="nw" aria-label="下一周">›</button></div>
-    <h2 id="dT"></h2>
+    <div class="dh"><h2 id="dT"></h2><span class="dhb"><button type="button" class="chipb" id="todayBtn" hidden>回到今天</button><label class="chipb pick">📅 选日期<input type="date" id="pickD" aria-label="选日期"></label></span></div>
     <div id="dLoad"></div>
     <div id="dList"></div>
     <div class="dact" id="dAct"></div>
@@ -182,7 +183,7 @@ const WD='日一二三四五六';
 const md=s=>`${parse(s).getMonth()+1}月${parse(s).getDate()}日`;
 const mdS=s=>`${parse(s).getMonth()+1}/${parse(s).getDate()}`;
 const hrs=m=>m>=60?(Math.round(m/6)/10)+' 小时':Math.round(m)+' 分钟';
-const TODAY=iso(new Date());
+let TODAY=iso(new Date());
 const COLORS=['#F07167','#3B8FD6','#2E9D68','#F5A623','#9B7FE8','#E85D9A','#4FB6C9','#8D6E63'];
 const nums=(n,u)=>u==='科'||u==='套'?n:Math.round(n*10)/10;
 
@@ -295,7 +296,7 @@ function overload(){
 }
 
 // ---------------- views
-let V='day',SEL=TODAY<firstStart()?firstStart():TODAY,S=null;
+let V='day',SEL=TODAY,S=null;
 function firstStart(){return CFG.exams.map(e=>e.start).sort()[0]||TODAY}
 const exOf=id=>CFG.exams.find(e=>e.id===id);
 const matOf=id=>{for(const e of CFG.exams)for(const m of e.mats)if(m.id===id)return m};
@@ -313,6 +314,7 @@ function renderDay(){
     return `<button type="button" class="dy${d===TODAY?' today':''}${OFF.includes(d)?' off':''}${m>budget(d)+1&&d>=TODAY?' over':''}" data-d="${d}" aria-pressed="${d===SEL}"><small>${WD[parse(d).getDay()]}</small><b>${parse(d).getDate()}</b><span class="dots">${exs.map(x=>`<i style="background:${(exOf(x)||{}).color||'#999'}"></i>`).join('')}</span></button>`}).join('');
   const L=tasksOn(SEL),dObj=parse(SEL),pm=L.reduce((a,t)=>a+(t.mins||0),0)+EXTRA.filter(x=>x.date===SEL).reduce((a,x)=>a+(+x.mins||0),0),bd=budget(SEL);
   const lbl=SEL===TODAY?'今天':SEL===addD(TODAY,1)?'明天':md(SEL);
+  $('todayBtn').hidden=SEL===TODAY;$('pickD').value=SEL;
   $('dT').innerHTML=`${lbl} <small>周${WD[dObj.getDay()]}${SEL<TODAY?' · 当天完成的记录':''}</small>`;
   $('dLoad').innerHTML=(SEL>=TODAY&&L.length)?`<div class="load${pm>bd+1?' over':''}"><i style="width:${Math.min(100,bd?pm/bd*100:100)}%"></i></div><div class="lt${pm>bd+1?' over':''}">预计 ${hrs(pm)} / 可用 ${hrs(bd)}${pm>bd+1?' · 排太满了，可以到「设置」里把每天的量调小':''}</div>`:'';
   let h='';
@@ -326,7 +328,7 @@ function renderDay(){
     if(X.length)h+=`<div class="gh" style="--c:#8a96a3"><i></i>今日增加</div>`+X.map(x=>{const e=exOf(x.ex);return `<div class="task${x.done?' done':''}" style="--c:${e?e.color:'#8a96a3'}">
       <input type="checkbox" class="cbx" data-x="${esc(x.id)}" ${x.done?'checked':''} aria-label="完成"><span class="tt">${e?esc(e.name)+'：':''}${esc(x.title)}</span>
       <span class="tag">${x.mins?hrs(x.mins):''}<button type="button" class="xdel" data-xdel="${esc(x.id)}" aria-label="删除">✕</button></span></div>`}).join('');
-    if(!h)h=`<div class="none">${SEL<TODAY?'这天没有完成记录。':'这一天没有安排。'}</div>`;
+    if(!h)h=`<div class="none">${SEL<TODAY?'这天没有完成记录。':SEL<firstStart()?`复习从 ${md(firstStart())} 开始，<button type="button" class="linkb" data-d="${firstStart()}">去看第一天</button>`:'这一天没有安排。'}</div>`;
     if(SEL>TODAY)h+=`<div class="hint" style="margin-top:8px">只有「今天」的任务可以打勾。今天没做完的，明天会自动接着排。</div>`;
   }
   $('dList').innerHTML=h;
@@ -405,6 +407,18 @@ function render(){S=schedule();$('vDay').hidden=V!=='day';$('vProg').hidden=V!==
 
 // ---------------- events
 $('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;V=b.dataset.v;[...$('nav').children].forEach(x=>x.setAttribute('aria-pressed',x===b));render();scrollTo(0,0)});
+$('todayBtn').addEventListener('click',()=>{SEL=TODAY;render()});
+$('pickD').addEventListener('change',e=>{if(e.target.value){SEL=e.target.value;render()}});
+// swipe: week strip = change week, task area = change day
+function swipe(el,fn){let x0=null,y0=0;el.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  el.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;
+    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)fn(dx<0?1:-1)},{passive:true})}
+swipe($('days'),k=>{SEL=addD(SEL,7*k);render()});
+swipe($('dList'),k=>{SEL=addD(SEL,k);render()});
+// new day while the app stays open → jump to today
+function checkDay(){const t=iso(new Date());if(t!==TODAY){TODAY=t;SEL=t;render()}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkDay()});
+addEventListener('focus',checkDay);addEventListener('pageshow',checkDay);setInterval(checkDay,60000);
 $('pw').addEventListener('click',()=>{SEL=addD(SEL,-7);render()});
 $('nw').addEventListener('click',()=>{SEL=addD(SEL,7);render()});
 document.addEventListener('click',e=>{
