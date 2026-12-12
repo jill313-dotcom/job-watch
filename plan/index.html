@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="复习计划">
+<meta name="theme-color" content="#ffffff">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>复习计划</title>
+<style>
+/* VOICE: calm study planner; the app does the arithmetic, the person just ticks boxes
+   IDEA: a paper planner that rewrites itself — rules in, daily checklist out
+   PICTURE: today's checklist under two countdown cards
+   COLOUR and TYPE: each exam has its own colour (coral 투운사, blue CFA); cream notes; system fonts
+   LAYOUT: tabs 每日 / 进度 / 设置; week strip + day list; progress cards; editable rules */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e151b);--ink:light-dark(#14212b,#e6eef4);--mute:light-dark(#5b6b78,#9aacba);--zone:light-dark(#F5F8FB,#142430);--line:light-dark(#E2E8EF,#21384a);--cream:light-dark(#FFF8E1,#2a2516);--warn:#C2410C}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,"PingFang SC","Noto Sans SC","Apple SD Gothic Neo",sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:calc(12px + env(safe-area-inset-top)) max(4vw,14px) calc(40px + env(safe-area-inset-bottom))}
+.note{background:var(--cream);font-size:13px;padding:8px max(4vw,14px)}
+.nav{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--zone);border-radius:12px;padding:4px;margin-bottom:12px}
+.nav button{font:inherit;font-size:15px;border:0;border-radius:9px;padding:8px 0;background:transparent;color:var(--mute);min-height:40px}
+.nav button[aria-pressed=true]{background:var(--bg);color:var(--ink);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.cd{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.cdc{border-radius:18px;padding:12px 14px;background:color-mix(in srgb,var(--c) 12%,var(--bg))}
+.cdc .n{font-size:14px;font-weight:600}
+.cdc .d{display:block;font:800 32px/1.1 -apple-system,sans-serif;color:var(--c)}
+.cdc .s{font-size:12px;color:var(--mute)}
+.wk{display:flex;align-items:center;gap:2px;margin-top:14px}
+.wk>button{flex:none;width:34px;height:56px;border:0;background:transparent;font-size:22px;color:var(--mute)}
+.days{flex:1;display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.dy{border:0;background:var(--zone);border-radius:12px;padding:6px 0;min-height:58px;display:grid;justify-items:center;align-content:center;gap:1px;color:var(--ink);font:inherit;position:relative}
+.dy small{font-size:11px;color:var(--mute)}
+.dy b{font-size:16px}
+.dy .dots{display:flex;gap:3px;height:6px}
+.dy .dots i{width:6px;height:6px;border-radius:50%}
+.dy[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.dy[aria-pressed=true] small{color:var(--bg);opacity:.8}
+.dy.today b{text-decoration:underline;text-underline-offset:3px}
+.dy.off{opacity:.55}
+.dy.over::after{content:"";position:absolute;top:5px;right:6px;width:6px;height:6px;border-radius:50%;background:var(--warn)}
+h2{font-size:20px;margin:18px 0 6px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+h2 small{font-size:13px;font-weight:400;color:var(--mute)}
+.load{height:8px;border-radius:5px;background:var(--zone);overflow:hidden;margin:4px 0 2px}
+.load i{display:block;height:100%;background:#2e9d68;border-radius:5px}
+.load.over i{background:var(--warn)}
+.lt{font-size:12px;color:var(--mute)}
+.lt.over{color:var(--warn)}
+.gh{font-size:13px;font-weight:700;display:flex;align-items:center;gap:6px;margin:14px 0 4px}
+.gh i{width:10px;height:10px;border-radius:3px;background:var(--c)}
+.task{display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;align-items:start;padding:10px 4px;border-top:1px solid var(--line)}
+.cb{appearance:none;width:26px;height:26px;border-radius:8px;border:2px solid var(--c);margin:1px 0 0;display:grid;place-content:center;background:transparent}
+.cb:checked{background:var(--c)}
+.cb:checked::after{content:"✓";color:#fff;font-weight:800;font-size:16px;line-height:1}
+.cb:disabled{opacity:.35}
+.tt{font-size:16px;line-height:1.4}
+.task.done .tt{color:var(--mute);text-decoration:line-through}
+.tag{font-size:11px;border-radius:6px;padding:1px 7px;background:var(--zone);color:var(--mute);white-space:nowrap;align-self:center}
+.none{color:var(--mute);font-size:14px;padding:12px 4px}
+.dact{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chipb{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:99px;padding:6px 12px;min-height:36px}
+.chipb.on{background:var(--ink);color:var(--bg)}
+.swap{display:flex;gap:8px;align-items:center;margin-top:8px;font-size:13px;color:var(--mute)}
+.swap input{font:inherit;font-size:16px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--zone);color:var(--ink)}
+.card{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:10px}
+.card h3{margin:0 0 6px;font-size:17px;display:flex;align-items:center;gap:8px}
+.card h3 i{width:12px;height:12px;border-radius:4px;background:var(--c)}
+.pm,details.pd>summary{padding:8px 0}
+.pm:first-of-type{border-top:0}
+.pd .t{display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.pd .t span:last-child{color:var(--mute);font-size:12px;white-space:nowrap}
+.pd .bar{height:9px;border-radius:5px;background:var(--zone);overflow:hidden;margin:5px 0 3px}
+.pd .bar i{display:block;height:100%;background:var(--c)}
+.pd .f{font-size:12px;color:var(--mute)}
+.pd .f.warn{color:var(--warn)}
+details.ed{border:1px solid var(--line);border-radius:12px;margin-top:8px}
+details.ed>summary{list-style:none;padding:10px 12px;min-height:44px;display:flex;align-items:center;gap:8px;cursor:pointer;font-size:15px}
+details.ed>summary::-webkit-details-marker{display:none}
+details.ed>summary small{color:var(--mute);font-size:12px;margin-left:auto;text-align:right}
+.ef{padding:0 12px 12px;display:grid;gap:8px}
+.ef label{font-size:12px;color:var(--mute);display:grid;gap:3px}
+.ef input,.ef select,.ef textarea{font:inherit;font-size:16px;padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:var(--zone);color:var(--ink);width:100%}
+.ef textarea{min-height:64px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.hint{font-size:12px;color:var(--mute);line-height:1.5}
+.btn{font:inherit;font-size:15px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px}
+.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}
+.btn.del{color:var(--warn)}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.sw{display:flex;gap:6px;flex-wrap:wrap}
+.sw button{width:30px;height:30px;border-radius:50%;border:0;background:var(--c);box-shadow:0 0 0 1px var(--line)}
+.sw button[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+textarea.bk{width:100%;min-height:80px;font:12px/1.4 ui-monospace,monospace;border-radius:10px;border:1px solid var(--line);background:var(--zone);color:var(--ink);padding:8px;margin-top:8px}
+.sug{margin:6px 0 2px;font-size:13px;line-height:1.5;color:#444;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.sug .chipb{padding:4px 10px;font-size:13px}.ovc{padding:12px 14px}.ovc b{font-size:15px}.ovc.warn b{color:#c0392b}
+.mvb{display:inline-flex;gap:4px;margin-left:6px}.mvb button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line,#dde3ea);background:#fff;font-size:16px;line-height:1;color:#555;padding:0}.mvb button:disabled{opacity:.3}.ph{border:1px dashed #cfd8e1;border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;gap:6px}.phh{display:flex;gap:8px;align-items:flex-end}.phh label{flex:1}
+.tot{display:flex;align-items:center;gap:10px;margin-top:4px}.tot .bar{flex:1;height:12px;border-radius:6px;background:var(--zone);overflow:hidden}.tot .bar i{display:block;height:100%;background:var(--c);border-radius:6px}.tot b{font-size:17px;color:var(--c);min-width:46px;text-align:right}.calc{background:#f6f8fb;border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:6px}.cR{font-size:14px;line-height:1.5}
+.toast{position:fixed;left:50%;bottom:calc(30px + env(safe-area-inset-bottom));transform:translateX(-50%);background:rgba(20,33,43,.92);color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
+.toast.show{opacity:1}
+[hidden]{display:none!important}
+.xbox{display:grid;gap:8px;margin-top:10px;padding:12px;border:1px solid var(--line);border-radius:12px}
+.xbox input,.xbox select{font:inherit;font-size:16px;padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:var(--zone);color:var(--ink);width:100%}
+.xdel{border:0;background:transparent;color:var(--mute);font-size:13px;padding:0 0 0 8px;min-height:24px}
+.cbx{appearance:none;width:26px;height:26px;border-radius:8px;border:2px solid var(--c);margin:1px 0 0;display:grid;place-content:center;background:transparent}
+.cbx:checked{background:var(--c)}.cbx:checked::after{content:"✓";color:#fff;font-weight:800;font-size:16px;line-height:1}
+details.pd{border-top:1px solid var(--line)}
+details.pd:first-of-type{border-top:0}
+details.pd>summary{list-style:none;cursor:pointer;padding:8px 0}
+details.pd>summary::-webkit-details-marker{display:none}
+details.pd>summary .t span:first-child::after{content:" ›";color:var(--mute)}
+details.pd[open]>summary .t span:first-child::after{content:" ⌄"}
+.gl{padding:0 0 10px 10px;display:grid;gap:6px}
+.gr{display:grid;grid-template-columns:minmax(5em,30%) 1fr auto;gap:8px;align-items:center;font-size:13px}
+.gr .pp{display:flex;gap:3px}
+.gr .pp i{flex:1;height:8px;border-radius:3px;background:var(--zone);position:relative;overflow:hidden}
+.gr .pp i b{position:absolute;inset:0;background:var(--c)}
+.gr span:last-child{color:var(--mute);font-size:12px;white-space:nowrap}
+.mv{display:flex;gap:6px}
+.mv button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;width:40px;height:36px}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="nav" id="nav"><button type="button" data-v="day" aria-pressed="true">每日</button><button type="button" data-v="prog" aria-pressed="false">进度</button><button type="button" data-v="set" aria-pressed="false">设置</button></div>
+
+  <section id="vDay">
+    <div class="cd" id="cd"></div>
+    <div class="wk"><button type="button" id="pw" aria-label="上一周">‹</button><div class="days" id="days"></div><button type="button" id="nw" aria-label="下一周">›</button></div>
+    <h2 id="dT"></h2>
+    <div id="dLoad"></div>
+    <div id="dList"></div>
+    <div class="dact" id="dAct"></div>
+    <div class="xbox" id="xBox" hidden>
+      <input id="xT" placeholder="要做什么，比如：复习错题本">
+      <div class="g2"><select id="xEx"></select><input id="xM" type="number" min="0" step="10" inputmode="numeric" placeholder="大约几分钟"></div>
+      <button type="button" class="btn pri" id="xGo">加到这一天</button>
+    </div>
+    <div class="swap" id="swapBox" hidden>和哪一天对调：<input type="date" id="swapTo"><button type="button" class="chipb" id="swapGo">对调</button></div>
+  </section>
+
+  <section id="vProg" hidden><div id="prog"></div></section>
+
+  <section id="vSet" hidden>
+    <div class="card"><h3>每天可用时间</h3>
+      <div class="g3 ef" style="padding:0">
+        <label>工作日（小时）<input type="number" step="0.5" min="0" id="bWd"></label>
+        <label>周六（小时）<input type="number" step="0.5" min="0" id="bSa"></label>
+        <label>周日（小时）<input type="number" step="0.5" min="0" id="bSu"></label>
+      </div>
+      <div class="hint" style="margin-top:6px">只用来提醒「这天排得太满」，不会影响自动安排。</div>
+      <label class="hint" style="display:flex;gap:8px;align-items:center;margin-top:10px"><input type="checkbox" id="hOn" style="width:20px;height:20px"> 节假日按「周日」安排（多排一些）</label>
+      <div class="ef" style="padding:0;margin-top:6px"><label>节假日（一行一个日期）<textarea id="hDays"></textarea></label></div>
+    </div>
+    <div id="exams"></div>
+    <div class="row" style="margin-top:14px"><button type="button" class="btn" id="addExam">＋ 添加考试</button></div>
+    <div class="card"><h3>备份 / 恢复</h3>
+      <div class="hint">设置、打勾记录都存在这台手机上。换手机前点「复制备份」存到备忘录；以后粘贴回来点「恢复」。</div>
+      <div class="row" style="margin-top:8px"><button type="button" class="btn" id="exp">复制备份</button><button type="button" class="btn" id="imp">恢复</button><button type="button" class="btn del" id="reset">恢复成默认计划</button></div>
+      <textarea class="bk" id="bkt" placeholder="恢复时把备份内容粘贴到这里"></textarea>
+    </div>
+  </section>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),1800)};
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const addD=(s,n)=>{const d=parse(s);d.setDate(d.getDate()+n);return iso(d)};
+const diff=(a,b)=>Math.round((parse(b)-parse(a))/864e5);
+const WD='日一二三四五六';
+const md=s=>`${parse(s).getMonth()+1}月${parse(s).getDate()}日`;
+const mdS=s=>`${parse(s).getMonth()+1}/${parse(s).getDate()}`;
+const hrs=m=>m>=60?(Math.round(m/6)/10)+' 小时':Math.round(m)+' 分钟';
+const TODAY=iso(new Date());
+const COLORS=['#F07167','#3B8FD6','#2E9D68','#F5A623','#9B7FE8','#E85D9A','#4FB6C9','#8D6E63'];
+const nums=(n,u)=>u==='科'||u==='套'?n:Math.round(n*10)/10;
+
+// ---------------- default plan (your rules)
+const CFGV=4;
+const DEFAULT={v:CFGV,budget:{wd:3,sa:8,su:8},holidays:true,hdays:'2026-12-25\n2027-01-01\n2027-02-08\n2027-02-09\n2027-03-01\n2027-05-05',exams:[
+ {id:'tu',name:'투운사',date:'2027-03-07',start:'2026-12-22',color:'#F07167',mats:[
+  {id:'tu1',name:'往届真题',unit:'题',groups:'43届:100\n44届:100\n45届:100',mode:'split',passes:1,wd:10,sa:10,su:10,min:2.5,after:''},
+  {id:'tu2',name:'OX 题',unit:'页',groups:'OX 题:100',mode:'split',passes:1,wd:2,sa:2,su:2,min:15,after:''},
+  {id:'tu3',name:'计算题',unit:'题',groups:'计算题:70',mode:'split',passes:1,wd:0,sa:7,su:7,min:8,after:''},
+  {id:'tu4',name:'模拟题',unit:'套',groups:'模拟1:100\n模拟2:100\n模拟3:100\n模拟4:100\n模拟5:100\n模拟6:100\n模拟7:100\n模拟8:100',mode:'whole',passes:4,wd:0,sa:0,su:0,min:120,after:'',phases:[{from:'2027-01-02',wd:0,sa:1,su:1},{from:'2027-01-25',wd:1,sa:1,su:1}]}]},
+ {id:'cfa',name:'CFA',date:'2027-05-14',start:'2026-12-22',color:'#3B8FD6',mats:[
+  {id:'cf1',name:'理解笔记',unit:'科',groups:'数量:1\n公司金融:1\n另类投资:1\n财报:1\n固收:1\n衍生品:1\n组合:1\n经济学:1\n权益:1\n道德:1',mode:'split',passes:1,wd:0.5,sa:1,su:1,min:150,after:''},
+  {id:'cf2',name:'PP 题',unit:'题',groups:'数量:100\n公司金融:100\n另类投资:100\n财报:100\n固收:100\n衍生品:100\n组合:100\n经济学:100\n权益:100\n道德:100',mode:'split',passes:5,wd:50,sa:100,su:100,min:2,after:'cf1',phases:[{from:'2027-01-25',wd:15,sa:100,su:100},{from:'2027-03-08',wd:60,sa:120,su:120}]},
+  {id:'cf3',name:'Mock 题',unit:'套',groups:'Mock 1:1\nMock 2:1\nMock 3:1',mode:'whole',passes:3,wd:0,sa:1,su:1,min:270,after:'cf2'}]}]};
+
+let CFG=ls.get('rp_cfg',null);if(!CFG||CFG.v!==CFGV)CFG=JSON.parse(JSON.stringify(DEFAULT));
+let LOG=ls.get('rp_log',[]);          // {date, mid, key, units, label}
+let OFF=ls.get('rp_off',[]);          // days with no study
+let SWAP=ls.get('rp_swap',[]);        // [[a,b],...]
+let EXTRA=ls.get('rp_extra',[]);
+let MOVES=ls.get('rp_move',[]);      // single task moved {key,from,to}      // one-off tasks {id,date,title,ex,mins,done}
+const saveAll=()=>{ls.set('rp_cfg',CFG);ls.set('rp_log',LOG);ls.set('rp_off',OFF);ls.set('rp_swap',SWAP);ls.set('rp_extra',EXTRA);ls.set('rp_move',MOVES)};
+
+const groupsOf=m=>String(m.groups||'').split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{const i=l.lastIndexOf(':')>=0?l.lastIndexOf(':'):l.lastIndexOf('：');
+  return i>0?{name:l.slice(0,i).trim(),size:Math.max(0,+l.slice(i+1))||1}:{name:l,size:1}});
+const perPass=m=>{const G=groupsOf(m);return m.mode==='whole'?G.length:G.reduce((a,g)=>a+g.size,0)};
+const totalOf=m=>perPass(m)*(+m.passes||1);
+const isHol=s=>CFG.holidays!==false&&String(CFG.hdays||'').split(/\s+/).includes(s);
+const dayType=s=>{const w=parse(s).getDay();return w===6?'sa':(w===0||isHol(s))?'su':'wd'};
+const paceOf=(m,d,t)=>{let p=m;(m.phases||[]).filter(x=>x.from&&x.from<=d).sort((a,b)=>a.from<b.from?-1:1).forEach(x=>p=x);return +p[t]||0};
+const budget=s=>(+CFG.budget[dayType(s)]||0)*60;
+
+// ---------------- the scheduler
+function labelSplit(m,G,per,a,b){ // a,b are positions inside one pass
+  const parts=[];let acc=0;
+  for(const g of G){const s=acc,e=acc+g.size;acc=e;const x=Math.max(a,s),y=Math.min(b,e);if(y-x<=1e-9)continue;
+    if(g.size===1&&(y-x)<1-1e-9) parts.push(`${g.name}（${Math.round((x-s)*100)}–${Math.round((y-s)*100)}%）`);
+    else if(Math.abs((x-s))<1e-9&&Math.abs(y-e)<1e-9&&g.size===1) parts.push(g.name);
+    else parts.push(`${g.name} 第 ${Math.floor(x-s)+1}–${Math.ceil(y-s)} ${m.unit}`)}
+  return parts.join(' + ');
+}
+function schedule(){
+  const plan={},fin={},left={},pos0={};
+  const loggedBefore=(mid,day)=>LOG.filter(l=>l.mid===mid&&l.date<day).reduce((a,l)=>a+l.units,0);
+  for(const ex of CFG.exams){
+    const g0=TODAY>ex.start?TODAY:ex.start;
+    const mats=ex.mats.map(m=>{const G=groupsOf(m),per=perPass(m);
+      const total=per*(+m.passes||1);const pos=Math.min(total,loggedBefore(m.id,g0));
+      return {m,G,per,total,pos,done:pos>=total-1e-9,finish:pos>=total-1e-9?'done':null}});
+    mats.forEach(x=>{pos0[x.m.id]=x.pos});
+    for(let d=g0;d<ex.date;d=addD(d,1)){
+      if(OFF.includes(d))continue;
+      const t=dayType(d);
+      for(const x of mats){
+        if(x.done)continue;
+        if(x.m.after){const dep=mats.find(y=>y.m.id===x.m.after);if(dep&&!(dep.finish==='done'||(dep.finish&&dep.finish<d)))continue}
+        const q=paceOf(x.m,d,t);if(q<=0)continue;
+        let take=Math.min(q,x.total-x.pos);if(take<=1e-9)continue;
+        const out=[];
+        if(x.m.mode==='whole'){
+          take=Math.max(1,Math.round(take));
+          for(let k=0;k<take&&x.pos<x.total-1e-9;k++){
+            const n=x.G.length||1,idx=Math.floor(x.pos+1e-9),pass=Math.floor(idx/n)+1,g=x.G[idx%n]||{name:x.m.name};
+            out.push({key:`${x.m.id}@${idx}`,units:1,label:`${g.name}${x.m.passes>1?`（第 ${pass} 遍）`:''}`,mins:(+x.m.min||0)});
+            x.pos+=1}
+        }else{
+          const a=x.pos,b=x.pos+take;const pass=Math.floor(a/x.per+1e-9)+1,pa=a-(pass-1)*x.per,pb=Math.min(b-(pass-1)*x.per,x.per);
+          let label=labelSplit(x.m,x.G,x.per,pa,pb);
+          if(b-(pass-1)*x.per>x.per+1e-9){label+=' → 接第 '+(pass+1)+' 遍开头'}
+          out.push({key:`${x.m.id}@${Math.round(a*1000)}`,units:take,label:label+(x.m.passes>1?`（第 ${pass} 遍）`:''),mins:take*(+x.m.min||0)});
+          x.pos=b}
+        out.forEach(o=>{(plan[d]=plan[d]||[]).push({...o,mid:x.m.id,mname:x.m.name,ex:ex.id,unit:x.m.unit,mode:x.m.mode})});
+        if(x.pos>=x.total-1e-9){x.done=true;x.finish=d}
+      }
+    }
+    mats.forEach(x=>{fin[x.m.id]=x.finish;left[x.m.id]=x.total-x.pos});
+  }
+  // swaps (future days only)
+  for(const [a,b] of SWAP){const A=plan[a],B=plan[b];if(A)plan[b]=A;else delete plan[b];if(B)plan[a]=B;else delete plan[a]}
+  // single tasks moved to another day
+  for(const mv of MOVES){const A=plan[mv.from]||[],i=A.findIndex(t=>t.key===mv.key);if(i<0)continue;const [t]=A.splice(i,1);if(!A.length)delete plan[mv.from];
+    (plan[mv.to]=plan[mv.to]||[]).push({...t,moved:mv.from})}
+  return {plan,fin,left,pos0};
+}
+
+
+// ---------------- "help me calculate": find the smallest pace that finishes before the exam
+function finishesOK(m,e){const f=schedule().fin[m.id];return f&&(f==='done'||f<e.date)}
+function suggest(e,m){
+  const snap=JSON.stringify({wd:m.wd,sa:m.sa,su:m.su,phases:m.phases||[]});
+  const stages=[{wd:+m.wd||0,sa:+m.sa||0,su:+m.su||0},...(m.phases||[]).map(x=>({from:x.from,wd:+x.wd||0,sa:+x.sa||0,su:+x.su||0}))];
+  const any=stages.some(x=>x.wd||x.sa||x.su);
+  if(!any)stages[0]=m.mode==='whole'?{wd:0,sa:1,su:1}:{wd:1,sa:1,su:1};
+  const r=v=>v<=0?0:(m.mode==='whole'||v>=1)?Math.ceil(v-1e-9):Math.ceil(v*2-1e-9)/2;
+  let last='',ans=null;
+  for(let k=1.05;k<=40&&!ans;k+=k<3?0.05:0.25){
+    const T=stages.map(x=>({...x,wd:r(x.wd*k),sa:r(x.sa*k),su:r(x.su*k)})),sig=JSON.stringify(T);if(sig===last)continue;last=sig;
+    Object.assign(m,{wd:T[0].wd,sa:T[0].sa,su:T[0].su,phases:T.slice(1)});if(finishesOK(m,e))ans={T,fin:schedule().fin[m.id]};
+  }
+  Object.assign(m,JSON.parse(snap));
+  return ans;
+}
+const stageTxt=(m,x,first)=>`${first?'':mdS(x.from)+' 起 '}工作日 ${x.wd} · 周六 ${x.sa} · 周日 ${x.su}`;
+function overload(){
+  const out=[];for(const d of Object.keys(S.plan).sort()){if(d<TODAY||OFF.includes(d))continue;
+    const mins=S.plan[d].reduce((a,t)=>a+(t.mins||0),0)+EXTRA.filter(x=>x.date===d).reduce((a,x)=>a+(+x.mins||0),0);
+    if(mins>budget(d)+1)out.push({d,mins,b:budget(d)})}
+  return out;
+}
+
+// ---------------- views
+let V='day',SEL=TODAY<firstStart()?firstStart():TODAY,S=null;
+function firstStart(){return CFG.exams.map(e=>e.start).sort()[0]||TODAY}
+const exOf=id=>CFG.exams.find(e=>e.id===id);
+const matOf=id=>{for(const e of CFG.exams)for(const m of e.mats)if(m.id===id)return m};
+function tasksOn(d){
+  if(d<TODAY) return LOG.filter(l=>l.date===d).map(l=>({...l,ex:(CFG.exams.find(e=>e.mats.some(m=>m.id===l.mid))||{}).id,mname:(matOf(l.mid)||{}).name||'',past:true,doneFlag:true}));
+  const L=(S.plan[d]||[]).map(t=>({...t,doneFlag:d===TODAY&&LOG.some(l=>l.key===t.key&&l.date===TODAY)}));
+  return L;
+}
+function renderDay(){
+  $('cd').innerHTML=CFG.exams.map(e=>{const left=diff(TODAY,e.date),tot=e.mats.reduce((a,m)=>a+totalOf(m),0),
+    dn=e.mats.reduce((a,m)=>a+LOG.filter(l=>l.mid===m.id).reduce((x,l)=>x+l.units,0),0);
+    return `<div class="cdc" style="--c:${e.color}"><span class="n">${esc(e.name)}</span><span class="d">${left>0?'D-'+left:left===0?'D-Day':'已考完'}</span><span class="s">${md(e.date)} · 已完成 ${tot?Math.round(dn/tot*100):0}%</span></div>`}).join('')||'<div class="none">还没有考试，到「设置」里添加。</div>';
+  const ws=(()=>{const d=parse(SEL);d.setDate(d.getDate()-((d.getDay()+6)%7));return iso(d)})();
+  $('days').innerHTML=[...Array(7)].map((_,i)=>{const d=addD(ws,i),L=tasksOn(d),exs=[...new Set(L.map(t=>t.ex))],m=L.reduce((a,t)=>a+(t.mins||0),0);
+    return `<button type="button" class="dy${d===TODAY?' today':''}${OFF.includes(d)?' off':''}${m>budget(d)+1&&d>=TODAY?' over':''}" data-d="${d}" aria-pressed="${d===SEL}"><small>${WD[parse(d).getDay()]}</small><b>${parse(d).getDate()}</b><span class="dots">${exs.map(x=>`<i style="background:${(exOf(x)||{}).color||'#999'}"></i>`).join('')}</span></button>`}).join('');
+  const L=tasksOn(SEL),dObj=parse(SEL),pm=L.reduce((a,t)=>a+(t.mins||0),0)+EXTRA.filter(x=>x.date===SEL).reduce((a,x)=>a+(+x.mins||0),0),bd=budget(SEL);
+  const lbl=SEL===TODAY?'今天':SEL===addD(TODAY,1)?'明天':md(SEL);
+  $('dT').innerHTML=`${lbl} <small>周${WD[dObj.getDay()]}${SEL<TODAY?' · 当天完成的记录':''}</small>`;
+  $('dLoad').innerHTML=(SEL>=TODAY&&L.length)?`<div class="load${pm>bd+1?' over':''}"><i style="width:${Math.min(100,bd?pm/bd*100:100)}%"></i></div><div class="lt${pm>bd+1?' over':''}">预计 ${hrs(pm)} / 可用 ${hrs(bd)}${pm>bd+1?' · 排太满了，可以到「设置」里把每天的量调小':''}</div>`:'';
+  let h='';
+  if(OFF.includes(SEL))h='<div class="none">这天标记为「有事，不学习」，原本的任务已经自动顺延到后面了。</div>';
+  else{
+    for(const e of CFG.exams){const g=L.filter(t=>t.ex===e.id);if(!g.length)continue;
+      h+=`<div class="gh" style="--c:${e.color}"><i></i>${esc(e.name)}</div>`+g.map(t=>`<div class="task${t.doneFlag?' done':''}" style="--c:${e.color}">
+        <input type="checkbox" class="cb" data-key="${esc(t.key)}" data-mid="${esc(t.mid)}" data-u="${t.units}" data-l="${esc(t.label)}" ${t.doneFlag?'checked':''} ${SEL===TODAY||t.past?'':'disabled'} aria-label="完成">
+        <span class="tt">${esc(t.mname)}：${esc(t.label)}</span><span class="tag">${t.mins?hrs(t.mins):''}${t.mode==='whole'?' · 一次做完':''}${t.moved?(t.moved<SEL?` · ${mdS(t.moved)} 没完成`:` · 从 ${mdS(t.moved)} 提前`):''}${!t.past&&!t.doneFlag?`<span class="mvb"><button type="button" data-mv="-1" data-key="${esc(t.key)}" aria-label="移到前一天" ${addD(SEL,-1)<TODAY?'disabled':''}>‹</button><button type="button" data-mv="1" data-key="${esc(t.key)}" aria-label="移到后一天">›</button></span>`:''}</span></div>`).join('')}
+    const X=EXTRA.filter(x=>x.date===SEL);
+    if(X.length)h+=`<div class="gh" style="--c:#8a96a3"><i></i>今日增加</div>`+X.map(x=>{const e=exOf(x.ex);return `<div class="task${x.done?' done':''}" style="--c:${e?e.color:'#8a96a3'}">
+      <input type="checkbox" class="cbx" data-x="${esc(x.id)}" ${x.done?'checked':''} aria-label="完成"><span class="tt">${e?esc(e.name)+'：':''}${esc(x.title)}</span>
+      <span class="tag">${x.mins?hrs(x.mins):''}<button type="button" class="xdel" data-xdel="${esc(x.id)}" aria-label="删除">✕</button></span></div>`}).join('');
+    if(!h)h=`<div class="none">${SEL<TODAY?'这天没有完成记录。':'这一天没有安排。'}</div>`;
+    if(SEL>TODAY)h+=`<div class="hint" style="margin-top:8px">只有「今天」的任务可以打勾。今天没做完的，明天会自动接着排。</div>`;
+  }
+  $('dList').innerHTML=h;
+  $('dAct').innerHTML=`<button type="button" class="chipb" id="xAddBtn">＋ 今日增加</button>`+(SEL>=TODAY?`<button type="button" class="chipb${OFF.includes(SEL)?' on':''}" id="offBtn">${OFF.includes(SEL)?'✓ 这天有事（点一下取消）':'这天有事，不学习'}</button><button type="button" class="chipb" id="swapBtn">和另一天对调</button>`:'');
+  $('xBox').hidden=true;$('xEx').innerHTML='<option value="">不属于哪门考试</option>'+CFG.exams.map(e=>`<option value="${esc(e.id)}">${esc(e.name)}</option>`).join('');
+  $('swapBox').hidden=true;
+}
+function groupProgress(m,dn){
+  const G=groupsOf(m),P=+m.passes||1;
+  if(m.mode==='whole'){const n=G.length||1,F=Math.floor(dn/n+1e-9),r=Math.round(dn-F*n);
+    return G.map((g,i)=>({name:g.name,full:Math.min(P,F+(i<r?1:0)),part:0,size:1}))}
+  const per=G.reduce((a,g)=>a+g.size,0)||1,F=Math.floor(dn/per+1e-9),rem=dn-F*per;let acc=0;
+  return G.map(g=>{const s=acc;acc+=g.size;const cov=Math.max(0,Math.min(g.size,rem-s));const full=Math.min(P,F+(cov>=g.size-1e-9?1:0));
+    return {name:g.name,full,part:full>=P||cov>=g.size-1e-9?0:cov/g.size,size:g.size,cov}})
+}
+function renderProg(){
+  const ov=overload();
+  const top=ov.length?(()=>{const mx=ov.reduce((a,b)=>b.mins-b.b>a.mins-a.b?b:a);
+    return `<div class="card ovc warn"><b>⏰ 有 ${ov.length} 天排的时间超过可用时间</b><div class="hint">最满的是 ${md(mx.d)}（周${WD[parse(mx.d).getDay()]}）：要 ${hrs(mx.mins)}，可用 ${hrs(mx.b)}。可以把某项每天的量调小，或者到「设置」把那天的可用时间调大。</div></div>`})()
+    :`<div class="card ovc"><b>✓ 每天都在可用时间内</b></div>`;
+  const expct=e=>{let T=0,D=0;e.mats.forEach(m=>{const w=(+m.min||1),tot=totalOf(m),dn=Math.min(tot,LOG.filter(l=>l.mid===m.id).reduce((a,l)=>a+l.units,0));T+=tot*w;D+=dn*w});return T?D/T*100:0};
+  $('prog').innerHTML=top+CFG.exams.map(e=>{const pc=expct(e);return `<div class="card" style="--c:${e.color}"><h3><i></i>${esc(e.name)} <small style="font-weight:400;color:var(--mute);font-size:13px">${md(e.date)} 考试</small></h3>
+    <div class="tot"><div class="bar big"><i style="width:${pc}%"></i></div><b>${pc<10&&pc>0?pc.toFixed(1):Math.round(pc)}%</b></div><div class="hint" style="margin:2px 0 6px">总进度按每项要花的时间来算 · 点开下面每一项看细节</div>${e.mats.map(m=>{
+    const tot=totalOf(m),dn=Math.min(tot,LOG.filter(l=>l.mid===m.id).reduce((a,l)=>a+l.units,0)),f=S.fin[m.id],P=+m.passes||1;
+    let ft='',sug='';
+    if(dn>=tot-1e-9)ft='✓ 已全部完成';
+    else if(f&&f!=='done')ft=`按现在的速度，${md(f)} 完成`+(diff(f,e.date)>0?`（考前 ${diff(f,e.date)} 天）`:'');
+    else{ft=`⚠ 考试前做不完，还差 ${nums(S.left[m.id],m.unit)} ${m.unit}`;
+      const sg=suggest(e,m);
+      sug=sg?`<div class="sug">👉 改成 ${sg.T.filter((x,i)=>i===0?(x.wd||x.sa||x.su||sg.T.length===1):true).map((x,i)=>esc(stageTxt(m,x,!x.from))).join('；')} ${esc(m.unit)}/天，${md(sg.fin)} 能做完<button type="button" class="chipb" data-apply="${esc(m.id)}" data-v="${esc(JSON.stringify(sg.T))}">用这个速度</button></div>`
+        :`<div class="sug">👉 光加快速度也来不及：试试提前开始日期、减少遍数，或者让它不用等前一项做完。</div>`}
+    const gp=groupProgress(m,dn);
+    const rows=gp.map(g=>{const st=g.full>=P?'✓ 全部完成':(P===1&&m.mode!=='whole')?`${Math.round(g.cov||0)}/${g.size} ${m.unit}`:(m.mode==='whole'?`做了 ${g.full}/${P} 遍`:(g.part>0?`第 ${g.full+1} 遍 ${Math.round(g.cov)}/${g.size}`:`完成 ${g.full}/${P} 遍`));
+      return `<div class="gr"><span>${esc(g.name)}</span><span class="pp">${[...Array(P)].map((_,k)=>`<i><b style="width:${k<g.full?100:(k===g.full?g.part*100:0)}%"></b></i>`).join('')}</span><span>${st}</span></div>`}).join('');
+    return `<details class="pd"><summary><div class="t"><span>${esc(m.name)}${P>1?` · ${P} 遍`:''}</span><span>${nums(dn,m.unit)} / ${nums(tot,m.unit)} ${m.unit}</span></div><div class="bar"><i style="width:${tot?dn/tot*100:0}%"></i></div><div class="f${ft.startsWith('⚠')?' warn':''}">${esc(ft)}</div>${sug}</summary><div class="gl">${rows}${P>1?'<div class="hint">每一小格是一遍。</div>':''}</div></details>`}).join('')||'<div class="none">还没有复习材料</div>'}</div>`}).join('');
+}
+function sumHTML(e,m){const i=e.mats.indexOf(m);
+  return `<span class="mv"><button type="button" data-up="${esc(m.id)}" aria-label="往前" ${i===0?'disabled':''}>↑</button><button type="button" data-dn="${esc(m.id)}" aria-label="往后" ${i===e.mats.length-1?'disabled':''}>↓</button></span>${esc(m.name)}<small>${m.mode==='whole'?'一次做完一'+esc(m.unit):'可以拆开'} · ${m.passes} 遍</small>`}
+function matForm(e,m){
+  const others=e.mats.filter(x=>x.id!==m.id);
+  return `<details class="ed" data-m="${esc(m.id)}"><summary>${sumHTML(e,m)}</summary><div class="ef">
+    <div class="g2"><label>名字<input data-f="name" value="${esc(m.name)}"></label><label>单位<input data-f="unit" value="${esc(m.unit)}" placeholder="题 / 页 / 套 / 科"></label></div>
+    <label>内容（一行一项，「名字:数量」）<textarea data-f="groups">${esc(m.groups)}</textarea></label>
+    <div class="g2"><label>做法<select data-f="mode"><option value="split"${m.mode==='split'?' selected':''}>可以拆开做</option><option value="whole"${m.mode==='whole'?' selected':''}>一次做完一套 / 一项</option></select></label>
+      <label>刷几遍<input type="number" min="1" step="1" data-f="passes" value="${m.passes}"></label></div>
+    <div class="g3"><label>工作日每天<input type="number" min="0" step="any" data-f="wd" value="${m.wd}"></label><label>周六<input type="number" min="0" step="any" data-f="sa" value="${m.sa}"></label><label>周日<input type="number" min="0" step="any" data-f="su" value="${m.su}"></label></div>
+    <div class="hint">从开始复习那天起，每天做多少${esc(m.unit)}。填 0 就是这类日子不排。${m.mode==='whole'?'「一次做完」的材料，这里填每天做几套。':''}</div>
+    ${(m.phases||[]).map((x,i)=>`<div class="ph" data-pi="${i}"><div class="phh"><label>从这天起<input type="date" data-pf="from" value="${esc(x.from||'')}"></label><button type="button" class="xdel" data-pdel="${i}" aria-label="删除这个阶段">✕</button></div>
+      <div class="g3"><label>工作日每天<input type="number" min="0" step="any" data-pf="wd" value="${x.wd}"></label><label>周六<input type="number" min="0" step="any" data-pf="sa" value="${x.sa}"></label><label>周日<input type="number" min="0" step="any" data-pf="su" value="${x.su}"></label></div></div>`).join('')}
+    <button type="button" class="chipb" data-padd="1" style="align-self:flex-start">＋ 从某天起换速度</button>
+    <div class="g2"><label>每${esc(m.unit)}大约几分钟<input type="number" min="0" step="any" data-f="min" value="${m.min}"></label>
+      <label>什么时候开始<select data-f="after"><option value="">考试计划一开始就做</option>${others.map(o=>`<option value="${esc(o.id)}"${m.after===o.id?' selected':''}>等「${esc(o.name)}」做完再开始</option>`).join('')}</select></label></div>
+    <div class="calc" data-calc="${esc(m.id)}"><b>🧮 算一算</b>
+      <div class="g2"><label>一共几${esc(m.unit)}<input type="number" min="0" step="any" class="cT" value="${totalOf(m)}"></label><label>每天做几${esc(m.unit)}<input type="number" min="0" step="any" class="cN" value="${m.wd||m.sa||m.su||''}"></label></div>
+      <div class="cR">${calcTxt(totalOf(m),m.wd||m.sa||m.su,m.unit)}</div>
+      <div class="hint">「一共」默认是 每遍数量 × 遍数，可以随便改来试，不会改动计划。</div></div>
+    <div class="row"><button type="button" class="btn del" data-delm="${esc(m.id)}">删除这项材料</button></div></div></details>`;
+}
+function calcTxt(T,N,u){T=+T||0;N=+N||0;if(!T||!N)return '填好上面两个数字就会算出来';const d=Math.ceil(T/N-1e-9);
+  return `要 <b>${d} 天</b>（约 ${(d/7).toFixed(1)} 周）。如果从今天起每天做，${md(addD(TODAY,d-1))} 做完；只在平日做的话，大约 ${md(addD(TODAY,Math.ceil(d/5*7)-1))} 做完`}
+function renderSet(){
+  $('hOn').checked=CFG.holidays!==false;$('hDays').value=CFG.hdays||'';
+  $('bWd').value=CFG.budget.wd;$('bSa').value=CFG.budget.sa;$('bSu').value=CFG.budget.su;
+  $('exams').innerHTML=CFG.exams.map(e=>`<div class="card" data-e="${esc(e.id)}" style="--c:${e.color}"><h3><i></i>${esc(e.name)}</h3>
+    <div class="ef" style="padding:0">
+      <label>考试名字<input data-ef="name" value="${esc(e.name)}"></label>
+      <div class="g2"><label>开始复习<input type="date" data-ef="start" value="${esc(e.start)}"></label><label>考试日期<input type="date" data-ef="date" value="${esc(e.date)}"></label></div>
+      <div class="sw">${COLORS.map(c=>`<button type="button" style="--c:${c}" data-col="${c}" aria-pressed="${c===e.color}" aria-label="颜色"></button>`).join('')}</div>
+    </div>
+    <div class="hint" style="margin-top:10px">复习材料：点开修改，用 ↑ ↓ 调整顺序（每天的任务也按这个顺序排）。</div>
+    ${e.mats.map(m=>matForm(e,m)).join('')}
+    <div class="row" style="margin-top:10px"><button type="button" class="btn" data-addm="${esc(e.id)}">＋ 添加复习材料</button><button type="button" class="btn del" data-dele="${esc(e.id)}">删除这门考试</button></div></div>`).join('');
+}
+function render(){S=schedule();$('vDay').hidden=V!=='day';$('vProg').hidden=V!=='prog';$('vSet').hidden=V!=='set';
+  if(V==='day')renderDay();if(V==='prog')renderProg();if(V==='set')renderSet()}
+
+// ---------------- events
+$('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;V=b.dataset.v;[...$('nav').children].forEach(x=>x.setAttribute('aria-pressed',x===b));render();scrollTo(0,0)});
+$('pw').addEventListener('click',()=>{SEL=addD(SEL,-7);render()});
+$('nw').addEventListener('click',()=>{SEL=addD(SEL,7);render()});
+document.addEventListener('click',e=>{
+  const d=e.target.closest('[data-d]');if(d){SEL=d.dataset.d;render();return}
+  if(e.target.id==='offBtn'){if(OFF.includes(SEL))OFF=OFF.filter(x=>x!==SEL);else OFF.push(SEL);saveAll();render();toast(OFF.includes(SEL)?'这天不排任务，后面的计划已经顺延':'已取消');return}
+  if(e.target.id==='xAddBtn'){$('xBox').hidden=!$('xBox').hidden;if(!$('xBox').hidden)$('xT').focus();return}
+  if(e.target.id==='xGo'){const t=$('xT').value.trim();if(!t){toast('先写要做什么');return}EXTRA.push({id:'x'+Date.now(),date:SEL,title:t,ex:$('xEx').value,mins:+$('xM').value||0,done:false});$('xT').value='';$('xM').value='';saveAll();render();toast('已加到这一天');return}
+  const xd=e.target.closest('[data-xdel]');if(xd){EXTRA=EXTRA.filter(x=>x.id!==xd.dataset.xdel);saveAll();render();return}
+  const mv=e.target.closest('[data-mv]');if(mv){const key=mv.dataset.key,to=addD(SEL,+mv.dataset.mv);if(to<TODAY)return;
+    const ex=MOVES.find(x=>x.key===key&&x.to===SEL);if(ex){if(ex.from===to)MOVES=MOVES.filter(x=>x!==ex);else ex.to=to}else MOVES.push({key,from:SEL,to});
+    saveAll();render();toast(`已移到 ${mdS(to)}`);return}
+  if(e.target.id==='swapBtn'){$('swapBox').hidden=!$('swapBox').hidden;$('swapTo').value=addD(SEL,1);return}
+  if(e.target.id==='swapGo'){const b=$('swapTo').value;if(!b||b===SEL||b<TODAY){toast('选一个今天以后的日期');return}SWAP.push([SEL,b]);saveAll();render();toast(`已和 ${mdS(b)} 对调`);return}
+});
+document.addEventListener('change',e=>{
+  const cx=e.target.closest('.cbx');if(cx){const x=EXTRA.find(y=>y.id===cx.dataset.x);if(x){x.done=cx.checked;saveAll();render()}return}
+  const c=e.target.closest('.cb');if(!c)return;const key=c.dataset.key;
+  if(c.checked){LOG.push({date:SEL,mid:c.dataset.mid,key,units:+c.dataset.u,label:c.dataset.l,mins:0})}
+  else LOG=LOG.filter(l=>!(l.key===key&&l.date===SEL));
+  saveAll();render();
+  if(c.checked){const L=tasksOn(TODAY);if(L.length&&L.every(t=>t.doneFlag))toast('今天的任务全部完成！🎉')}
+});
+// settings
+['bWd','bSa','bSu'].forEach((id,i)=>$(id).addEventListener('change',e=>{CFG.budget[['wd','sa','su'][i]]=+e.target.value||0;saveAll();S=schedule()}));
+$('hOn').addEventListener('change',e=>{CFG.holidays=e.target.checked;saveAll();toast('已保存，计划已重新安排')});
+$('hDays').addEventListener('change',e=>{CFG.hdays=e.target.value;saveAll();toast('已保存，计划已重新安排')});
+$('exams').addEventListener('input',e=>{const c=e.target.closest('[data-calc]');if(!c)return;const m=matOf(c.dataset.calc);
+  c.querySelector('.cR').innerHTML=calcTxt(c.querySelector('.cT').value,c.querySelector('.cN').value,m.unit)});
+$('exams').addEventListener('change',e=>{if(e.target.closest('[data-calc]'))return;
+  const card=e.target.closest('[data-e]');if(!card)return;const ex=exOf(card.dataset.e);
+  const ef=e.target.dataset.ef;if(ef){ex[ef]=e.target.value;saveAll();render();return}
+  const pf=e.target.dataset.pf;if(pf){const det=e.target.closest('[data-m]'),m=ex.mats.find(x=>x.id===det.dataset.m),i=+e.target.closest('[data-pi]').dataset.pi;
+    m.phases[i][pf]=pf==='from'?e.target.value:Math.max(0,+e.target.value||0);saveAll();S=schedule();toast('已保存，计划已重新安排');return}
+  const det=e.target.closest('[data-m]'),f=e.target.dataset.f;if(det&&f){const m=ex.mats.find(x=>x.id===det.dataset.m);
+    const numF=['passes','wd','sa','su','min'];m[f]=numF.includes(f)?Math.max(0,+e.target.value||0):e.target.value;if(f==='passes')m.passes=Math.max(1,Math.round(m.passes));
+    saveAll();S=schedule();det.querySelector('summary').innerHTML=sumHTML(ex,m);
+    if(['unit','groups','passes','mode','wd','sa','su'].includes(f)){const y=scrollY;renderSet();const d2=$('exams').querySelector(`[data-m="${m.id}"]`);if(d2)d2.open=true;scrollTo(0,y)}
+    toast('已保存，计划已重新安排')}
+});
+$('exams').addEventListener('click',e=>{
+  const card=e.target.closest('[data-e]');if(!card)return;const ex=exOf(card.dataset.e);
+  const pa=e.target.closest('[data-padd]'),pd=e.target.closest('[data-pdel]');
+  if(pa||pd){const det=e.target.closest('[data-m]'),m=ex.mats.find(x=>x.id===det.dataset.m);m.phases=m.phases||[];
+    if(pa){const lastP=m.phases[m.phases.length-1]||m;m.phases.push({from:addD(TODAY>ex.start?TODAY:ex.start,14),wd:+lastP.wd||0,sa:+lastP.sa||0,su:+lastP.su||0})}else m.phases.splice(+pd.dataset.pdel,1);
+    saveAll();render();const d2=$('exams').querySelector(`[data-m="${m.id}"]`);if(d2)d2.open=true;return}
+  const col=e.target.closest('[data-col]');if(col){ex.color=col.dataset.col;saveAll();render();return}
+  const up=e.target.closest('[data-up]'),dnb=e.target.closest('[data-dn]');
+  if(up||dnb){e.preventDefault();const id=(up||dnb).dataset.up||(up||dnb).dataset.dn,i=ex.mats.findIndex(m=>m.id===id),j=up?i-1:i+1;if(j<0||j>=ex.mats.length)return;
+    [ex.mats[i],ex.mats[j]]=[ex.mats[j],ex.mats[i]];saveAll();render();return}
+  const am=e.target.closest('[data-addm]');if(am){ex.mats.push({id:'m'+Date.now(),name:'新的复习材料',unit:'题',groups:'第一部分:100',mode:'split',passes:1,wd:10,sa:10,su:10,min:3,after:''});saveAll();render();
+    const dets=card.querySelectorAll('details.ed');const last=$('exams').querySelector(`[data-e="${ex.id}"]`).querySelectorAll('details.ed');if(last.length)last[last.length-1].open=true;return}
+  const dm=e.target.closest('[data-delm]');if(dm){if(dm.dataset.arm!=='1'){dm.dataset.arm='1';dm.textContent='再点一次确认删除';return}
+    ex.mats=ex.mats.filter(m=>m.id!==dm.dataset.delm);ex.mats.forEach(m=>{if(m.after===dm.dataset.delm)m.after=''});saveAll();render();toast('已删除');return}
+  const de=e.target.closest('[data-dele]');if(de){if(de.dataset.arm!=='1'){de.dataset.arm='1';de.textContent='再点一次确认删除这门考试';return}
+    CFG.exams=CFG.exams.filter(x=>x.id!==ex.id);saveAll();render();toast('已删除');return}
+});
+$('prog').addEventListener('click',e=>{const b=e.target.closest('[data-apply]');if(!b)return;e.preventDefault();
+  const m=matOf(b.dataset.apply),T=JSON.parse(b.dataset.v);Object.assign(m,{wd:T[0].wd,sa:T[0].sa,su:T[0].su,phases:T.slice(1)});saveAll();S=schedule();render();toast('已改好，计划重新排了')});
+$('addExam').addEventListener('click',()=>{const id='e'+Date.now(),start=TODAY;CFG.exams.push({id,name:'新的考试',start,date:addD(start,90),color:COLORS[CFG.exams.length%COLORS.length],mats:[]});saveAll();render();toast('已添加，改一下名字和日期')});
+$('exp').addEventListener('click',()=>{const s=JSON.stringify({app:'review2',CFG,LOG,OFF,SWAP,EXTRA,MOVES});$('bkt').value=s;navigator.clipboard?.writeText(s).then(()=>toast('备份已复制'),()=>toast('请手动复制下面的内容'))});
+$('imp').addEventListener('click',()=>{try{const d=JSON.parse($('bkt').value.trim());if(d.app!=='review2')throw 0;CFG=d.CFG;LOG=d.LOG||[];OFF=d.OFF||[];SWAP=d.SWAP||[];EXTRA=d.EXTRA||[];MOVES=d.MOVES||[];saveAll();$('bkt').value='';render();toast('已恢复')}catch(e){toast('备份内容格式不对')}});
+$('reset').addEventListener('click',e=>{const b=e.target;if(b.dataset.arm!=='1'){b.dataset.arm='1';b.textContent='再点一次确认（打勾记录会保留）';return}
+  CFG=JSON.parse(JSON.stringify(DEFAULT));saveAll();render();b.dataset.arm='';b.textContent='恢复成默认计划';toast('已恢复成默认计划')});
+render();
+}
+</script>
+</body>
+</html>
