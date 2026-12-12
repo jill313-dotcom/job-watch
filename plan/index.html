@@ -427,6 +427,7 @@ document.addEventListener('click',e=>{
   if(e.target.id==='xAddBtn'){$('xBox').hidden=!$('xBox').hidden;if(!$('xBox').hidden)$('xT').focus();return}
   if(e.target.id==='xGo'){const t=$('xT').value.trim();if(!t){toast('先写要做什么');return}EXTRA.push({id:'x'+Date.now(),date:SEL,title:t,ex:$('xEx').value,mins:+$('xM').value||0,done:false});$('xT').value='';$('xM').value='';saveAll();render();toast('已加到这一天');return}
   const xd=e.target.closest('[data-xdel]');if(xd){EXTRA=EXTRA.filter(x=>x.id!==xd.dataset.xdel);saveAll();render();return}
+  const tk=e.target.closest('.task');if(tk&&!e.target.closest('button')){const cb=tk.querySelector('.cb');if(cb&&cb.disabled){toast(SEL<firstStart()?`复习 ${mdS(firstStart())} 才开始，到当天就能打勾`:'还没到这天，到当天才能打勾；想提前做就用 ‹ 移到今天');return}}
   const mv=e.target.closest('[data-mv]');if(mv){const key=mv.dataset.key,to=addD(SEL,+mv.dataset.mv);if(to<TODAY)return;
     const ex=MOVES.find(x=>x.key===key&&x.to===SEL);if(ex){if(ex.from===to)MOVES=MOVES.filter(x=>x!==ex);else ex.to=to}else MOVES.push({key,from:SEL,to});
     saveAll();render();toast(`已移到 ${mdS(to)}`);return}
