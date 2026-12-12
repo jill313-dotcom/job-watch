@@ -100,6 +100,13 @@ textarea.bk{width:100%;min-height:80px;font:12px/1.4 ui-monospace,monospace;bord
 .mvb{display:inline-flex;gap:4px;margin-left:6px}.mvb button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line,#dde3ea);background:#fff;font-size:16px;line-height:1;color:#555;padding:0}.mvb button:disabled{opacity:.3}.ph{border:1px dashed #cfd8e1;border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;gap:6px}.phh{display:flex;gap:8px;align-items:flex-end}.phh label{flex:1}
 .tot{display:flex;align-items:center;gap:10px;margin-top:4px}.tot .bar{flex:1;height:12px;border-radius:6px;background:var(--zone);overflow:hidden}.tot .bar i{display:block;height:100%;background:var(--c);border-radius:6px}.tot b{font-size:17px;color:var(--c);min-width:46px;text-align:right}.calc{background:#f6f8fb;border-radius:10px;padding:10px;display:flex;flex-direction:column;gap:6px}.cR{font-size:14px;line-height:1.5}
 .dh{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.dh h2{margin:14px 0 6px}.dhb{display:flex;gap:6px}.pick{position:relative;overflow:hidden}.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;font-size:16px}.linkb{border:0;background:none;color:#3B8FD6;font:inherit;text-decoration:underline;padding:0}
+.scb{border:0;border-radius:6px;padding:1px 7px;margin-left:5px;font-size:11px;background:#fff;color:#3B8FD6;border:1px solid #3B8FD6}.scb.ok{background:#2e9e5b;color:#fff;border-color:#2e9e5b}.scb.ng{background:#fff;color:#c0392b;border-color:#c0392b}
+.scbox{position:fixed;inset:0;background:rgba(20,33,43,.35);z-index:25;display:flex;align-items:flex-end}.scbox[hidden]{display:none}.scin{background:#fff;width:100%;border-radius:18px 18px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px}
+.scf{display:flex;flex-direction:column;gap:8px}.scf label{display:flex;justify-content:space-between;align-items:center;font-size:15px}.sci{display:flex;align-items:center;gap:6px;color:var(--mute)}.sci input{width:80px;font-size:18px;text-align:right}.scr{font-size:14px;min-height:20px}.okt{color:#2e9e5b}.ngt{color:#c0392b}
+.sc{background:#f6f8fb;border-radius:10px;padding:10px;margin:4px 0 10px}.sh{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}.sh b{color:var(--ink);font-size:15px}.chart{width:100%;height:auto;display:block;margin:6px 0}.chart text{font-size:10px;fill:#8a96a3}
+.sl{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;margin-top:4px}.sl b{width:100%;font-size:12px;color:var(--mute);font-weight:500}.sl .ng{color:#c0392b}
+.bkt{background:#FFF6DB;border-radius:12px;padding:10px 12px;font-size:13px;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:16px}.calc .tg{display:flex;flex-direction:row;align-items:center;gap:8px}.tg input{width:20px;height:20px}
+.lg{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:#444}.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
 .toast{position:fixed;left:50%;bottom:calc(30px + env(safe-area-inset-bottom));transform:translateX(-50%);background:rgba(20,33,43,.92);color:#fff;padding:8px 14px;border-radius:99px;font-size:14px;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
 .toast.show{opacity:1}
 [hidden]{display:none!important}
@@ -141,7 +148,10 @@ details.pd[open]>summary .t span:first-child::after{content:" ⌄"}
       <div class="g2"><select id="xEx"></select><input id="xM" type="number" min="0" step="10" inputmode="numeric" placeholder="大约几分钟"></div>
       <button type="button" class="btn pri" id="xGo">加到这一天</button>
     </div>
+    <div class="scbox" id="scBox" hidden><div class="scin"><b>填分数</b><div class="hint" id="scT"></div><div id="scF" class="scf"></div><div id="scR" class="scr"></div>
+      <div class="row"><button type="button" class="btn pri" id="scGo">保存</button><button type="button" class="btn" id="scNo">先不填</button></div></div></div>
     <div class="swap" id="swapBox" hidden>和哪一天对调：<input type="date" id="swapTo"><button type="button" class="chipb" id="swapGo">对调</button></div>
+    <div id="bkTip"></div>
   </section>
 
   <section id="vProg" hidden><div id="prog"></div></section>
@@ -183,29 +193,36 @@ const WD='日一二三四五六';
 const md=s=>`${parse(s).getMonth()+1}月${parse(s).getDate()}日`;
 const mdS=s=>`${parse(s).getMonth()+1}/${parse(s).getDate()}`;
 const hrs=m=>m>=60?(Math.round(m/6)/10)+' 小时':Math.round(m)+' 分钟';
-let TODAY=iso(new Date());
+let TODAY=iso(new Date(Date.now()-4*3600e3));
 const COLORS=['#F07167','#3B8FD6','#2E9D68','#F5A623','#9B7FE8','#E85D9A','#4FB6C9','#8D6E63'];
 const nums=(n,u)=>u==='科'||u==='套'?n:Math.round(n*10)/10;
 
 // ---------------- default plan (your rules)
-const CFGV=4;
-const DEFAULT={v:CFGV,budget:{wd:3,sa:8,su:8},holidays:true,hdays:'2026-12-25\n2027-01-01\n2027-02-08\n2027-02-09\n2027-03-01\n2027-05-05',exams:[
+const CFGV=6;
+const DEFAULT={v:CFGV,budget:{wd:3,sa:8,su:8},holidays:true,hdays:'2026-12-25\n2027-01-01\n2027-02-08\n2027-02-09\n2027-03-01\n2027-05-03\n2027-05-05',exams:[
  {id:'tu',name:'투운사',date:'2027-03-07',start:'2026-12-22',color:'#F07167',mats:[
   {id:'tu1',name:'往届真题',unit:'题',groups:'43届:100\n44届:100\n45届:100',mode:'split',passes:1,wd:10,sa:10,su:10,min:2.5,after:''},
   {id:'tu2',name:'OX 题',unit:'页',groups:'OX 题:100',mode:'split',passes:1,wd:2,sa:2,su:2,min:15,after:''},
   {id:'tu3',name:'计算题',unit:'题',groups:'计算题:70',mode:'split',passes:1,wd:0,sa:7,su:7,min:8,after:''},
-  {id:'tu4',name:'模拟题',unit:'套',groups:'模拟1:100\n模拟2:100\n模拟3:100\n模拟4:100\n模拟5:100\n模拟6:100\n模拟7:100\n模拟8:100',mode:'whole',passes:4,wd:0,sa:0,su:0,min:120,after:'',phases:[{from:'2027-01-02',wd:0,sa:1,su:1},{from:'2027-01-25',wd:1,sa:1,su:1}]}]},
+  {id:'tu4',name:'模拟题',unit:'套',groups:'模拟1:100\n模拟2:100\n模拟3:100\n模拟4:100\n模拟5:100\n模拟6:100\n模拟7:100\n模拟8:100',mode:'whole',passes:4,wd:0,sa:0,su:0,min:120,after:'',score:{on:true,parts:'1과목:20\n2과목:30\n3과목:50',pass:70,min:40},phases:[{from:'2027-01-02',wd:0,sa:1,su:1},{from:'2027-01-25',wd:1,sa:1,su:1}]}]},
  {id:'cfa',name:'CFA',date:'2027-05-14',start:'2026-12-22',color:'#3B8FD6',mats:[
   {id:'cf1',name:'理解笔记',unit:'科',groups:'数量:1\n公司金融:1\n另类投资:1\n财报:1\n固收:1\n衍生品:1\n组合:1\n经济学:1\n权益:1\n道德:1',mode:'split',passes:1,wd:0.5,sa:1,su:1,min:150,after:''},
   {id:'cf2',name:'PP 题',unit:'题',groups:'数量:100\n公司金融:100\n另类投资:100\n财报:100\n固收:100\n衍生品:100\n组合:100\n经济学:100\n权益:100\n道德:100',mode:'split',passes:5,wd:50,sa:100,su:100,min:2,after:'cf1',phases:[{from:'2027-01-25',wd:15,sa:100,su:100},{from:'2027-03-08',wd:60,sa:120,su:120}]},
-  {id:'cf3',name:'Mock 题',unit:'套',groups:'Mock 1:1\nMock 2:1\nMock 3:1',mode:'whole',passes:3,wd:0,sa:1,su:1,min:270,after:'cf2'}]}]};
+  {id:'cf3',name:'Mock 题',unit:'套',groups:'Mock 1:1\nMock 2:1\nMock 3:1',mode:'whole',passes:3,wd:0,sa:1,su:1,min:270,after:'cf2',score:{on:true,parts:'总分:180',pass:70,min:0}}]}]};
 
-let CFG=ls.get('rp_cfg',null);if(!CFG||CFG.v!==CFGV)CFG=JSON.parse(JSON.stringify(DEFAULT));
+let CFG=ls.get('rp_cfg',null);
+if(!CFG)CFG=JSON.parse(JSON.stringify(DEFAULT));
+else if((CFG.v||0)<CFGV){ // keep the user's own settings, only add what is new
+  const DM={};DEFAULT.exams.forEach(e=>e.mats.forEach(m=>DM[m.id]=m));
+  CFG.exams.forEach(e=>e.mats.forEach(m=>{if(!m.score&&DM[m.id]&&DM[m.id].score)m.score=JSON.parse(JSON.stringify(DM[m.id].score))}));
+  if(CFG.hdays!=null&&!String(CFG.hdays).includes('2027-05-03'))CFG.hdays=String(CFG.hdays).replace('2027-05-05','2027-05-03\n2027-05-05');
+  CFG.v=CFGV;ls.set('rp_cfg',CFG)}
 let LOG=ls.get('rp_log',[]);          // {date, mid, key, units, label}
 let OFF=ls.get('rp_off',[]);          // days with no study
 let SWAP=ls.get('rp_swap',[]);        // [[a,b],...]
 let EXTRA=ls.get('rp_extra',[]);
-let MOVES=ls.get('rp_move',[]);      // single task moved {key,from,to}      // one-off tasks {id,date,title,ex,mins,done}
+let MOVES=ls.get('rp_move',[]);
+let BK=ls.get('rp_bk','');            // last backup date      // single task moved {key,from,to}      // one-off tasks {id,date,title,ex,mins,done}
 const saveAll=()=>{ls.set('rp_cfg',CFG);ls.set('rp_log',LOG);ls.set('rp_off',OFF);ls.set('rp_swap',SWAP);ls.set('rp_extra',EXTRA);ls.set('rp_move',MOVES)};
 
 const groupsOf=m=>String(m.groups||'').split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{const i=l.lastIndexOf(':')>=0?l.lastIndexOf(':'):l.lastIndexOf('：');
@@ -226,11 +243,11 @@ function labelSplit(m,G,per,a,b){ // a,b are positions inside one pass
     else parts.push(`${g.name} 第 ${Math.floor(x-s)+1}–${Math.ceil(y-s)} ${m.unit}`)}
   return parts.join(' + ');
 }
-function schedule(){
-  const plan={},fin={},left={},pos0={};
+function schedule(base=TODAY,raw=false){
+  const plan={},fin={},left={},pos0={},end1={};
   const loggedBefore=(mid,day)=>LOG.filter(l=>l.mid===mid&&l.date<day).reduce((a,l)=>a+l.units,0);
   for(const ex of CFG.exams){
-    const g0=TODAY>ex.start?TODAY:ex.start;
+    const g0=base>ex.start?base:ex.start;
     const mats=ex.mats.map(m=>{const G=groupsOf(m),per=perPass(m);
       const total=per*(+m.passes||1);const pos=Math.min(total,loggedBefore(m.id,g0));
       return {m,G,per,total,pos,done:pos>=total-1e-9,finish:pos>=total-1e-9?'done':null}});
@@ -259,15 +276,22 @@ function schedule(){
         out.forEach(o=>{(plan[d]=plan[d]||[]).push({...o,mid:x.m.id,mname:x.m.name,ex:ex.id,unit:x.m.unit,mode:x.m.mode})});
         if(x.pos>=x.total-1e-9){x.done=true;x.finish=d}
       }
+      if(d===base)mats.forEach(x=>{end1[x.m.id]=x.pos});
     }
     mats.forEach(x=>{fin[x.m.id]=x.finish;left[x.m.id]=x.total-x.pos});
   }
+  if(raw)return {plan,fin,left,pos0,end1};
   // swaps (future days only)
   for(const [a,b] of SWAP){const A=plan[a],B=plan[b];if(A)plan[b]=A;else delete plan[b];if(B)plan[a]=B;else delete plan[a]}
   // single tasks moved to another day
-  for(const mv of MOVES){const A=plan[mv.from]||[],i=A.findIndex(t=>t.key===mv.key);if(i<0)continue;const [t]=A.splice(i,1);if(!A.length)delete plan[mv.from];
+  for(const mv of MOVES){if(mv.to<base)continue;const A=plan[mv.from]||[];let i=A.findIndex(t=>t.key===mv.key);
+    if(i<0&&mv.mid&&mv.from>=base)i=A.findIndex(t=>t.mid===mv.mid&&!t.moved); // content shifted: still move that material's task
+    if(i<0)continue;const [t]=A.splice(i,1);if(!A.length)delete plan[mv.from];
     (plan[mv.to]=plan[mv.to]||[]).push({...t,moved:mv.from})}
-  return {plan,fin,left,pos0};
+  // yesterday not finished → mark today's first task of that material
+  if(base===TODAY&&plan[TODAY]){const y=addD(TODAY,-1),P=schedule(y,true),seen={};
+    plan[TODAY].forEach(t=>{if(seen[t.mid]||t.moved)return;seen[t.mid]=1;if(P.end1[t.mid]!=null&&P.end1[t.mid]>pos0[t.mid]+1e-9)t.carried=y})}
+  return {plan,fin,left,pos0,end1};
 }
 
 
@@ -295,6 +319,51 @@ function overload(){
   return out;
 }
 
+// ---------------- scores
+const scParts=(m,l)=>m.mode!=='whole'?[{name:'答对',max:l?+l.units||1:1}]:String((m.score||{}).parts||'').split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{const i=Math.max(l.lastIndexOf(':'),l.lastIndexOf('：'));return i>0?{name:l.slice(0,i).trim(),max:+l.slice(i+1)||100}:{name:l,max:100}});
+const hasScore=m=>!!(m&&m.score&&m.score.on&&(m.mode!=='whole'||scParts(m).length>0));
+function scEval(m,arr,l){const P=scParts(m,l),got=P.reduce((a,p,i)=>a+(+arr[i]||0),0),max=P.reduce((a,p)=>a+p.max,0),pct=max?got/max*100:0;
+  const low=P.map((p,i)=>({name:p.name,pct:(+arr[i]||0)/p.max*100})).filter(x=>x.pct<(+m.score.min||0));
+  return {got,max,pct,low,pass:pct>=(+m.score.pass||0)&&!low.length}}
+const scChip=(m,l)=>{if(!hasScore(m))return '';if(!l||!l.score)return `<button type="button" class="scb" data-sc="${esc(l?l.key:'')}" data-sd="${esc(l?l.date:'')}">＋ 填分数</button>`;
+  const v=scEval(m,l.score,l);return `<button type="button" class="scb ${v.pass?'ok':'ng'}" data-sc="${esc(l.key)}" data-sd="${esc(l.date)}">${m.mode==='whole'?Math.round(v.pct)+' 分':'答对 '+v.got+'/'+v.max}${v.pass?'':v.low.length?' · 过不了':' · 未及格'}</button>`};
+const PCOL=['#F07167','#3B8FD6','#2E9E5B','#F4A300','#8E6CCF','#14212B','#E56BA8','#00A6A6'];
+const passOf=l=>{const r=/第\s*(\d+)\s*遍/.exec(l.label||'');return r?+r[1]:1};
+function scChart(m){
+  const L=LOG.filter(l=>l.mid===m.id&&l.score).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
+  if(!L.length)return `<div class="hint">做完${esc(m.name)}打勾时填分数，这里就会出现分数走势。</div>`;
+  const W=320,H=160,px=28,py=14,n=L.length,Y=v=>py+(H-2*py-14)*(1-v/100);
+  const V=L.map(l=>({...scEval(m,l.score,l),p:passOf(l),nm:(l.label||'').replace(/（.*$/,'').replace(/ 第.*$/,'').split(' + ')[0]})),pl=+m.score.pass||0;
+  const passes=[...new Set(V.map(v=>v.p))].sort((a,b)=>a-b);
+  let xs,X,xl='';
+  if(m.mode==='whole'){xs=groupsOf(m).map(g=>g.name);const k=xs.length;X=nm=>{const i=Math.max(0,xs.indexOf(nm));return k===1?W/2:px+12+(W-px-24)*i/(k-1)};
+    xl=xs.map(nm=>`<text x="${X(nm)}" y="${H-2}" text-anchor="middle">${esc(nm.replace(/^\D+/,'')||nm)}</text>`).join('')}
+  else{X=i=>n===1?W/2:px+8+(W-px-18)*i/(n-1)}
+  let svg=`<svg viewBox="0 0 ${W} ${H}" class="chart" role="img" aria-label="分数走势">`+[0,50,100].map(t=>`<line x1="${px}" x2="${W-6}" y1="${Y(t)}" y2="${Y(t)}" stroke="#e6eaef"/><text x="${px-6}" y="${Y(t)+4}" text-anchor="end">${t}</text>`).join('')
+    +`<line x1="${px}" x2="${W-6}" y1="${Y(pl)}" y2="${Y(pl)}" stroke="#2e9e5b" stroke-dasharray="5 4"/><text x="${W-8}" y="${Y(pl)+13}" text-anchor="end" fill="#2e9e5b">及格 ${pl}</text>`+xl;
+  passes.forEach(p=>{const col=PCOL[(p-1)%PCOL.length];
+    const pts=V.map((v,i)=>({v,x:m.mode==='whole'?X(v.nm):X(i)})).filter(o=>o.v.p===p);
+    if(m.mode==='whole')pts.sort((a,b)=>a.x-b.x);
+    if(pts.length>1)svg+=`<polyline points="${pts.map(o=>o.x.toFixed(1)+','+Y(o.v.pct).toFixed(1)).join(' ')}" fill="none" stroke="${col}" stroke-width="2.2" stroke-linejoin="round" opacity=".85"/>`;
+    svg+=pts.map(o=>`<circle cx="${o.x}" cy="${Y(o.v.pct)}" r="4.5" fill="${o.v.pass?col:'#fff'}" stroke="${col}" stroke-width="2.5"/>`).join('')});
+  svg+='</svg>';
+  const legend=`<div class="lg">${passes.map(p=>{const a=V.filter(v=>v.p===p);return `<span><i style="background:${PCOL[(p-1)%PCOL.length]}"></i>第 ${p} 遍 平均 ${Math.round(a.reduce((x,v)=>x+v.pct,0)/a.length)}</span>`}).join('')}</div>`;
+  const last=V[n-1],best=Math.max(...V.map(v=>v.pct));
+  const by={};V.forEach(v=>{(by[v.nm]=by[v.nm]||[]).push(v.pct)});
+  const sets=Object.entries(by).map(([k,a])=>({k,avg:a.reduce((x,y)=>x+y,0)/a.length,n:a.length})).sort((a,b)=>a.avg-b.avg);
+  const P=scParts(m,L[0]);let subj='';
+  if(P.length>1){subj='<div class="sl"><b>各科平均</b>'+P.map((p,j)=>{const a=L.reduce((x,l)=>x+(+l.score[j]||0)/p.max*100,0)/n;return `<span class="${a<(+m.score.min||0)?'ng':''}">${esc(p.name)} ${Math.round(a)}%</span>`}).join('')+'</div>'}
+  return `<div class="sc"><div class="sh"><span>分数 · 做了 ${n} 次</span><span>最近 <b>${Math.round(last.pct)}</b> · 最高 <b>${Math.round(best)}</b></span></div>${svg}${legend}${subj}
+    <div class="sl"><b>${m.mode==='whole'?'最弱的几套':'最弱的部分'}</b>${sets.slice(0,3).map(x=>`<span class="${x.avg<pl?'ng':''}">${esc(x.k)} ${Math.round(x.avg)}${x.n>1?`（${x.n} 次平均）`:''}</span>`).join('')}</div>
+    <div class="hint">${m.mode==='whole'?'横轴是每一套，每种颜色是一遍，看同一套第几遍有没有进步。':'按做题顺序排，颜色表示第几遍。'}实心点＝及格，空心＝没及格${P.length>1?`或有一科低于 ${+m.score.min||0}%`:''}</div></div>`}
+function openScore(key,date){const l=LOG.find(x=>x.key===key&&x.date===date);if(!l)return;const m=matOf(l.mid);if(!hasScore(m))return;
+  const P=scParts(m,l);$('scT').textContent=`${m.name}：${l.label}`;
+  $('scF').innerHTML=P.map((p,i)=>`<label>${esc(p.name)}<span class="sci"><input type="number" inputmode="numeric" min="0" max="${p.max}" data-si="${i}" value="${l.score&&l.score[i]!=null?l.score[i]:''}"> / ${p.max}</span></label>`).join('');
+  $('scBox').dataset.key=key;$('scBox').dataset.date=date;$('scBox').hidden=false;scLive()}
+function scLive(){const b=$('scBox'),l=LOG.find(x=>x.key===b.dataset.key&&x.date===b.dataset.date);if(!l)return;const m=matOf(l.mid);
+  const arr=[...$('scF').querySelectorAll('input')].map(i=>i.value);if(arr.every(v=>v==='')){$('scR').textContent='';return}
+  const v=scEval(m,arr,l);$('scR').innerHTML=`总分 ${v.got}/${v.max} = <b>${Math.round(v.pct)}%</b> · ${v.pass?'<span class="okt">及格 ✓</span>':`<span class="ngt">${v.low.length?v.low.map(x=>esc(x.name)).join('、')+' 低于 '+m.score.min+'%':'还没到 '+(+m.score.pass||0)+'%'}</span>`}`}
+
 // ---------------- views
 let V='day',SEL=TODAY,S=null;
 function firstStart(){return CFG.exams.map(e=>e.start).sort()[0]||TODAY}
@@ -314,6 +383,7 @@ function renderDay(){
     return `<button type="button" class="dy${d===TODAY?' today':''}${OFF.includes(d)?' off':''}${m>budget(d)+1&&d>=TODAY?' over':''}" data-d="${d}" aria-pressed="${d===SEL}"><small>${WD[parse(d).getDay()]}</small><b>${parse(d).getDate()}</b><span class="dots">${exs.map(x=>`<i style="background:${(exOf(x)||{}).color||'#999'}"></i>`).join('')}</span></button>`}).join('');
   const L=tasksOn(SEL),dObj=parse(SEL),pm=L.reduce((a,t)=>a+(t.mins||0),0)+EXTRA.filter(x=>x.date===SEL).reduce((a,x)=>a+(+x.mins||0),0),bd=budget(SEL);
   const lbl=SEL===TODAY?'今天':SEL===addD(TODAY,1)?'明天':md(SEL);
+  $('bkTip').innerHTML=(LOG.length&&(!BK||diff(BK,TODAY)>=7))?`<div class="bkt">💾 ${BK?`上次备份是 ${diff(BK,TODAY)} 天前`:'还没备份过'}，记录只存在这台手机里<button type="button" class="chipb" id="bkNow">现在备份</button></div>`:'';
   $('todayBtn').hidden=SEL===TODAY;$('pickD').value=SEL;
   $('dT').innerHTML=`${lbl} <small>周${WD[dObj.getDay()]}${SEL<TODAY?' · 当天完成的记录':''}</small>`;
   $('dLoad').innerHTML=(SEL>=TODAY&&L.length)?`<div class="load${pm>bd+1?' over':''}"><i style="width:${Math.min(100,bd?pm/bd*100:100)}%"></i></div><div class="lt${pm>bd+1?' over':''}">预计 ${hrs(pm)} / 可用 ${hrs(bd)}${pm>bd+1?' · 排太满了，可以到「设置」里把每天的量调小':''}</div>`:'';
@@ -323,13 +393,13 @@ function renderDay(){
     for(const e of CFG.exams){const g=L.filter(t=>t.ex===e.id);if(!g.length)continue;
       h+=`<div class="gh" style="--c:${e.color}"><i></i>${esc(e.name)}</div>`+g.map(t=>`<div class="task${t.doneFlag?' done':''}" style="--c:${e.color}">
         <input type="checkbox" class="cb" data-key="${esc(t.key)}" data-mid="${esc(t.mid)}" data-u="${t.units}" data-l="${esc(t.label)}" ${t.doneFlag?'checked':''} ${SEL===TODAY||t.past?'':'disabled'} aria-label="完成">
-        <span class="tt">${esc(t.mname)}：${esc(t.label)}</span><span class="tag">${t.mins?hrs(t.mins):''}${t.mode==='whole'?' · 一次做完':''}${t.moved?(t.moved<SEL?` · ${mdS(t.moved)} 没完成`:` · 从 ${mdS(t.moved)} 提前`):''}${!t.past&&!t.doneFlag?`<span class="mvb"><button type="button" data-mv="-1" data-key="${esc(t.key)}" aria-label="移到前一天" ${addD(SEL,-1)<TODAY?'disabled':''}>‹</button><button type="button" data-mv="1" data-key="${esc(t.key)}" aria-label="移到后一天">›</button></span>`:''}</span></div>`).join('')}
+        <span class="tt">${esc(t.mname)}：${esc(t.label)}</span><span class="tag">${t.mins?hrs(t.mins):''}${t.mode==='whole'?' · 一次做完':''}${t.moved?(t.moved<SEL?` · ${mdS(t.moved)} 没完成`:` · 从 ${mdS(t.moved)} 提前`):t.carried?` · ${mdS(t.carried)} 没完成`:''}${t.doneFlag&&hasScore(matOf(t.mid))?scChip(matOf(t.mid),LOG.find(l=>l.key===t.key&&(t.past?l.date===t.date:l.date===TODAY))):''}${!t.past&&!t.doneFlag?`<span class="mvb"><button type="button" data-mv="-1" data-mid="${esc(t.mid)}" data-key="${esc(t.key)}" aria-label="移到前一天" ${addD(SEL,-1)<TODAY?'disabled':''}>‹</button><button type="button" data-mv="1" data-mid="${esc(t.mid)}" data-key="${esc(t.key)}" aria-label="移到后一天">›</button></span>`:''}</span></div>`).join('')}
     const X=EXTRA.filter(x=>x.date===SEL);
     if(X.length)h+=`<div class="gh" style="--c:#8a96a3"><i></i>今日增加</div>`+X.map(x=>{const e=exOf(x.ex);return `<div class="task${x.done?' done':''}" style="--c:${e?e.color:'#8a96a3'}">
       <input type="checkbox" class="cbx" data-x="${esc(x.id)}" ${x.done?'checked':''} aria-label="完成"><span class="tt">${e?esc(e.name)+'：':''}${esc(x.title)}</span>
       <span class="tag">${x.mins?hrs(x.mins):''}<button type="button" class="xdel" data-xdel="${esc(x.id)}" aria-label="删除">✕</button></span></div>`}).join('');
     if(!h)h=`<div class="none">${SEL<TODAY?'这天没有完成记录。':SEL<firstStart()?`复习从 ${md(firstStart())} 开始，<button type="button" class="linkb" data-d="${firstStart()}">去看第一天</button>`:'这一天没有安排。'}</div>`;
-    if(SEL>TODAY)h+=`<div class="hint" style="margin-top:8px">只有「今天」的任务可以打勾。今天没做完的，明天会自动接着排。</div>`;
+    if(SEL>TODAY)h+=`<div class="hint" style="margin-top:8px">已经提前做完的话，点两下那项任务就能记成今天完成。今天没做完的，明天会自动接着排。</div>`;
   }
   $('dList').innerHTML=h;
   $('dAct').innerHTML=`<button type="button" class="chipb" id="xAddBtn">＋ 今日增加</button>`+(SEL>=TODAY?`<button type="button" class="chipb${OFF.includes(SEL)?' on':''}" id="offBtn">${OFF.includes(SEL)?'✓ 这天有事（点一下取消）':'这天有事，不学习'}</button><button type="button" class="chipb" id="swapBtn">和另一天对调</button>`:'');
@@ -363,7 +433,7 @@ function renderProg(){
     const gp=groupProgress(m,dn);
     const rows=gp.map(g=>{const st=g.full>=P?'✓ 全部完成':(P===1&&m.mode!=='whole')?`${Math.round(g.cov||0)}/${g.size} ${m.unit}`:(m.mode==='whole'?`做了 ${g.full}/${P} 遍`:(g.part>0?`第 ${g.full+1} 遍 ${Math.round(g.cov)}/${g.size}`:`完成 ${g.full}/${P} 遍`));
       return `<div class="gr"><span>${esc(g.name)}</span><span class="pp">${[...Array(P)].map((_,k)=>`<i><b style="width:${k<g.full?100:(k===g.full?g.part*100:0)}%"></b></i>`).join('')}</span><span>${st}</span></div>`}).join('');
-    return `<details class="pd"><summary><div class="t"><span>${esc(m.name)}${P>1?` · ${P} 遍`:''}</span><span>${nums(dn,m.unit)} / ${nums(tot,m.unit)} ${m.unit}</span></div><div class="bar"><i style="width:${tot?dn/tot*100:0}%"></i></div><div class="f${ft.startsWith('⚠')?' warn':''}">${esc(ft)}</div>${sug}</summary><div class="gl">${rows}${P>1?'<div class="hint">每一小格是一遍。</div>':''}</div></details>`}).join('')||'<div class="none">还没有复习材料</div>'}</div>`}).join('');
+    return `<details class="pd"><summary><div class="t"><span>${esc(m.name)}${P>1?` · ${P} 遍`:''}</span><span>${nums(dn,m.unit)} / ${nums(tot,m.unit)} ${m.unit}</span></div><div class="bar"><i style="width:${tot?dn/tot*100:0}%"></i></div><div class="f${ft.startsWith('⚠')?' warn':''}">${esc(ft)}</div>${sug}</summary><div class="gl">${hasScore(m)?scChart(m):''}${rows}${P>1?'<div class="hint">每一小格是一遍。</div>':''}</div></details>`}).join('')||'<div class="none">还没有复习材料</div>'}</div>`}).join('');
 }
 function sumHTML(e,m){const i=e.mats.indexOf(m);
   return `<span class="mv"><button type="button" data-up="${esc(m.id)}" aria-label="往前" ${i===0?'disabled':''}>↑</button><button type="button" data-dn="${esc(m.id)}" aria-label="往后" ${i===e.mats.length-1?'disabled':''}>↓</button></span>${esc(m.name)}<small>${m.mode==='whole'?'一次做完一'+esc(m.unit):'可以拆开'} · ${m.passes} 遍</small>`}
@@ -381,6 +451,10 @@ function matForm(e,m){
     <button type="button" class="chipb" data-padd="1" style="align-self:flex-start">＋ 从某天起换速度</button>
     <div class="g2"><label>每${esc(m.unit)}大约几分钟<input type="number" min="0" step="any" data-f="min" value="${m.min}"></label>
       <label>什么时候开始<select data-f="after"><option value="">考试计划一开始就做</option>${others.map(o=>`<option value="${esc(o.id)}"${m.after===o.id?' selected':''}>等「${esc(o.name)}」做完再开始</option>`).join('')}</select></label></div>
+    <div class="calc"><label class="tg"><input type="checkbox" data-sf="on" ${(m.score||{}).on?'checked':''}> <b>📝 这项要记分数</b></label>
+      ${(m.score||{}).on?(m.mode==='whole'?`<label>每科满分（一行一科「科目:满分」，只有总分就写一行）<textarea data-sf="parts" rows="3" placeholder="总分:100">${esc((m.score||{}).parts||'')}</textarea></label>
+      <div class="g2"><label>总分及格线 %<input type="number" min="0" max="100" data-sf="pass" value="${(m.score||{}).pass??70}"></label><label>每科最低 %<input type="number" min="0" max="100" data-sf="min" value="${(m.score||{}).min??0}"></label></div>`
+      :`<div class="hint">每次打勾时填「答对几${esc(m.unit)}」，算答对率。</div><label>答对率及格线 %<input type="number" min="0" max="100" data-sf="pass" value="${(m.score||{}).pass??70}"></label>`):''}</div>
     <div class="calc" data-calc="${esc(m.id)}"><b>🧮 算一算</b>
       <div class="g2"><label>一共几${esc(m.unit)}<input type="number" min="0" step="any" class="cT" value="${totalOf(m)}"></label><label>每天做几${esc(m.unit)}<input type="number" min="0" step="any" class="cN" value="${m.wd||m.sa||m.su||''}"></label></div>
       <div class="cR">${calcTxt(totalOf(m),m.wd||m.sa||m.su,m.unit)}</div>
@@ -416,7 +490,7 @@ function swipe(el,fn){let x0=null,y0=0;el.addEventListener('touchstart',e=>{x0=e
 swipe($('days'),k=>{SEL=addD(SEL,7*k);render()});
 swipe($('dList'),k=>{SEL=addD(SEL,k);render()});
 // new day while the app stays open → jump to today
-function checkDay(){const t=iso(new Date());if(t!==TODAY){TODAY=t;SEL=t;render()}}
+function checkDay(){const t=iso(new Date(Date.now()-4*3600e3));if(t!==TODAY){TODAY=t;SEL=t;render()}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkDay()});
 addEventListener('focus',checkDay);addEventListener('pageshow',checkDay);setInterval(checkDay,60000);
 $('pw').addEventListener('click',()=>{SEL=addD(SEL,-7);render()});
@@ -427,17 +501,27 @@ document.addEventListener('click',e=>{
   if(e.target.id==='xAddBtn'){$('xBox').hidden=!$('xBox').hidden;if(!$('xBox').hidden)$('xT').focus();return}
   if(e.target.id==='xGo'){const t=$('xT').value.trim();if(!t){toast('先写要做什么');return}EXTRA.push({id:'x'+Date.now(),date:SEL,title:t,ex:$('xEx').value,mins:+$('xM').value||0,done:false});$('xT').value='';$('xM').value='';saveAll();render();toast('已加到这一天');return}
   const xd=e.target.closest('[data-xdel]');if(xd){EXTRA=EXTRA.filter(x=>x.id!==xd.dataset.xdel);saveAll();render();return}
-  const tk=e.target.closest('.task');if(tk&&!e.target.closest('button')){const cb=tk.querySelector('.cb');if(cb&&cb.disabled){toast(SEL<firstStart()?`复习 ${mdS(firstStart())} 才开始，到当天就能打勾`:'还没到这天，到当天才能打勾；想提前做就用 ‹ 移到今天');return}}
+  const sb=e.target.closest('[data-sc]');if(sb){openScore(sb.dataset.sc,sb.dataset.sd);return}
+  if(e.target.id==='scNo'){$('scBox').hidden=true;return}
+  if(e.target.id==='scGo'){const b=$('scBox'),l=LOG.find(x=>x.key===b.dataset.key&&x.date===b.dataset.date);if(l){const arr=[...$('scF').querySelectorAll('input')].map(i=>i.value);
+    if(arr.every(v=>v===''))delete l.score;else l.score=arr.map(v=>+v||0);saveAll()}b.hidden=true;render();toast('分数已保存');return}
+  if(e.target.id==='scBox'){$('scBox').hidden=true;return}
+  if(e.target.id==='bkNow'){$('nav').querySelector('[data-v=set]').click();setTimeout(()=>{$('exp').scrollIntoView({block:'center'});$('exp').click()},80);return}
+  const tk=e.target.closest('.task');if(tk&&!e.target.closest('button')){const cb=tk.querySelector('.cb');if(cb&&cb.disabled){if(SEL<firstStart()||TODAY<firstStart()){toast(`复习 ${mdS(firstStart())} 才开始，到当天就能打勾`);return}
+    if(SEL>TODAY){const k=cb.dataset.key;if(window._early===k){window._early=null;MOVES=MOVES.filter(x=>!(x.key===k&&x.to===SEL));MOVES.push({key:k,mid:cb.dataset.mid,from:SEL,to:TODAY});
+        LOG.push({date:TODAY,mid:cb.dataset.mid,key:k,units:+cb.dataset.u,label:cb.dataset.l,mins:0});saveAll();render();toast('已提前完成，记在今天');if(hasScore(matOf(cb.dataset.mid)))setTimeout(()=>openScore(k,TODAY),50);return}
+      window._early=k;setTimeout(()=>{if(window._early===k)window._early=null},4000);toast('已经提前做完了？再点一次就记成今天完成');return}}}
   const mv=e.target.closest('[data-mv]');if(mv){const key=mv.dataset.key,to=addD(SEL,+mv.dataset.mv);if(to<TODAY)return;
-    const ex=MOVES.find(x=>x.key===key&&x.to===SEL);if(ex){if(ex.from===to)MOVES=MOVES.filter(x=>x!==ex);else ex.to=to}else MOVES.push({key,from:SEL,to});
+    const ex=MOVES.find(x=>x.key===key&&x.to===SEL);if(ex){if(ex.from===to)MOVES=MOVES.filter(x=>x!==ex);else ex.to=to}else MOVES.push({key,mid:mv.dataset.mid,from:SEL,to});
     saveAll();render();toast(`已移到 ${mdS(to)}`);return}
   if(e.target.id==='swapBtn'){$('swapBox').hidden=!$('swapBox').hidden;$('swapTo').value=addD(SEL,1);return}
   if(e.target.id==='swapGo'){const b=$('swapTo').value;if(!b||b===SEL||b<TODAY){toast('选一个今天以后的日期');return}SWAP.push([SEL,b]);saveAll();render();toast(`已和 ${mdS(b)} 对调`);return}
 });
+document.addEventListener('input',e=>{if(e.target.closest('#scF'))scLive()});
 document.addEventListener('change',e=>{
   const cx=e.target.closest('.cbx');if(cx){const x=EXTRA.find(y=>y.id===cx.dataset.x);if(x){x.done=cx.checked;saveAll();render()}return}
   const c=e.target.closest('.cb');if(!c)return;const key=c.dataset.key;
-  if(c.checked){LOG.push({date:SEL,mid:c.dataset.mid,key,units:+c.dataset.u,label:c.dataset.l,mins:0})}
+  if(c.checked){LOG.push({date:SEL,mid:c.dataset.mid,key,units:+c.dataset.u,label:c.dataset.l,mins:0});if(hasScore(matOf(c.dataset.mid)))setTimeout(()=>openScore(key,SEL),50)}
   else LOG=LOG.filter(l=>!(l.key===key&&l.date===SEL));
   saveAll();render();
   if(c.checked){const L=tasksOn(TODAY);if(L.length&&L.every(t=>t.doneFlag))toast('今天的任务全部完成！🎉')}
@@ -451,6 +535,9 @@ $('exams').addEventListener('input',e=>{const c=e.target.closest('[data-calc]');
 $('exams').addEventListener('change',e=>{if(e.target.closest('[data-calc]'))return;
   const card=e.target.closest('[data-e]');if(!card)return;const ex=exOf(card.dataset.e);
   const ef=e.target.dataset.ef;if(ef){ex[ef]=e.target.value;saveAll();render();return}
+  const sf=e.target.dataset.sf;if(sf){const det=e.target.closest('[data-m]'),m=ex.mats.find(x=>x.id===det.dataset.m);m.score=m.score||{parts:'',pass:70,min:0};
+    if(sf==='on'){m.score.on=e.target.checked;if(m.score.on&&m.mode==='whole'&&!m.score.parts)m.score.parts='总分:100';saveAll();const y=scrollY;renderSet();const d2=$('exams').querySelector(`[data-m="${m.id}"]`);if(d2)d2.open=true;scrollTo(0,y);toast(m.score.on?'打勾时会让你填分数':'这项不记分数了');return}
+    m.score[sf]=sf==='parts'?e.target.value:Math.max(0,Math.min(100,+e.target.value||0));saveAll();toast('已保存');return}
   const pf=e.target.dataset.pf;if(pf){const det=e.target.closest('[data-m]'),m=ex.mats.find(x=>x.id===det.dataset.m),i=+e.target.closest('[data-pi]').dataset.pi;
     m.phases[i][pf]=pf==='from'?e.target.value:Math.max(0,+e.target.value||0);saveAll();S=schedule();toast('已保存，计划已重新安排');return}
   const det=e.target.closest('[data-m]'),f=e.target.dataset.f;if(det&&f){const m=ex.mats.find(x=>x.id===det.dataset.m);
@@ -479,7 +566,7 @@ $('exams').addEventListener('click',e=>{
 $('prog').addEventListener('click',e=>{const b=e.target.closest('[data-apply]');if(!b)return;e.preventDefault();
   const m=matOf(b.dataset.apply),T=JSON.parse(b.dataset.v);Object.assign(m,{wd:T[0].wd,sa:T[0].sa,su:T[0].su,phases:T.slice(1)});saveAll();S=schedule();render();toast('已改好，计划重新排了')});
 $('addExam').addEventListener('click',()=>{const id='e'+Date.now(),start=TODAY;CFG.exams.push({id,name:'新的考试',start,date:addD(start,90),color:COLORS[CFG.exams.length%COLORS.length],mats:[]});saveAll();render();toast('已添加，改一下名字和日期')});
-$('exp').addEventListener('click',()=>{const s=JSON.stringify({app:'review2',CFG,LOG,OFF,SWAP,EXTRA,MOVES});$('bkt').value=s;navigator.clipboard?.writeText(s).then(()=>toast('备份已复制'),()=>toast('请手动复制下面的内容'))});
+$('exp').addEventListener('click',()=>{BK=TODAY;ls.set('rp_bk',BK);const s=JSON.stringify({app:'review2',CFG,LOG,OFF,SWAP,EXTRA,MOVES});$('bkt').value=s;navigator.clipboard?.writeText(s).then(()=>toast('备份已复制'),()=>toast('请手动复制下面的内容'))});
 $('imp').addEventListener('click',()=>{try{const d=JSON.parse($('bkt').value.trim());if(d.app!=='review2')throw 0;CFG=d.CFG;LOG=d.LOG||[];OFF=d.OFF||[];SWAP=d.SWAP||[];EXTRA=d.EXTRA||[];MOVES=d.MOVES||[];saveAll();$('bkt').value='';render();toast('已恢复')}catch(e){toast('备份内容格式不对')}});
 $('reset').addEventListener('click',e=>{const b=e.target;if(b.dataset.arm!=='1'){b.dataset.arm='1';b.textContent='再点一次确认（打勾记录会保留）';return}
   CFG=JSON.parse(JSON.stringify(DEFAULT));saveAll();render();b.dataset.arm='';b.textContent='恢复成默认计划';toast('已恢复成默认计划')});
