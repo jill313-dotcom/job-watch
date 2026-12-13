@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-12 18:50",
+ "lastChecked": "2026-12-13 09:31",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": ""
+   "note": "1 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -42,7 +42,7 @@
    "id": "kpmg",
    "name": "KPMG 삼정",
    "status": "ok",
-   "note": ""
+   "note": "列表读不到"
   },
   {
    "id": "toss",
@@ -1909,70 +1909,6 @@
  ],
  "log": [
   {
-   "time": "2026-12-06 13:42",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-06 13:42",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 13:42",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 13:42",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 13:42",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 13:42",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 14:12",
-   "source": "사람인",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 14:12",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
    "time": "2026-12-06 14:12",
    "source": "금융투자협회（经 Telegram）",
    "checked": 0,
@@ -3102,6 +3038,70 @@
   },
   {
    "time": "2026-12-12 18:50",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-13 09:31",
+   "source": "사람인",
+   "checked": 2,
+   "hits": 0,
+   "status": "ok",
+   "note": "1 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-13 09:31",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-13 09:31",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-13 09:31",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-13 09:31",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-13 09:31",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-13 09:31",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "列表读不到"
+  },
+  {
+   "time": "2026-12-13 09:31",
    "source": "토스",
    "checked": 0,
    "hits": 0,
