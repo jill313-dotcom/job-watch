@@ -1,5 +1,5 @@
 {
- "lastChecked": "2026-12-13 18:59",
+ "lastChecked": "2026-12-14 09:23",
  "since": "2026-12-03",
  "sources": [
   {
@@ -1589,6 +1589,15 @@
    "deadline": "2027-01-12",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826755",
    "found": "2026-12-13 18:59"
+  },
+  {
+   "source": "사람인",
+   "title": "[은평·구파발] 아너스은평본부 보험설계사 모집 (신입·경력)",
+   "company": "인카금융서비스수도권아너스사업단",
+   "date": "2026-12-13",
+   "deadline": "2027-01-12",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827060",
+   "found": "2026-12-14 09:23"
   }
  ],
  "matches": [
@@ -1928,73 +1937,38 @@
    "snippet": "러 직원 채용 📋 주요업무 • · 고객 응대 및 환전 서비스 : 외국인 관광객 및 내국인을 대상으로 한 빠르고 정확한 환전 서비스 제공",
    "deadline": "2027-01-12",
    "found": "2026-12-13 13:17"
+  },
+  {
+   "source": "사람인",
+   "title": "(주)캐시멜로에서 서비스 운영팀(고객관리)을 모집합니다.",
+   "company": "(주)캐시멜로",
+   "date": "2026-12-13",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827173",
+   "keywords": [
+    "해외",
+    "글로벌"
+   ],
+   "snippet": "다. 📋 주요업무 • 고객 비대면 상담(CS) • 매출 집계 • 해외 파트너 관리(영문) - 자금세탁방지 업무 - 서비스 관리 (기능",
+   "deadline": "2027-01-12",
+   "found": "2026-12-14 09:23"
+  },
+  {
+   "source": "토스",
+   "title": "채용 이벤트",
+   "company": "토스",
+   "date": "2026-12-14",
+   "period": "",
+   "url": "https://toss.im/career/job-detail?job_id=8232299003",
+   "keywords": [
+    "글로벌"
+   ],
+   "snippet": "er (금융데이터/재무) AI Info & Data Silo에서 글로벌 재무,공시,실적,경제지표,시세 등 다양한 금융 데이터의 파이프라",
+   "deadline": "",
+   "found": "2026-12-14 09:23"
   }
  ],
  "log": [
-  {
-   "time": "2026-12-06 18:19",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-06 18:19",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 18:19",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 18:19",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 18:19",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-06 18:19",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-07 09:13",
-   "source": "사람인",
-   "checked": 21,
-   "hits": 0,
-   "status": "ok",
-   "note": "3 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-07 09:13",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-07 09:13",
    "source": "금융투자협회（经 Telegram）",
@@ -3128,6 +3102,70 @@
    "source": "토스",
    "checked": 0,
    "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-14 09:23",
+   "source": "사람인",
+   "checked": 14,
+   "hits": 1,
+   "status": "ok",
+   "note": "1 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-14 09:23",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-14 09:23",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-14 09:23",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-14 09:23",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-14 09:23",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-14 09:23",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "列表读不到"
+  },
+  {
+   "time": "2026-12-14 09:23",
+   "source": "토스",
+   "checked": 1,
+   "hits": 1,
    "status": "ok",
    "note": "正常"
   }
