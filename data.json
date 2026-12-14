@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-14 09:23",
+ "lastChecked": "2026-12-14 13:15",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "1 条正文打不开，只按列表文字判断"
+   "note": "4 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -1598,6 +1598,105 @@
    "deadline": "2027-01-12",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827060",
    "found": "2026-12-14 09:23"
+  },
+  {
+   "source": "사람인",
+   "title": "렌터카 차량관리 전문상담 계약직 신입/경력 채용[케이카 K Car]",
+   "company": "케이지모빌리티플랫폼(주)",
+   "date": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832413",
+   "found": "2026-12-14 13:15"
+  },
+  {
+   "source": "사람인",
+   "title": "[구로디지털단지역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)엔씨파이낸스대부",
+   "date": "2026-12-14",
+   "deadline": "2027-01-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832294",
+   "found": "2026-12-14 13:15"
+  },
+  {
+   "source": "사람인",
+   "title": "[구로디지털단지역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)넥스젠파이낸스대부",
+   "date": "2026-12-14",
+   "deadline": "2027-01-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832271",
+   "found": "2026-12-14 13:15"
+  },
+  {
+   "source": "사람인",
+   "title": "강남의 중심에 위치한 강남부동산에서 제대로 중개하실뿐",
+   "company": "케이탑부동산중개사사무소",
+   "date": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831955",
+   "found": "2026-12-14 13:15"
+  },
+  {
+   "source": "사람인",
+   "title": "재무기획팀 신입/경력사원 모집(육아휴직 대체인력)",
+   "company": "(주)한빛자산관리대부",
+   "date": "2026-12-14",
+   "deadline": "2027-01-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55831853",
+   "found": "2026-12-14 13:15"
+  },
+  {
+   "source": "사람인",
+   "title": "[토스인슈어런스] 토스앱 인입고객상담 (신입환영)",
+   "company": "토스인슈어런스(주)",
+   "date": "2026-12-14",
+   "deadline": "2027-01-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55830015",
+   "found": "2026-12-14 13:15"
+  },
+  {
+   "source": "사람인",
+   "title": "12/29(화) 법인컨설턴트 직무설명회 참석",
+   "company": "삼성생명보험(주)",
+   "date": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829635",
+   "found": "2026-12-14 13:15"
+  },
+  {
+   "source": "사람인",
+   "title": "기업보험 컨설턴트 GFC / 금융복합 컨설턴트 SFP (전국 각 지역)",
+   "company": "삼성생명보험(주)",
+   "date": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829618",
+   "found": "2026-12-14 13:15"
+  },
+  {
+   "source": "사람인",
+   "title": "롯데손해보험/영등포구청역 보험금 정보입력",
+   "company": "하이드림손해사정(주)",
+   "date": "2026-12-14",
+   "deadline": "2027-01-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829177",
+   "found": "2026-12-14 13:15"
+  },
+  {
+   "source": "사람인",
+   "title": "크나우프 석고보드 담당자 모집(Sales/Finance)",
+   "company": "크나우프석고보드(주)",
+   "date": "2026-12-14",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55828552",
+   "found": "2026-12-14 13:15"
+  },
+  {
+   "source": "EY 한영",
+   "title": "감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력]",
+   "company": "EY한영",
+   "date": "2026-12-14",
+   "deadline": "2026-12-20",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169",
+   "found": "2026-12-14 13:15"
   }
  ],
  "matches": [
@@ -1969,70 +2068,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-07 09:13",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-07 09:13",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-07 09:13",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-07 09:13",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-07 09:13",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-07 09:13",
-   "source": "토스",
-   "checked": 1,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-07 12:37",
-   "source": "사람인",
-   "checked": 51,
-   "hits": 0,
-   "status": "ok",
-   "note": "9 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-07 12:37",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-07 12:37",
    "source": "금융투자협회（经 Telegram）",
@@ -3166,6 +3201,70 @@
    "source": "토스",
    "checked": 1,
    "hits": 1,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-14 13:15",
+   "source": "사람인",
+   "checked": 26,
+   "hits": 0,
+   "status": "ok",
+   "note": "4 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-14 13:15",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-14 13:15",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-14 13:15",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-14 13:15",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-14 13:15",
+   "source": "EY 한영",
+   "checked": 1,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-14 13:15",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "列表读不到"
+  },
+  {
+   "time": "2026-12-14 13:15",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
    "status": "ok",
    "note": "正常"
   }
