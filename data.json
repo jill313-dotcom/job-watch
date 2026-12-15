@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-15 13:07",
+ "lastChecked": "2026-12-15 19:18",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "9 条正文打不开，只按列表文字判断"
+   "note": "10 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -417,6 +417,33 @@
    "deadline": "",
    "url": "https://www.pwc.com/kr/ko/career/experienced/r261214-1.html",
    "found": "2026-12-15 09:39"
+  },
+  {
+   "source": "Telegram · KrFinJobPostings",
+   "title": "에스브이인베스트먼트(주) 바이오∙헬스케어실 투자심사 인턴 채용",
+   "company": "",
+   "date": "2026-12-15",
+   "deadline": "",
+   "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&amp;a_cd=7&amp;a_item=0&amp;sm=3_2&amp;keyfield=&amp;key=&amp;page=1&amp;type=R&amp;po_no=3454",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "Telegram · KrFinJobPostings",
+   "title": "[Macquarie Group] Off-cycle Intern - Real Assets",
+   "company": "Macquarie Group",
+   "date": "2026-12-15",
+   "deadline": "",
+   "url": "https://www.linkedin.com/jobs/view/4500377314",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "Telegram · KrFinJobPostings",
+   "title": "[MUFG] Global Corporate Banking Intern",
+   "company": "MUFG",
+   "date": "2026-12-15",
+   "deadline": "",
+   "url": "https://www.linkedin.com/jobs/view/4501987447",
+   "found": "2026-12-15 19:18"
   }
  ],
  "newgrads": [
@@ -1922,6 +1949,114 @@
    "deadline": "2027-01-14",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842041",
    "found": "2026-12-15 13:07"
+  },
+  {
+   "source": "사람인",
+   "title": "[심야-근무/1일-근무/2일-휴무] 카뱅 이용관련 상담 (콜//채팅)",
+   "company": "좋은일자리센터",
+   "date": "2026-12-15",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847745",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "손해사정 (재물보험 및 배상책임 ) 조사자 채용",
+   "company": "진손해사정(주)",
+   "date": "2026-12-15",
+   "deadline": "2027-01-14",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847551",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "[NH농협카드-순수 인바운드 상담][높은-각종 지원금 및 축하금)",
+   "company": "좋은일자리센터",
+   "date": "2026-12-15",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847550",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "[마포역]시설및골프장 등 구내치료비 보험금지급서면심사직 채용",
+   "company": "(주)이음앤",
+   "date": "2026-12-15",
+   "deadline": "2026-12-30",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846920",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "[서울/중구] (주)국제손해사정 본사 신종/특종보험 채용(정규직)",
+   "company": "(주)국제손해사정",
+   "date": "2026-12-15",
+   "deadline": "2027-01-14",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846108",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "재물보험, 정책보험, 배상책임(대인/대물)보험 현장조사, 서면심사 신입 및 경력 모집",
+   "company": "탑손해사정(주)",
+   "date": "2026-12-15",
+   "deadline": "2027-01-06",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843269",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "펀드회계 신입직원 채용",
+   "company": "한국펀드파트너스(주)",
+   "date": "2026-12-15",
+   "deadline": "2026-12-27",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842448",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "[마포역/정규직/주5일]재물,배상책임보험금지급 서면심사직 모집",
+   "company": "(주)이음앤",
+   "date": "2026-12-15",
+   "deadline": "2026-12-30",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842061",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "2027년 한화생명 신입 특별채용(경영지원)",
+   "company": "한화생명보험(주)",
+   "date": "2026-12-15",
+   "deadline": "2027-01-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55840943",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "2027년 한화생명 신입 특별채용(보험계리)",
+   "company": "한화생명보험(주)",
+   "date": "2026-12-15",
+   "deadline": "2027-01-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55840900",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "2027년 한화생명 신입 특별채용(상품개발)",
+   "company": "한화생명보험(주)",
+   "date": "2026-12-15",
+   "deadline": "2027-01-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55840568",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "2027년 한화생명 신입 특별채용(제휴영업)",
+   "company": "한화생명보험(주)",
+   "date": "2026-12-15",
+   "deadline": "2027-01-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55840567",
+   "found": "2026-12-15 19:18"
   }
  ],
  "matches": [
@@ -2363,73 +2498,79 @@
    "snippet": "1. 모집부문 및 자격요건 모집부문 - 우리카드 FDS센터 금융 해외결제건 조사담당자 모집 담당업무 ㅇ 고객 해외 이용(결제)건 조사",
    "deadline": "2026-12-30",
    "found": "2026-12-15 13:07"
+  },
+  {
+   "source": "사람인",
+   "title": "손해사정 (재물보험 및 배상책임 ) 조사자 채용",
+   "company": "진손해사정(주)",
+   "date": "2026-12-15",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55847551",
+   "keywords": [
+    "해외"
+   ],
+   "snippet": "어능통자, 해당직무 인턴경력, 컴퓨터활용능력 우수, 인근거주자, 해외근무 가능자, 운전가능자, 차량소지자, 해당직무 알바경험, 해당직",
+   "deadline": "2027-01-14",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "[서울/중구] (주)국제손해사정 본사 신종/특종보험 채용(정규직)",
+   "company": "(주)국제손해사정",
+   "date": "2026-12-15",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846108",
+   "keywords": [
+    "해외"
+   ],
+   "snippet": "4년제 대학교 졸업자 또는 졸업예정자 - 에 결격사유가 없는 자(해외보험사고진행가능) -남성의 경우 병역필 또는 면제자 우대사항 -상",
+   "deadline": "2027-01-14",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "사람인",
+   "title": "펀드회계 신입직원 채용",
+   "company": "한국펀드파트너스(주)",
+   "date": "2026-12-15",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842448",
+   "keywords": [
+    "해외"
+   ],
+   "snippet": "채용 📋 주요업무 - 펀드의 회계처리 및 기준가격 산출 • 국내/해외 투자펀드, ETF, 부동산펀드, REITS, 헤지펀드 등 - 펀",
+   "deadline": "2026-12-27",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "Telegram · KrFinJobPostings",
+   "title": "[Macquarie Group] Off-cycle Intern - Real Assets",
+   "company": "Macquarie Group",
+   "date": "2026-12-15",
+   "period": "",
+   "url": "https://www.linkedin.com/jobs/view/4500377314",
+   "keywords": [
+    "Intern"
+   ],
+   "snippet": "[Macquarie Group] Off-cycle Intern - Real Assets",
+   "deadline": "",
+   "found": "2026-12-15 19:18"
+  },
+  {
+   "source": "Telegram · KrFinJobPostings",
+   "title": "[MUFG] Global Corporate Banking Intern",
+   "company": "MUFG",
+   "date": "2026-12-15",
+   "period": "",
+   "url": "https://www.linkedin.com/jobs/view/4501987447",
+   "keywords": [
+    "Intern"
+   ],
+   "snippet": "[MUFG] Global Corporate Banking Intern",
+   "deadline": "",
+   "found": "2026-12-15 19:18"
   }
  ],
  "log": [
-  {
-   "time": "2026-12-08 12:36",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-08 12:36",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "error",
-   "note": "读取失败：ConnectTimeout"
-  },
-  {
-   "time": "2026-12-08 12:36",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-08 12:36",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-08 12:36",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-08 12:36",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-08 18:43",
-   "source": "사람인",
-   "checked": 68,
-   "hits": 2,
-   "status": "ok",
-   "note": "10 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-08 18:43",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 28,
-   "hits": 2,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-08 18:43",
    "source": "금융투자협회（经 Telegram）",
@@ -3560,6 +3701,70 @@
   },
   {
    "time": "2026-12-15 13:07",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-15 19:18",
+   "source": "사람인",
+   "checked": 51,
+   "hits": 3,
+   "status": "ok",
+   "note": "10 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-15 19:18",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 36,
+   "hits": 3,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-15 19:18",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 24,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-15 19:18",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-15 19:18",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-15 19:18",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-15 19:18",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "列表读不到"
+  },
+  {
+   "time": "2026-12-15 19:18",
    "source": "토스",
    "checked": 0,
    "hits": 0,
