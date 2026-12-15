@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-15 09:39",
+ "lastChecked": "2026-12-15 13:07",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "1 条正文打不开，只按列表文字判断"
+   "note": "9 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -1895,6 +1895,33 @@
    "deadline": "2027-01-12",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826201",
    "found": "2026-12-15 09:39"
+  },
+  {
+   "source": "사람인",
+   "title": "종병영업, 약사팀, 개발팀, 제제연구2팀, 제제연구1팀, QC팀, QA팀 채용",
+   "company": "대화제약(주)",
+   "date": "2026-12-15",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843389",
+   "found": "2026-12-15 13:07"
+  },
+  {
+   "source": "사람인",
+   "title": "[신입가능/이직률낮음] 우리카드 FDS센터 조사 담당자 채용",
+   "company": "(주)케이티아이에스",
+   "date": "2026-12-15",
+   "deadline": "2026-12-30",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842362",
+   "found": "2026-12-15 13:07"
+  },
+  {
+   "source": "사람인",
+   "title": "[서울]토탈손해사정 한화손보 서면심사[경력/신입]",
+   "company": "토탈손해사정(주)",
+   "date": "2026-12-15",
+   "deadline": "2027-01-14",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842041",
+   "found": "2026-12-15 13:07"
   }
  ],
  "matches": [
@@ -2307,73 +2334,38 @@
    "snippet": "규 사업개발 업무 지원 Cross-border Business: 해외 진출, JV 설립·운영 및 PMI 관련 업무 지원 Private",
    "deadline": "",
    "found": "2026-12-15 09:39"
+  },
+  {
+   "source": "사람인",
+   "title": "종병영업, 약사팀, 개발팀, 제제연구2팀, 제제연구1팀, QC팀, QA팀 채용",
+   "company": "대화제약(주)",
+   "date": "2026-12-15",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843389",
+   "keywords": [
+    "해외",
+    "글로벌"
+   ],
+   "snippet": "이와 관련한 분석 및 시험 ㆍ제품개발(TDS 및 ODF업무) ㆍ해외 등록 업무 ㆍ특허 등록 및 연구용 시약관리 등 기타업무 제제연구",
+   "deadline": "",
+   "found": "2026-12-15 13:07"
+  },
+  {
+   "source": "사람인",
+   "title": "[신입가능/이직률낮음] 우리카드 FDS센터 조사 담당자 채용",
+   "company": "(주)케이티아이에스",
+   "date": "2026-12-15",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842362",
+   "keywords": [
+    "해외"
+   ],
+   "snippet": "1. 모집부문 및 자격요건 모집부문 - 우리카드 FDS센터 금융 해외결제건 조사담당자 모집 담당업무 ㅇ 고객 해외 이용(결제)건 조사",
+   "deadline": "2026-12-30",
+   "found": "2026-12-15 13:07"
   }
  ],
  "log": [
-  {
-   "time": "2026-12-08 09:18",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-08 09:18",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-08 09:18",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-08 09:18",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-08 09:18",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-08 09:18",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-08 12:36",
-   "source": "사람인",
-   "checked": 0,
-   "hits": 0,
-   "status": "error",
-   "note": "读取失败：ConnectTimeout"
-  },
-  {
-   "time": "2026-12-08 12:36",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-08 12:36",
    "source": "금융투자협회（经 Telegram）",
@@ -3504,6 +3496,70 @@
   },
   {
    "time": "2026-12-15 09:39",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-15 13:07",
+   "source": "사람인",
+   "checked": 36,
+   "hits": 2,
+   "status": "ok",
+   "note": "9 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-15 13:07",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-15 13:07",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-15 13:07",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-15 13:07",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-15 13:07",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-15 13:07",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "列表读不到"
+  },
+  {
+   "time": "2026-12-15 13:07",
    "source": "토스",
    "checked": 0,
    "hits": 0,
