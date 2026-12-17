@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-17 08:57",
+ "lastChecked": "2026-12-17 12:15",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "4 条正文打不开，只按列表文字判断"
+   "note": "9 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -23,8 +23,8 @@
   {
    "id": "deloitte",
    "name": "Deloitte 안진",
-   "status": "ok",
-   "note": ""
+   "status": "error",
+   "note": "读取失败：ConnectTimeout"
   },
   {
    "id": "pwc",
@@ -462,6 +462,15 @@
    "deadline": "2027-01-15",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55861113",
    "found": "2026-12-17 08:57"
+  },
+  {
+   "source": "사람인",
+   "title": "[부국증권] 금융투자솔루션부 신입직원(인턴) 채용공고",
+   "company": "부국증권(주)",
+   "date": "2026-12-17",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866245",
+   "found": "2026-12-17 12:15"
   }
  ],
  "newgrads": [
@@ -2246,6 +2255,78 @@
    "deadline": "2027-01-15",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55860266",
    "found": "2026-12-17 08:57"
+  },
+  {
+   "source": "사람인",
+   "title": "[부국증권] 금융투자솔루션부 신입직원(인턴) 채용공고",
+   "company": "부국증권(주)",
+   "date": "2026-12-17",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866245",
+   "found": "2026-12-17 12:15"
+  },
+  {
+   "source": "사람인",
+   "title": "[마포역/정규/주5일]재물,배상책임보험금지급 서면심사직 채용",
+   "company": "(주)이음앤",
+   "date": "2026-12-17",
+   "deadline": "2027-01-01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866244",
+   "found": "2026-12-17 12:15"
+  },
+  {
+   "source": "사람인",
+   "title": "[삼성화재금융서비스] 하이브리드 신입&amp;경력 모집합니다.",
+   "company": "(주)삼성화재금융서비스보험대리점",
+   "date": "2026-12-17",
+   "deadline": "2027-01-16",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866109",
+   "found": "2026-12-17 12:15"
+  },
+  {
+   "source": "사람인",
+   "title": "손해사정사(4종, 신체) 채용",
+   "company": "(주)에이엑스손해사정법인",
+   "date": "2026-12-17",
+   "deadline": "2027-02-15",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865965",
+   "found": "2026-12-17 12:15"
+  },
+  {
+   "source": "사람인",
+   "title": "인카금융서비스(주) 신입/경력 설계사 모집",
+   "company": "인카금융서비스(주)",
+   "date": "2026-12-17",
+   "deadline": "2027-01-16",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865596",
+   "found": "2026-12-17 12:15"
+  },
+  {
+   "source": "사람인",
+   "title": "씨엔티테크(주) AC6팀 액셀러레이터 (신입/경력) 모집",
+   "company": "씨엔티테크(주)",
+   "date": "2026-12-17",
+   "deadline": "2027-01-16",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864560",
+   "found": "2026-12-17 12:15"
+  },
+  {
+   "source": "사람인",
+   "title": "오전10시-오후5시[TM센터]메리츠화재 본사상담원모집-신입/경력",
+   "company": "레츠워크",
+   "date": "2026-12-17",
+   "deadline": "2026-12-18",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55863903",
+   "found": "2026-12-17 12:15"
+  },
+  {
+   "source": "사람인",
+   "title": "오전10시-오후5시[강동역센터]AIA생명 직영상담원모집-신입/경력",
+   "company": "레츠워크",
+   "date": "2026-12-17",
+   "deadline": "2026-12-18",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55863880",
+   "found": "2026-12-17 12:15"
   }
  ],
  "matches": [
@@ -2801,73 +2882,37 @@
    "snippet": "대학졸업(2·3년제) 이상 우대사항 운용전문인력 · 영어·일본어·중국어 어학능력 우수자 고용형태 정규직(수습 3개월) 또는 계약직 1",
    "deadline": "2026-12-18",
    "found": "2026-12-17 08:57"
+  },
+  {
+   "source": "사람인",
+   "title": "글로벌 리서치팀 RA",
+   "company": "(주)블랙퀀트에쿼티",
+   "date": "2026-12-17",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866706",
+   "keywords": [
+    "글로벌"
+   ],
+   "snippet": "글로벌 리서치팀 RA 글로벌 리서치팀 RA 모집분야 글로벌 리서치팀 R",
+   "deadline": "2027-01-16",
+   "found": "2026-12-17 12:15"
+  },
+  {
+   "source": "사람인",
+   "title": "[대형저축은행] 외국인대출 영업·상담 (스리랑카·베트남 등)",
+   "company": "(주)링크앤스카우트 관심기업 등록 헤드헌팅",
+   "date": "2026-12-17",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865508",
+   "keywords": [
+    "외국인"
+   ],
+   "snippet": "[대형저축은행] 외국인대출 영업·상담 (스리랑카·베트남 등) [대형저축은행] 외국인대출",
+   "deadline": "2027-01-01",
+   "found": "2026-12-17 12:15"
   }
  ],
  "log": [
-  {
-   "time": "2026-12-10 09:33",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-10 09:33",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-10 09:33",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-10 09:33",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-10 09:33",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-10 09:33",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-10 19:23",
-   "source": "사람인",
-   "checked": 53,
-   "hits": 1,
-   "status": "ok",
-   "note": "11 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-10 19:23",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 37,
-   "hits": 1,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-10 19:23",
    "source": "금융투자협회（经 Telegram）",
@@ -3998,6 +4043,70 @@
   },
   {
    "time": "2026-12-17 08:57",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-17 12:15",
+   "source": "사람인",
+   "checked": 37,
+   "hits": 2,
+   "status": "ok",
+   "note": "9 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-17 12:15",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-17 12:15",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-17 12:15",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：ConnectTimeout"
+  },
+  {
+   "time": "2026-12-17 12:15",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-17 12:15",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-17 12:15",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "列表读不到"
+  },
+  {
+   "time": "2026-12-17 12:15",
    "source": "토스",
    "checked": 0,
    "hits": 0,
