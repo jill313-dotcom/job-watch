@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-18 12:16",
+ "lastChecked": "2026-12-18 18:12",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "6 条正文打不开，只按列表文字判断"
+   "note": "13 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -543,6 +543,42 @@
    "deadline": "",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43603&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
    "found": "2026-12-17 18:16"
+  },
+  {
+   "source": "사람인",
+   "title": "독립리서치 밸류파인더 리서치 인턴 채용 공고",
+   "company": "(주)독립리서치밸류파인더",
+   "date": "2026-12-18",
+   "deadline": "2027-01-07",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878476",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "Deloitte 안진",
+   "title": "경영자문부문 Monitor Deloitte M&A 프로젝트 인턴",
+   "company": "딜로이트",
+   "date": "2026-12-18",
+   "deadline": "2027-01-14",
+   "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5273",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "EY 한영",
+   "title": "EY Parthenon VCS팀(Value Creation Strategy)채용 전환형 인턴",
+   "company": "EY한영",
+   "date": "2026-12-18",
+   "deadline": "2026-12-27",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137870",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "EY 한영",
+   "title": "컨설팅부문 EMP팀 AI 인턴",
+   "company": "EY한영",
+   "date": "2026-12-18",
+   "deadline": "2026-12-27",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917",
+   "found": "2026-12-18 18:12"
   }
  ],
  "newgrads": [
@@ -2516,6 +2552,105 @@
    "deadline": "",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874738",
    "found": "2026-12-18 12:16"
+  },
+  {
+   "source": "사람인",
+   "title": "[여의도역/일4시간/신입가능/3개월단기] 대기업 사무행정 채용",
+   "company": "(주)사람인에이치에스",
+   "date": "2026-12-18",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55880599",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "사람인",
+   "title": "부동산중개법인 소속 공인중개사 채용 [경력무관]",
+   "company": "스타리얼티 부동산 중개법인",
+   "date": "2026-12-18",
+   "deadline": "2026-12-28",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55880005",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "사람인",
+   "title": "공휴일있는주 주4일 근무 수유역치과 데스크 코디네이터 구인",
+   "company": "연세고운미소치과의원",
+   "date": "2026-12-18",
+   "deadline": "2027-02-16",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879910",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "사람인",
+   "title": "[부동산중개/빌딩]알파카부동산 채용- 소속공인중개사, 중개보조",
+   "company": "(주)알파카부동산중개법인",
+   "date": "2026-12-18",
+   "deadline": "2027-01-17",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879874",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "사람인",
+   "title": "손해사정사/손해사정보조인 신입/경력(우대) - 모두손해사정법인",
+   "company": "모두손해사정 주식회사",
+   "date": "2026-12-18",
+   "deadline": "2027-01-17",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879200",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "사람인",
+   "title": "재개발 재건축 (도시)정비사업 신입, 경력 채용합니다.",
+   "company": "(주)다인에이드",
+   "date": "2026-12-18",
+   "deadline": "2027-01-17",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55879118",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "사람인",
+   "title": "[신입 가능 / 전환금 100만원 ] 수학·영어 학습관리 선생님",
+   "company": "아이헤이트플라잉버그스(주)",
+   "date": "2026-12-18",
+   "deadline": "2027-01-16",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878873",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "사람인",
+   "title": "독립리서치 밸류파인더 리서치 인턴 채용 공고",
+   "company": "(주)독립리서치밸류파인더",
+   "date": "2026-12-18",
+   "deadline": "2027-01-07",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878476",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "사람인",
+   "title": "[업무수월/은행원] 하나은행 서대문구/마포구 소재 텔러 모집",
+   "company": "에이스휴먼파워(주)",
+   "date": "2026-12-18",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55877309",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "사람인",
+   "title": "오전10시-오후5시[서울TM]메리츠화재 본사상담원모집-신입/경력",
+   "company": "레츠워크",
+   "date": "2026-12-18",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874350",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "EY 한영",
+   "title": "컨설팅부문 EMP팀 AI 인턴",
+   "company": "EY한영",
+   "date": "2026-12-18",
+   "deadline": "2026-12-27",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917",
+   "found": "2026-12-18 18:12"
   }
  ],
  "matches": [
@@ -3113,73 +3248,51 @@
    "snippet": "글로벌 은행 업무 지원 ㅣ 신입 가능 ㅣ 서울 중구ㅣ6개월 글로벌 은행",
    "deadline": "2027-01-10",
    "found": "2026-12-17 18:16"
+  },
+  {
+   "source": "사람인",
+   "title": "[신입 가능 / 전환금 100만원 ] 수학·영어 학습관리 선생님",
+   "company": "아이헤이트플라잉버그스(주)",
+   "date": "2026-12-18",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878873",
+   "keywords": [
+    "해외"
+   ],
+   "snippet": "무·직업 > 해상무역 선택 : 영업·판매·무역 > 직무·직업 > 해외시장개척 선택 : 영업·판매·무역 > 직무·직업 > 해외영업 선택",
+   "deadline": "2027-01-16",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "Telegram · KrFinJobPostings",
+   "title": "[Societe Generale] 2027 H1 Société Générale Korea Trainee",
+   "company": "Societe Generale",
+   "date": "2026-12-18",
+   "period": "",
+   "url": "https://www.linkedin.com/jobs/view/4479290790",
+   "keywords": [
+    "Trainee"
+   ],
+   "snippet": "ale] 2027 H1 Société Générale Korea Trainee",
+   "deadline": "",
+   "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "EY 한영",
+   "title": "컨설팅부문 EMP팀 AI 인턴",
+   "company": "EY한영",
+   "date": "2026-12-18",
+   "period": "",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917",
+   "keywords": [
+    "글로벌"
+   ],
+   "snippet": "정규전환 검토 대상) [인턴십을 통해 경험할 수 있는 업무] - 글로벌 HR 솔루션(SAP SuccessFactors) 구축 및 기업",
+   "deadline": "2026-12-27",
+   "found": "2026-12-18 18:12"
   }
  ],
  "log": [
-  {
-   "time": "2026-12-11 19:11",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 26,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-11 19:11",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-11 19:11",
-   "source": "PwC 삼일",
-   "checked": 2,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-11 19:11",
-   "source": "EY 한영",
-   "checked": 4,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-11 19:11",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-11 19:11",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-12 09:24",
-   "source": "사람인",
-   "checked": 5,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-12 09:24",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-12 09:24",
    "source": "금융투자협회（经 Telegram）",
@@ -4310,6 +4423,70 @@
   },
   {
    "time": "2026-12-18 12:16",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-18 18:12",
+   "source": "사람인",
+   "checked": 46,
+   "hits": 1,
+   "status": "ok",
+   "note": "13 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-18 18:12",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 23,
+   "hits": 1,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-18 18:12",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 14,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-18 18:12",
+   "source": "Deloitte 안진",
+   "checked": 1,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-18 18:12",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-18 18:12",
+   "source": "EY 한영",
+   "checked": 3,
+   "hits": 1,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-18 18:12",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "列表读不到"
+  },
+  {
+   "time": "2026-12-18 18:12",
    "source": "토스",
    "checked": 0,
    "hits": 0,
