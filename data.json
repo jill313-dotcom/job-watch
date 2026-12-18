@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-18 08:55",
+ "lastChecked": "2026-12-18 12:16",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": ""
+   "note": "6 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -2453,6 +2453,69 @@
    "deadline": "",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870389",
    "found": "2026-12-18 08:55"
+  },
+  {
+   "source": "사람인",
+   "title": "[은행원] 하나은행 서울시 은평구 / 고양시 덕양구 소재 영업점",
+   "company": "에이스휴먼파워(주)",
+   "date": "2026-12-18",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55877219",
+   "found": "2026-12-18 12:16"
+  },
+  {
+   "source": "사람인",
+   "title": "자동차보험 대물(스피드 보상) 서면심사 신입 및 경력 채용(KB)",
+   "company": "진손해사정(주)",
+   "date": "2026-12-18",
+   "deadline": "2027-01-17",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876936",
+   "found": "2026-12-18 12:16"
+  },
+  {
+   "source": "사람인",
+   "title": "오다스톤인베스트먼트 VC 주니어 투자심사역 모집",
+   "company": "(주)오다스톤인베스트먼트",
+   "date": "2026-12-18",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876447",
+   "found": "2026-12-18 12:16"
+  },
+  {
+   "source": "사람인",
+   "title": "H&amp;T손해사정 흥국화재 정보입력 신입/경력 팀원 채용(서울)",
+   "company": "에이치앤티손해사정(주)",
+   "date": "2026-12-18",
+   "deadline": "2027-01-17",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876387",
+   "found": "2026-12-18 12:16"
+  },
+  {
+   "source": "사람인",
+   "title": "[NICE신용정보] 담보부 NPL 자산관리 담당자(AM) 채용",
+   "company": "나이스신용정보(주)",
+   "date": "2026-12-18",
+   "deadline": "2026-12-28",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876188",
+   "found": "2026-12-18 12:16"
+  },
+  {
+   "source": "사람인",
+   "title": "보험 금융 무경력에서 차세대 금융리더까지",
+   "company": "인카금융서비스(주)",
+   "date": "2026-12-18",
+   "deadline": "2027-01-17",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55875555",
+   "found": "2026-12-18 12:16"
+  },
+  {
+   "source": "사람인",
+   "title": "메리츠화재 손해사정 신체 4종(질병,상해) 보상",
+   "company": "씨엔에스손해사정(주)",
+   "date": "2026-12-18",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874738",
+   "found": "2026-12-18 12:16"
   }
  ],
  "matches": [
@@ -3053,70 +3116,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-11 13:07",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-11 13:07",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-11 13:07",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-11 13:07",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-11 13:07",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-11 13:07",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-11 19:11",
-   "source": "사람인",
-   "checked": 53,
-   "hits": 3,
-   "status": "ok",
-   "note": "10 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-11 19:11",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 37,
-   "hits": 1,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-11 19:11",
    "source": "금융투자협회（经 Telegram）",
@@ -4247,6 +4246,70 @@
   },
   {
    "time": "2026-12-18 08:55",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-18 12:16",
+   "source": "사람인",
+   "checked": 27,
+   "hits": 0,
+   "status": "ok",
+   "note": "6 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-18 12:16",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-18 12:16",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-18 12:16",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-18 12:16",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-18 12:16",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-18 12:16",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "列表读不到"
+  },
+  {
+   "time": "2026-12-18 12:16",
    "source": "토스",
    "checked": 0,
    "hits": 0,
