@@ -1,5 +1,5 @@
 {
- "lastChecked": "2026-12-19 12:12",
+ "lastChecked": "2026-12-19 18:00",
  "since": "2026-12-03",
  "sources": [
   {
@@ -2606,6 +2606,24 @@
    "deadline": "2026-12-27",
    "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917",
    "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "사람인",
+   "title": "삼성화재 기존 보험고객 관리 신입 컨설턴트 모집",
+   "company": "삼성화재해상보험(주)",
+   "date": "2026-12-16",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857247",
+   "found": "2026-12-19 18:00"
+  },
+  {
+   "source": "사람인",
+   "title": "삼성화재 보험가입자 고객관리 신입 컨설턴트 모집",
+   "company": "삼성화재해상보험(주)",
+   "date": "2026-12-16",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857150",
+   "found": "2026-12-19 18:00"
   }
  ],
  "matches": [
@@ -3248,70 +3266,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-13 09:31",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-13 09:31",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-13 09:31",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-13 09:31",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-13 09:31",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "列表读不到"
-  },
-  {
-   "time": "2026-12-13 09:31",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-13 13:17",
-   "source": "사람인",
-   "checked": 6,
-   "hits": 1,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-13 13:17",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-13 13:17",
    "source": "금융투자협회（经 Telegram）",
@@ -4442,6 +4396,70 @@
   },
   {
    "time": "2026-12-19 12:12",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-19 18:00",
+   "source": "사람인",
+   "checked": 15,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-19 18:00",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-19 18:00",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-19 18:00",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-19 18:00",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-19 18:00",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-19 18:00",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "列表读不到"
+  },
+  {
+   "time": "2026-12-19 18:00",
    "source": "토스",
    "checked": 0,
    "hits": 0,
