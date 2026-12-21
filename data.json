@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-21 09:04",
+ "lastChecked": "2026-12-21 12:21",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": ""
+   "note": "3 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -2543,6 +2543,87 @@
    "deadline": "",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857150",
    "found": "2026-12-19 18:00"
+  },
+  {
+   "source": "사람인",
+   "title": "강남의 중심에 위치한 강남부동산에서 제대로 중개하실뿐",
+   "company": "케이탑부동산중개사사무소",
+   "date": "2026-12-21",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55892278",
+   "found": "2026-12-21 12:21"
+  },
+  {
+   "source": "사람인",
+   "title": "GA대리점 보험설계사 채용 공고",
+   "company": "인카금융서비스(주)",
+   "date": "2026-12-21",
+   "deadline": "2027-01-20",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55892138",
+   "found": "2026-12-21 12:21"
+  },
+  {
+   "source": "사람인",
+   "title": "(주)마이금융파트너 보험영업 채용",
+   "company": "(주)마이금융파트너",
+   "date": "2026-12-21",
+   "deadline": "2027-01-20",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55890789",
+   "found": "2026-12-21 12:21"
+  },
+  {
+   "source": "사람인",
+   "title": "[마포역]시설및골프장 등 구내치료비 보험금지급서면심사직 모집",
+   "company": "(주)이음앤",
+   "date": "2026-12-21",
+   "deadline": "2027-01-05",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55889987",
+   "found": "2026-12-21 12:21"
+  },
+  {
+   "source": "사람인",
+   "title": "[코스닥 금융정보업] 금융데이터 처리 시스템 개발 대리급",
+   "company": "(주)스텝씨",
+   "date": "2026-12-21",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55889823",
+   "found": "2026-12-21 12:21"
+  },
+  {
+   "source": "사람인",
+   "title": "[코스닥 금융정보업] 자산운용 컨설턴트 (시니어급)",
+   "company": "(주)스텝씨",
+   "date": "2026-12-21",
+   "deadline": "2027-01-02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55889779",
+   "found": "2026-12-21 12:21"
+  },
+  {
+   "source": "사람인",
+   "title": "[프라임손해사정] 인보험 신입&amp;경력 현장 조사자 채용[전국]",
+   "company": "프라임화재특종손해사정 (주)",
+   "date": "2026-12-21",
+   "deadline": "2027-01-20",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55889569",
+   "found": "2026-12-21 12:21"
+  },
+  {
+   "source": "사람인",
+   "title": "보험 금융 무경력에서 차세대 금융리더까지",
+   "company": "인카금융서비스(주)",
+   "date": "2026-12-21",
+   "deadline": "2027-01-20",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55889476",
+   "found": "2026-12-21 12:21"
+  },
+  {
+   "source": "사람인",
+   "title": "신입, 경력 재무설계사 모집",
+   "company": "코리아프라이빗웰스(주)",
+   "date": "2026-12-14",
+   "deadline": "2026-12-29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829748",
+   "found": "2026-12-21 12:21"
   }
  ],
  "matches": [
@@ -3182,73 +3263,23 @@
    "snippet": "정규전환 검토 대상) [인턴십을 통해 경험할 수 있는 업무] - 글로벌 HR 솔루션(SAP SuccessFactors) 구축 및 기업",
    "deadline": "2026-12-27",
    "found": "2026-12-18 18:12"
+  },
+  {
+   "source": "사람인",
+   "title": "신입, 경력 재무설계사 모집",
+   "company": "코리아프라이빗웰스(주)",
+   "date": "2026-12-14",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55829748",
+   "keywords": [
+    "글로벌"
+   ],
+   "snippet": "그램 지원 - KPW 코어 아카데미 - 전문 분야 심화 과정 - 글로벌 자산관리 교육 - 하이엔드 마케팅 프로그램 * 상담 및 영업활동",
+   "deadline": "2026-12-29",
+   "found": "2026-12-21 12:21"
   }
  ],
  "log": [
-  {
-   "time": "2026-12-14 19:35",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 33,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-14 19:35",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-14 19:35",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-14 19:35",
-   "source": "EY 한영",
-   "checked": 2,
-   "hits": 1,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-14 19:35",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "列表读不到"
-  },
-  {
-   "time": "2026-12-14 19:35",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-15 09:39",
-   "source": "사람인",
-   "checked": 16,
-   "hits": 0,
-   "status": "ok",
-   "note": "1 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-15 09:39",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-15 09:39",
    "source": "금융투자협회（经 Telegram）",
@@ -4379,6 +4410,70 @@
   },
   {
    "time": "2026-12-21 09:04",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-21 12:21",
+   "source": "사람인",
+   "checked": 26,
+   "hits": 1,
+   "status": "ok",
+   "note": "3 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-21 12:21",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-21 12:21",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-21 12:21",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-21 12:21",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-21 12:21",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-21 12:21",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "列表读不到"
+  },
+  {
+   "time": "2026-12-21 12:21",
    "source": "토스",
    "checked": 0,
    "hits": 0,
