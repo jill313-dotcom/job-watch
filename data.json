@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-22 08:58",
+ "lastChecked": "2026-12-22 12:20",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "2 条正文打不开，只按列表文字判断"
+   "note": "4 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -2759,6 +2759,51 @@
    "deadline": "",
    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&amp;a_cd=7&amp;a_item=0&amp;sm=3_2&amp;keyfield=&amp;key=&amp;page=1&amp;type=R&amp;po_no=3459",
    "found": "2026-12-21 18:28"
+  },
+  {
+   "source": "사람인",
+   "title": "주식회사통사네트워크에서 병원 내 보험 청구 상담·안내 직원을 찾고 있어요",
+   "company": "주식회사통사네트워크",
+   "date": "2026-12-22",
+   "deadline": "2027-01-21",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55904085",
+   "found": "2026-12-22 12:20"
+  },
+  {
+   "source": "사람인",
+   "title": "[신입가능/외국계은행/스펙up/단기] 사무지원 담당 채용",
+   "company": "(주)사람인에이치에스",
+   "date": "2026-12-22",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903245",
+   "found": "2026-12-22 12:20"
+  },
+  {
+   "source": "사람인",
+   "title": "DB금융서비스 보험대리점 본사 신규 채용(업무지원, 준법감시)",
+   "company": "디비금융서비스(주)",
+   "date": "2026-12-22",
+   "deadline": "2026-12-31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55902919",
+   "found": "2026-12-22 12:20"
+  },
+  {
+   "source": "사람인",
+   "title": "[오너부동산-신입 및 경력자] 공인중개사 및 중개보조원 채용",
+   "company": "오너부동산중개",
+   "date": "2026-12-22",
+   "deadline": "2027-01-21",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901593",
+   "found": "2026-12-22 12:20"
+  },
+  {
+   "source": "사람인",
+   "title": "보험 금융 무경력에서 차세대 금융리더까지",
+   "company": "인카금융서비스(주)",
+   "date": "2026-12-22",
+   "deadline": "2027-01-21",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901297",
+   "found": "2026-12-22 12:20"
   }
  ],
  "matches": [
@@ -3458,70 +3503,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-15 19:18",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 24,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-15 19:18",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-15 19:18",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-15 19:18",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-15 19:18",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "列表读不到"
-  },
-  {
-   "time": "2026-12-15 19:18",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-16 09:33",
-   "source": "사람인",
-   "checked": 14,
-   "hits": 0,
-   "status": "ok",
-   "note": "3 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-16 09:33",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-16 09:33",
    "source": "금융투자협회（经 Telegram）",
@@ -4652,6 +4633,70 @@
   },
   {
    "time": "2026-12-22 08:58",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-22 12:20",
+   "source": "사람인",
+   "checked": 19,
+   "hits": 0,
+   "status": "ok",
+   "note": "4 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-22 12:20",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-22 12:20",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-22 12:20",
+   "source": "Deloitte 안진",
+   "checked": 1,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-22 12:20",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-22 12:20",
+   "source": "EY 한영",
+   "checked": 1,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-22 12:20",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：Error"
+  },
+  {
+   "time": "2026-12-22 12:20",
    "source": "토스",
    "checked": 0,
    "hits": 0,
