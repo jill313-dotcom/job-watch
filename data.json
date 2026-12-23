@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-23 12:18",
+ "lastChecked": "2026-12-23 18:14",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "4 条正文打不开，只按列表文字判断"
+   "note": "6 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -23,8 +23,8 @@
   {
    "id": "deloitte",
    "name": "Deloitte 안진",
-   "status": "ok",
-   "note": ""
+   "status": "error",
+   "note": "读取失败：ConnectTimeout"
   },
   {
    "id": "pwc",
@@ -651,6 +651,42 @@
    "deadline": "2027-01-21",
    "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5276",
    "found": "2026-12-23 12:18"
+  },
+  {
+   "source": "금융투자협회（经 Telegram）",
+   "title": "[메리츠대체투자운용(주)] 투자운용본부 채용공고 (인턴, 사원, 대리급 ~27.01.03)",
+   "company": "메리츠대체투자운용(주)",
+   "date": "2026-12-23",
+   "deadline": "",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43677&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
+   "found": "2026-12-23 18:14"
+  },
+  {
+   "source": "금융투자협회（经 Telegram）",
+   "title": "[와이드크릭자산운용] 투자운용부문 PM&IR팀 전환형인턴 채용공고 (~12/31)",
+   "company": "와이드크릭자산운용",
+   "date": "2026-12-23",
+   "deadline": "",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
+   "found": "2026-12-23 18:14"
+  },
+  {
+   "source": "EY 한영",
+   "title": "컨설팅부문 산업 리서치 인턴",
+   "company": "EY한영",
+   "date": "2026-12-23",
+   "deadline": "2026-12-29",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138356",
+   "found": "2026-12-23 18:14"
+  },
+  {
+   "source": "EY 한영",
+   "title": "감사부문 감사지원팀 CoE ADC_Audit 인턴 채용",
+   "company": "EY한영",
+   "date": "2026-12-23",
+   "deadline": "2026-12-30",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138313",
+   "found": "2026-12-23 18:14"
   }
  ],
  "newgrads": [
@@ -3011,6 +3047,60 @@
    "deadline": "2027-01-03",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55907644",
    "found": "2026-12-23 12:18"
+  },
+  {
+   "source": "사람인",
+   "title": "[토스인슈어런스] 보험상담 담당 IA 모집 (신입/경력)",
+   "company": "토스인슈어런스(주)",
+   "date": "2026-12-23",
+   "deadline": "2027-01-22",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55916644",
+   "found": "2026-12-23 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "[강남/야근無/신입가능] 우리금융캐피탈 사무지원 채용",
+   "company": "(주)밸류에이치알",
+   "date": "2026-12-23",
+   "deadline": "2027-01-07",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55915262",
+   "found": "2026-12-23 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "크나우프 석고보드 담당자 모집(Sales/Supply Chain)",
+   "company": "크나우프석고보드(주)",
+   "date": "2026-12-23",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55914834",
+   "found": "2026-12-23 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "[NAVER] D2SF 캠퍼스 파트너(필드 리서치 파트너)(계약)",
+   "company": "네이버(주) 관심기업 등록",
+   "date": "2026-12-23",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55912076",
+   "found": "2026-12-23 18:14"
+  },
+  {
+   "source": "금융투자협회（经 Telegram）",
+   "title": "[리판자산운용] 투자운용본부 신입/경력 직원 채용 (~2027.01.20)",
+   "company": "리판자산운용",
+   "date": "2026-12-23",
+   "deadline": "",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43665&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
+   "found": "2026-12-23 18:14"
+  },
+  {
+   "source": "금융투자협회（经 Telegram）",
+   "title": "[부국증권] 금융솔루션부문 신입직원 채용 공고",
+   "company": "부국증권",
+   "date": "2026-12-23",
+   "deadline": "",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43658&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
+   "found": "2026-12-23 18:14"
   }
  ],
  "matches": [
@@ -3736,73 +3826,23 @@
    "snippet": "유관 부서와 일정 및 후속 조치를 조율할 수 있는 분 우대사항 ㆍ해외 고객사와 영어로 회의를 진행하고 세부 조건을 협의할 수 있는 분",
    "deadline": "2027-01-03",
    "found": "2026-12-23 12:18"
+  },
+  {
+   "source": "사람인",
+   "title": "[NAVER] D2SF 캠퍼스 파트너(필드 리서치 파트너)(계약)",
+   "company": "네이버(주) 관심기업 등록",
+   "date": "2026-12-23",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55912076",
+   "keywords": [
+    "글로벌"
+   ],
+   "snippet": "를 직간접적으로 경험해 보신 분을 찾습니다. • 빠르게 변화하는 글로벌 기술·시장 트렌드에 관심이 많으신 분을 찾습니다. 🏠 근무조건",
+   "deadline": "",
+   "found": "2026-12-23 18:14"
   }
  ],
  "log": [
-  {
-   "time": "2026-12-17 12:15",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-17 12:15",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "error",
-   "note": "读取失败：ConnectTimeout"
-  },
-  {
-   "time": "2026-12-17 12:15",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-17 12:15",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-17 12:15",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "列表读不到"
-  },
-  {
-   "time": "2026-12-17 12:15",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-17 18:16",
-   "source": "사람인",
-   "checked": 57,
-   "hits": 1,
-   "status": "ok",
-   "note": "12 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-17 18:16",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 40,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-17 18:16",
    "source": "금융투자협회（经 Telegram）",
@@ -4933,6 +4973,70 @@
   },
   {
    "time": "2026-12-23 12:18",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-23 18:14",
+   "source": "사람인",
+   "checked": 32,
+   "hits": 1,
+   "status": "ok",
+   "note": "6 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-23 18:14",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 29,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-23 18:14",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 22,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-23 18:14",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：ConnectTimeout"
+  },
+  {
+   "time": "2026-12-23 18:14",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-23 18:14",
+   "source": "EY 한영",
+   "checked": 2,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-23 18:14",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：Error"
+  },
+  {
+   "time": "2026-12-23 18:14",
    "source": "토스",
    "checked": 0,
    "hits": 0,
