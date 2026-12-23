@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-23 08:58",
+ "lastChecked": "2026-12-23 12:18",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "3 条正文打不开，只按列表文字判断"
+   "note": "4 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -642,6 +642,15 @@
    "deadline": "2027-01-21",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55908112",
    "found": "2026-12-23 08:58"
+  },
+  {
+   "source": "Deloitte 안진",
+   "title": "딜로이트 디지털앤파운드리 AI Strategy&Agent Development 전환형 인턴",
+   "company": "딜로이트",
+   "date": "2026-12-23",
+   "deadline": "2027-01-21",
+   "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5276",
+   "found": "2026-12-23 12:18"
   }
  ],
  "newgrads": [
@@ -2966,6 +2975,42 @@
    "deadline": "2027-01-21",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55908032",
    "found": "2026-12-23 08:58"
+  },
+  {
+   "source": "사람인",
+   "title": "[신입가능/월 254만] 롯데카드센터 본점 데스크 사무직",
+   "company": "에이스휴먼파워(주)",
+   "date": "2026-12-23",
+   "deadline": "2027-01-07",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55914221",
+   "found": "2026-12-23 12:18"
+  },
+  {
+   "source": "사람인",
+   "title": "[당산역 / 신입환영 / 영업X] 서울센터 채권관리 신입 및 경력",
+   "company": "(주)대한채권관리대부",
+   "date": "2026-12-23",
+   "deadline": "2027-01-22",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55914109",
+   "found": "2026-12-23 12:18"
+  },
+  {
+   "source": "사람인",
+   "title": "보험 금융 무경력에서 차세대 금융리더까지",
+   "company": "인카금융서비스(주)",
+   "date": "2026-12-23",
+   "deadline": "2027-01-22",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55912520",
+   "found": "2026-12-23 12:18"
+  },
+  {
+   "source": "사람인",
+   "title": "에프앤가이드 각 부문 신입 및 경력사원 모집",
+   "company": "(주)에프앤가이드",
+   "date": "2026-12-22",
+   "deadline": "2027-01-03",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55907644",
+   "found": "2026-12-23 12:18"
   }
  ],
  "matches": [
@@ -3676,73 +3721,24 @@
    "snippet": "[서울역] 일본계 메가 글로벌 은행 M사 영업지원 (금융/사무) 맨파워그룹코리아 채용 [서울역",
    "deadline": "2027-01-21",
    "found": "2026-12-22 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "에프앤가이드 각 부문 신입 및 경력사원 모집",
+   "company": "(주)에프앤가이드",
+   "date": "2026-12-22",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55907644",
+   "keywords": [
+    "해외",
+    "글로벌"
+   ],
+   "snippet": "유관 부서와 일정 및 후속 조치를 조율할 수 있는 분 우대사항 ㆍ해외 고객사와 영어로 회의를 진행하고 세부 조건을 협의할 수 있는 분",
+   "deadline": "2027-01-03",
+   "found": "2026-12-23 12:18"
   }
  ],
  "log": [
-  {
-   "time": "2026-12-17 08:57",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-17 08:57",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-17 08:57",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-17 08:57",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-17 08:57",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "列表读不到"
-  },
-  {
-   "time": "2026-12-17 08:57",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-17 12:15",
-   "source": "사람인",
-   "checked": 37,
-   "hits": 2,
-   "status": "ok",
-   "note": "9 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-17 12:15",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-17 12:15",
    "source": "금융투자협회（经 Telegram）",
@@ -4873,6 +4869,70 @@
   },
   {
    "time": "2026-12-23 08:58",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-23 12:18",
+   "source": "사람인",
+   "checked": 18,
+   "hits": 1,
+   "status": "ok",
+   "note": "4 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-23 12:18",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-23 12:18",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-23 12:18",
+   "source": "Deloitte 안진",
+   "checked": 1,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-23 12:18",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-23 12:18",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-23 12:18",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：Error"
+  },
+  {
+   "time": "2026-12-23 12:18",
    "source": "토스",
    "checked": 0,
    "hits": 0,
