@@ -219,4 +219,42 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 }
 </script>
 </body>
+  <style>
+.nb,.unc{display:inline-block;margin-left:6px;padding:2px 7px;border-radius:99px;background:#e53935;color:#fff;font:700 11px/1.3 Inter,sans-serif;vertical-align:middle}
+.unc:empty{display:none}
+#readAll{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:9;border:0;border-radius:99px;padding:10px 16px;background:#1C6EA4;color:#fff;font:600 13px Inter,sans-serif;cursor:pointer}
+.band{padding-bottom:80px}
+</style>
+<script>
+{
+let seen=new Set();
+try{seen=new Set(JSON.parse(localStorage.getItem('jw_seen')||'[]'))}catch(e){}
+const save=()=>{try{localStorage.setItem('jw_seen',JSON.stringify([...seen]))}catch(e){}};
+const box=a=>a.querySelector('b')||a;
+const key=a=>a.getAttribute('href')+'|'+box(a).firstChild.textContent;
+const links=(root=document)=>[...root.querySelectorAll('.item a, a.row')];
+function mark(){
+  links().forEach(a=>{
+    const b=a.querySelector('.nb');
+    if(seen.has(key(a))){if(b)b.remove()}
+    else if(!b){const s=document.createElement('span');s.className='nb';s.textContent='NEW';box(a).appendChild(s)}
+  });
+  document.querySelectorAll('details.sec').forEach(d=>{
+    let c=d.querySelector('.unc');
+    if(!c){c=document.createElement('span');c.className='unc';d.querySelector('.st').appendChild(c)}
+    const n=links(d).filter(a=>!seen.has(key(a))).length, t=n?n+' 未看':'';
+    if(c.textContent!==t)c.textContent=t;
+  });
+}
+const open=e=>{const a=e.target.closest('.item a, a.row');if(a){seen.add(key(a));save();mark()}};
+document.addEventListener('click',open);
+document.addEventListener('auxclick',open);
+const all=document.createElement('button');
+all.id='readAll';all.type='button';all.textContent='全部标为已读';
+all.onclick=()=>{links().forEach(a=>seen.add(key(a)));save();mark()};
+document.body.appendChild(all);
+new MutationObserver(mark).observe(document.querySelector('.band'),{childList:true,subtree:true});
+mark();
+}
+</script>
 </html>
