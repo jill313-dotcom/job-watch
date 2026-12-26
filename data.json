@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-25 18:12",
+ "lastChecked": "2026-12-26 08:57",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
-   "status": "ok",
-   "note": "1 条正文打不开，只按列表文字判断"
+   "status": "error",
+   "note": "读取失败：ConnectTimeout"
   },
   {
    "id": "telegram",
@@ -23,8 +23,8 @@
   {
    "id": "deloitte",
    "name": "Deloitte 안진",
-   "status": "ok",
-   "note": ""
+   "status": "error",
+   "note": "读取失败：ConnectTimeout"
   },
   {
    "id": "pwc",
@@ -1466,15 +1466,6 @@
   },
   {
    "source": "사람인",
-   "title": "2027년도 농작물 재해보험 조사직 채용 모집",
-   "company": "태양화재특종손해사정(주)",
-   "date": "2026-12-09",
-   "deadline": "2026-12-25",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55795488",
-   "found": "2026-12-09 19:18"
-  },
-  {
-   "source": "사람인",
    "title": "Global Markets Division, Financial Institution Sales, Traine",
    "company": "크레디아그리콜코퍼레이트앤인베스트먼트뱅크",
    "date": "2026-12-10",
@@ -1516,15 +1507,6 @@
    "date": "2026-12-10",
    "deadline": "2027-01-09",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804816",
-   "found": "2026-12-10 19:23"
-  },
-  {
-   "source": "사람인",
-   "title": "[시청]AIA생명 사무직 채용",
-   "company": "아이비커리어(주)",
-   "date": "2026-12-10",
-   "deadline": "2026-12-25",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804673",
    "found": "2026-12-10 19:23"
   },
   {
@@ -4128,70 +4110,6 @@
  ],
  "log": [
   {
-   "time": "2026-12-19 12:12",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-19 12:12",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-19 12:12",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-19 12:12",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-19 12:12",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "列表读不到"
-  },
-  {
-   "time": "2026-12-19 12:12",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-19 18:00",
-   "source": "사람인",
-   "checked": 15,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-19 18:00",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
    "time": "2026-12-19 18:00",
    "source": "금융투자협회（经 Telegram）",
    "checked": 0,
@@ -5321,6 +5239,70 @@
   },
   {
    "time": "2026-12-25 18:12",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-26 08:57",
+   "source": "사람인",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：ConnectTimeout"
+  },
+  {
+   "time": "2026-12-26 08:57",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-26 08:57",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-26 08:57",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：ConnectTimeout"
+  },
+  {
+   "time": "2026-12-26 08:57",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-26 08:57",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-26 08:57",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：Error"
+  },
+  {
+   "time": "2026-12-26 08:57",
    "source": "토스",
    "checked": 0,
    "hits": 0,
