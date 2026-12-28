@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-27 18:08",
+ "lastChecked": "2026-12-28 08:57",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": ""
+   "note": "1 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -23,8 +23,8 @@
   {
    "id": "deloitte",
    "name": "Deloitte 안진",
-   "status": "ok",
-   "note": ""
+   "status": "error",
+   "note": "读取失败：ConnectTimeout"
   },
   {
    "id": "pwc",
@@ -524,24 +524,6 @@
    "date": "2026-12-18",
    "deadline": "2027-01-14",
    "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5273",
-   "found": "2026-12-18 18:12"
-  },
-  {
-   "source": "EY 한영",
-   "title": "EY Parthenon VCS팀(Value Creation Strategy)채용 전환형 인턴",
-   "company": "EY한영",
-   "date": "2026-12-18",
-   "deadline": "2026-12-27",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137870",
-   "found": "2026-12-18 18:12"
-  },
-  {
-   "source": "EY 한영",
-   "title": "컨설팅부문 EMP팀 AI 인턴",
-   "company": "EY한영",
-   "date": "2026-12-18",
-   "deadline": "2026-12-27",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917",
    "found": "2026-12-18 18:12"
   },
   {
@@ -2069,15 +2051,6 @@
   },
   {
    "source": "사람인",
-   "title": "펀드회계 신입직원 채용",
-   "company": "한국펀드파트너스(주)",
-   "date": "2026-12-15",
-   "deadline": "2026-12-27",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842448",
-   "found": "2026-12-15 19:18"
-  },
-  {
-   "source": "사람인",
    "title": "[마포역/정규직/주5일]재물,배상책임보험금지급 서면심사직 모집",
    "company": "(주)이음앤",
    "date": "2026-12-15",
@@ -2209,15 +2182,6 @@
    "date": "2026-12-16",
    "deadline": "2027-01-14",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856635",
-   "found": "2026-12-16 18:22"
-  },
-  {
-   "source": "사람인",
-   "title": "Validation Manager (리스크 적합성 검증)",
-   "company": "토스뱅크(주)",
-   "date": "2026-12-16",
-   "deadline": "2026-12-27",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856634",
    "found": "2026-12-16 18:22"
   },
   {
@@ -2578,15 +2542,6 @@
    "date": "2026-12-18",
    "deadline": "",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55874350",
-   "found": "2026-12-18 18:12"
-  },
-  {
-   "source": "EY 한영",
-   "title": "컨설팅부문 EMP팀 AI 인턴",
-   "company": "EY한영",
-   "date": "2026-12-18",
-   "deadline": "2026-12-27",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917",
    "found": "2026-12-18 18:12"
   },
   {
@@ -3326,6 +3281,24 @@
    "deadline": "2027-02-21",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55912468",
    "found": "2026-12-25 08:58"
+  },
+  {
+   "source": "사람인",
+   "title": "12/29(화) 법인컨설턴트 직무설명회 참석",
+   "company": "삼성생명보험(주)",
+   "date": "2026-12-28",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55937134",
+   "found": "2026-12-28 08:57"
+  },
+  {
+   "source": "사람인",
+   "title": "기업보험 컨설턴트 GFC / 금융복합 컨설턴트 SFP (전국 각 지역)",
+   "company": "삼성생명보험(주)",
+   "date": "2026-12-28",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55937129",
+   "found": "2026-12-28 08:57"
   }
  ],
  "matches": [
@@ -4082,70 +4055,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-21 12:21",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-21 12:21",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-21 12:21",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-21 12:21",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-21 12:21",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "列表读不到"
-  },
-  {
-   "time": "2026-12-21 12:21",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-21 18:28",
-   "source": "사람인",
-   "checked": 45,
-   "hits": 0,
-   "status": "ok",
-   "note": "9 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-21 18:28",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 30,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-21 18:28",
    "source": "금융투자협회（经 Telegram）",
@@ -5276,6 +5185,70 @@
   },
   {
    "time": "2026-12-27 18:08",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-28 08:57",
+   "source": "사람인",
+   "checked": 8,
+   "hits": 0,
+   "status": "ok",
+   "note": "1 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-28 08:57",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-28 08:57",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-28 08:57",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：ConnectTimeout"
+  },
+  {
+   "time": "2026-12-28 08:57",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-28 08:57",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-28 08:57",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：Error"
+  },
+  {
+   "time": "2026-12-28 08:57",
    "source": "토스",
    "checked": 0,
    "hits": 0,
