@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-30 12:22",
+ "lastChecked": "2026-12-30 18:14",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "7 条正文打不开，只按列表文字判断"
+   "note": "5 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -786,6 +786,15 @@
    "deadline": "",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43716&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
    "found": "2026-12-29 18:20"
+  },
+  {
+   "source": "금융투자협회（经 Telegram）",
+   "title": "[피데스자산운용] 투자운용본부(마케팅인력) 채용(채용연계형인턴)",
+   "company": "피데스자산운용",
+   "date": "2026-12-30",
+   "deadline": "",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43741&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
+   "found": "2026-12-30 18:14"
   }
  ],
  "newgrads": [
@@ -3623,6 +3632,114 @@
    "deadline": "",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55875008",
    "found": "2026-12-30 12:22"
+  },
+  {
+   "source": "사람인",
+   "title": "수도권(서울) 1종 물보험 손해사정(대인/대물/재물) 조사자 채용",
+   "company": "미래손해사정(주)",
+   "date": "2026-12-30",
+   "deadline": "2027-01-29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55966054",
+   "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "[본사] 손해사정 배상(대인) 신입 및 경력 정규직채용 공고",
+   "company": "이앤에스손해사정(주)",
+   "date": "2026-12-30",
+   "deadline": "2027-01-29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965941",
+   "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "[마포/신촌] 2027년 상반기 NPL채권관리 관리자 채용",
+   "company": "(주)프라미스대부",
+   "date": "2026-12-30",
+   "deadline": "2027-01-29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965598",
+   "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "신입 보험설계사 모집 [서울·경기] 보험영업·고객상담",
+   "company": "아너스위더스",
+   "date": "2026-12-30",
+   "deadline": "2027-01-29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965036",
+   "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "(주)리더스에셋어드바이저 본사 영업교육담당자 정규직 모집",
+   "company": "(주)리더스에셋어드바이저",
+   "date": "2026-12-30",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964561",
+   "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "운용(경영)지원 부문 신입/경력 채용",
+   "company": "제이에이치자산운용(주)",
+   "date": "2026-12-30",
+   "deadline": "2027-01-29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55963922",
+   "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "[SEBO] 부동산 분양기획 신입사원 채용",
+   "company": "(주)세보",
+   "date": "2026-12-30",
+   "deadline": "2027-01-29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55963840",
+   "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "[당산역 / 신입환영 / 영업X] 서울센터 채권관리 신입 및 경력",
+   "company": "(주)대한채권관리대부",
+   "date": "2026-12-30",
+   "deadline": "2027-01-29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55963562",
+   "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "[구로구/정규직/신입가능] 소비자금융업 서울 채권관리 채용",
+   "company": "동호에이치알(주)",
+   "date": "2026-12-30",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55963534",
+   "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "에프앤자산평가 대체평가2본부(자문) 정규직원 채용",
+   "company": "(주)에프앤자산평가",
+   "date": "2026-12-30",
+   "deadline": "2027-01-10",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55963471",
+   "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "보험 금융 무경력에서 차세대 금융리더까지",
+   "company": "인카금융서비스(주)",
+   "date": "2026-12-30",
+   "deadline": "2027-01-29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55963027",
+   "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "금융투자협회（经 Telegram）",
+   "title": "[유화증권] 정보시스템팀 신입·경력 채용 공고",
+   "company": "유화증권",
+   "date": "2026-12-30",
+   "deadline": "",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43734&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
+   "found": "2026-12-30 18:14"
   }
  ],
  "matches": [
@@ -4491,70 +4608,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-24 12:21",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-24 12:21",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-24 12:21",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-24 12:21",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-24 12:21",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "error",
-   "note": "读取失败：Error"
-  },
-  {
-   "time": "2026-12-24 12:21",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-24 18:15",
-   "source": "사람인",
-   "checked": 52,
-   "hits": 0,
-   "status": "ok",
-   "note": "12 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-24 18:15",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 29,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-24 18:15",
    "source": "금융투자협회（经 Telegram）",
@@ -5685,6 +5738,70 @@
   },
   {
    "time": "2026-12-30 12:22",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-30 18:14",
+   "source": "사람인",
+   "checked": 34,
+   "hits": 0,
+   "status": "ok",
+   "note": "5 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-30 18:14",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 25,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-30 18:14",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 13,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-30 18:14",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-30 18:14",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-30 18:14",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-30 18:14",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：Error"
+  },
+  {
+   "time": "2026-12-30 18:14",
    "source": "토스",
    "checked": 0,
    "hits": 0,
