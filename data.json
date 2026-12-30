@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-30 08:59",
+ "lastChecked": "2026-12-30 12:22",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": ""
+   "note": "7 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -23,8 +23,8 @@
   {
    "id": "deloitte",
    "name": "Deloitte 안진",
-   "status": "error",
-   "note": "读取失败：ConnectTimeout"
+   "status": "ok",
+   "note": ""
   },
   {
    "id": "pwc",
@@ -3578,6 +3578,51 @@
    "deadline": "",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55926669",
    "found": "2026-12-29 18:20"
+  },
+  {
+   "source": "사람인",
+   "title": "동서울 신협 계약직 (신입, 경력) 채용",
+   "company": "동서울신용협동조합",
+   "date": "2026-12-30",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55962439",
+   "found": "2026-12-30 12:22"
+  },
+  {
+   "source": "사람인",
+   "title": "세종손해사정(주) 재물/대물/누수 조사자 모집 [영등포/대전]",
+   "company": "세종화재해상자동차손해사정(주)",
+   "date": "2026-12-30",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55962147",
+   "found": "2026-12-30 12:22"
+  },
+  {
+   "source": "사람인",
+   "title": "[신입가능/외국계은행/스펙up] 사무지원 담당 채용",
+   "company": "(주)사람인에이치에스",
+   "date": "2026-12-30",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55961795",
+   "found": "2026-12-30 12:22"
+  },
+  {
+   "source": "사람인",
+   "title": "[영업-XX][초보-OK] 국민카드(동대문센터) 순수-(받는전화)-상담",
+   "company": "좋은일자리센터",
+   "date": "2026-12-30",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55960826",
+   "found": "2026-12-30 12:22"
+  },
+  {
+   "source": "사람인",
+   "title": "[국회의사당역/복지우수] 금융상담 인바운드 경력자 모집",
+   "company": "(주)코리아인",
+   "date": "2026-12-18",
+   "deadline": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55875008",
+   "found": "2026-12-30 12:22"
   }
  ],
  "matches": [
@@ -4446,70 +4491,6 @@
   }
  ],
  "log": [
-  {
-   "time": "2026-12-23 18:14",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 22,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-23 18:14",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "error",
-   "note": "读取失败：ConnectTimeout"
-  },
-  {
-   "time": "2026-12-23 18:14",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-23 18:14",
-   "source": "EY 한영",
-   "checked": 2,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-23 18:14",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "error",
-   "note": "读取失败：Error"
-  },
-  {
-   "time": "2026-12-23 18:14",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-24 12:21",
-   "source": "사람인",
-   "checked": 40,
-   "hits": 0,
-   "status": "ok",
-   "note": "11 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-24 12:21",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-24 12:21",
    "source": "금융투자협회（经 Telegram）",
@@ -5640,6 +5621,70 @@
   },
   {
    "time": "2026-12-30 08:59",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-30 12:22",
+   "source": "사람인",
+   "checked": 30,
+   "hits": 0,
+   "status": "ok",
+   "note": "7 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-30 12:22",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-30 12:22",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-30 12:22",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-30 12:22",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-30 12:22",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-30 12:22",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：Error"
+  },
+  {
+   "time": "2026-12-30 12:22",
    "source": "토스",
    "checked": 0,
    "hits": 0,
