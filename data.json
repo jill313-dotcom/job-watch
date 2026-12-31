@@ -1,12 +1,12 @@
 {
- "lastChecked": "2026-12-30 18:14",
+ "lastChecked": "2026-12-31 08:58",
  "since": "2026-12-03",
  "sources": [
   {
    "id": "saramin",
    "name": "사람인",
    "status": "ok",
-   "note": "5 条正文打不开，只按列表文字判断"
+   "note": "3 条正文打不开，只按列表文字判断"
   },
   {
    "id": "telegram",
@@ -635,15 +635,6 @@
    "found": "2026-12-23 18:14"
   },
   {
-   "source": "EY 한영",
-   "title": "감사부문 감사지원팀 CoE ADC_Audit 인턴 채용",
-   "company": "EY한영",
-   "date": "2026-12-23",
-   "deadline": "2026-12-30",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138313",
-   "found": "2026-12-23 18:14"
-  },
-  {
    "source": "사람인",
    "title": "[삼성생명] 대형 GA 보험대리점 보험설계사(FC) 및 관리자 모집",
    "company": "(주)삼성생명금융서비스",
@@ -677,15 +668,6 @@
    "date": "2026-12-24",
    "deadline": "2026-12-31",
    "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5277",
-   "found": "2026-12-24 18:15"
-  },
-  {
-   "source": "EY 한영",
-   "title": "컨설팅부문 글로벌 자동차 프로젝트 인턴",
-   "company": "EY한영",
-   "date": "2026-12-24",
-   "deadline": "2026-12-30",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138492",
    "found": "2026-12-24 18:15"
   },
   {
@@ -795,6 +777,15 @@
    "deadline": "",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43741&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
    "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "EY 한영",
+   "title": "감사부문 포렌식팀 인턴(전환형)",
+   "company": "EY한영",
+   "date": "2026-12-30",
+   "deadline": "2027-01-10",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131142",
+   "found": "2026-12-31 08:58"
   }
  ],
  "newgrads": [
@@ -2024,15 +2015,6 @@
   },
   {
    "source": "사람인",
-   "title": "[신입가능/이직률낮음] 우리카드 FDS센터 조사 담당자 채용",
-   "company": "(주)케이티아이에스",
-   "date": "2026-12-15",
-   "deadline": "2026-12-30",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842362",
-   "found": "2026-12-15 13:07"
-  },
-  {
-   "source": "사람인",
    "title": "[서울]토탈손해사정 한화손보 서면심사[경력/신입]",
    "company": "토탈손해사정(주)",
    "date": "2026-12-15",
@@ -2069,15 +2051,6 @@
   },
   {
    "source": "사람인",
-   "title": "[마포역]시설및골프장 등 구내치료비 보험금지급서면심사직 채용",
-   "company": "(주)이음앤",
-   "date": "2026-12-15",
-   "deadline": "2026-12-30",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55846920",
-   "found": "2026-12-15 19:18"
-  },
-  {
-   "source": "사람인",
    "title": "[서울/중구] (주)국제손해사정 본사 신종/특종보험 채용(정규직)",
    "company": "(주)국제손해사정",
    "date": "2026-12-15",
@@ -2092,15 +2065,6 @@
    "date": "2026-12-15",
    "deadline": "2027-01-06",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55843269",
-   "found": "2026-12-15 19:18"
-  },
-  {
-   "source": "사람인",
-   "title": "[마포역/정규직/주5일]재물,배상책임보험금지급 서면심사직 모집",
-   "company": "(주)이음앤",
-   "date": "2026-12-15",
-   "deadline": "2026-12-30",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842061",
    "found": "2026-12-15 19:18"
   },
   {
@@ -2200,15 +2164,6 @@
    "date": "2026-12-16",
    "deadline": "2027-01-31",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857397",
-   "found": "2026-12-16 18:22"
-  },
-  {
-   "source": "사람인",
-   "title": "영업지원담당자(영업지원 / 영업제안서 및 입찰업무 담당) 채용",
-   "company": "코리아에스테이트서비스(주)",
-   "date": "2026-12-16",
-   "deadline": "2026-12-30",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55857306",
    "found": "2026-12-16 18:22"
   },
   {
@@ -3740,6 +3695,24 @@
    "deadline": "",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43734&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
    "found": "2026-12-30 18:14"
+  },
+  {
+   "source": "사람인",
+   "title": "북부운수에서 안전과 직원을 모집합니다.",
+   "company": "북부운수(주)",
+   "date": "2026-12-31",
+   "deadline": "2027-03-01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55969770",
+   "found": "2026-12-31 08:58"
+  },
+  {
+   "source": "사람인",
+   "title": "우리펀드서비스 부문별 신입 및 경력사원 채용",
+   "company": "우리펀드서비스(주)",
+   "date": "2026-12-30",
+   "deadline": "2027-01-13",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55966562",
+   "found": "2026-12-31 08:58"
   }
  ],
  "matches": [
@@ -4605,73 +4578,23 @@
    "snippet": "램과 폭넓은 네트워킹 기회를 통해 직무수행에 필요한 최신 동향과 글로벌 선진 사례를 제시합니다. 주요 활동으로는 기업지배기구 인사이트,",
    "deadline": "2027-01-29",
    "found": "2026-12-29 18:20"
+  },
+  {
+   "source": "EY 한영",
+   "title": "감사부문 포렌식팀 인턴(전환형)",
+   "company": "EY한영",
+   "date": "2026-12-30",
+   "period": "",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131142",
+   "keywords": [
+    "글로벌"
+   ],
+   "snippet": "Response (개인정보보호 및 보안 사고 대응) 주요 역할: 글로벌 사업 환경에서 개인정보보호 및 사이버 보안 리스크를 선제적으로",
+   "deadline": "2027-01-10",
+   "found": "2026-12-31 08:58"
   }
  ],
  "log": [
-  {
-   "time": "2026-12-24 18:15",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 17,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-24 18:15",
-   "source": "Deloitte 안진",
-   "checked": 1,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-24 18:15",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-24 18:15",
-   "source": "EY 한영",
-   "checked": 2,
-   "hits": 1,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-24 18:15",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "error",
-   "note": "读取失败：Error"
-  },
-  {
-   "time": "2026-12-24 18:15",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-25 08:58",
-   "source": "사람인",
-   "checked": 12,
-   "hits": 0,
-   "status": "ok",
-   "note": "6 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-25 08:58",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-25 08:58",
    "source": "금융투자협회（经 Telegram）",
@@ -5802,6 +5725,70 @@
   },
   {
    "time": "2026-12-30 18:14",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-31 08:58",
+   "source": "사람인",
+   "checked": 6,
+   "hits": 0,
+   "status": "ok",
+   "note": "3 条正文打不开，只按列表文字判断"
+  },
+  {
+   "time": "2026-12-31 08:58",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-31 08:58",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2026-12-31 08:58",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-31 08:58",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-31 08:58",
+   "source": "EY 한영",
+   "checked": 1,
+   "hits": 1,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2026-12-31 08:58",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：Error"
+  },
+  {
+   "time": "2026-12-31 08:58",
    "source": "토스",
    "checked": 0,
    "hits": 0,
