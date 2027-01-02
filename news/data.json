@@ -1,6 +1,45 @@
 {
- "updated": "2027-01-02 12:17",
+ "updated": "2027-01-02 18:09",
  "items": [
+  {
+   "src": "mk",
+   "name": "매일경제",
+   "region": "kr",
+   "lang": "ko",
+   "title": "[속보] 정부 “국제유가 급등시 휘발유 최고가격제 재도입 검토”",
+   "summary": "미국과 이스라엘의 이란 공습 재개로 국제유가 상승 우려가 커지자 정부가 휘발유 최고가격제 재도입 가능성을 열어뒀다. 국제유가 안정세를 반영해 제도를 해제한 지 이틀 만이다. 다만 ..",
+   "url": "https://www.mk.co.kr/news/economy/12248019",
+   "time": "2027-01-03 01:20",
+   "title_zh": "【突发新闻】政府“考虑在国际油价飙升时重新引入汽油最高价格制度”",
+   "summary_zh": "由于美国和以色列恢复对伊朗的空袭，人们越来越担心国际油价上涨，政府保留了重新引入汽油最高价格制度的可能性。该系统解禁已过去两天，以反映国际油价的稳定。只是...",
+   "added": "2027-01-02 18:09"
+  },
+  {
+   "src": "mk",
+   "name": "매일경제",
+   "region": "kr",
+   "lang": "ko",
+   "title": "“온라인 돈 다 털린다”…AI 해킹 공포에 지폐 유통 폭증",
+   "summary": "캐나다 지폐 주간 최대 증가 정부 권고에 ATM 현금 동나 당국 “예금 안전” 진화 총력“온라인상 내 돈 다 사라질 수 있어 실제 현금 좀 갖고 있어야 겠어요”. 캐나다 정부가 인..",
+   "url": "https://www.mk.co.kr/news/economy/12248007",
+   "time": "2027-01-03 00:22",
+   "title_zh": "“所有网上资金都被盗了”……由于人工智能黑客攻击，纸币流通量激增",
+   "summary_zh": "加拿大纸币一周涨幅最大。为了响应政府的建议，有关部门正在全力改善“存款安全”。 “我所有的钱都可能在网上消失，所以我需要一些真正的现金。”加拿大政府...",
+   "added": "2027-01-02 18:09"
+  },
+  {
+   "src": "mk",
+   "name": "매일경제",
+   "region": "kr",
+   "lang": "ko",
+   "title": "[단독] “3년만 버티면 보험금 나온다더니”…병력 숨긴 부부의 4천만원 소송 [어쩌다 세상이]",
+   "summary": "고혈압·당뇨병 숨기고 가입 협심증 시술후 8개월뒤 청구 法 “신의성실 원칙에 어긋나” 3년 경과해도 계약 해지 인정“보험에 가입할 때 병력을 숨겼더라도 3년만 지나면 보험금을 받을..",
+   "url": "https://www.mk.co.kr/news/economy/12247986",
+   "time": "2027-01-02 22:32",
+   "title_zh": "【独家】“听说坚持3年就能拿到保险金”……隐瞒病史的夫妇起诉索赔4000万韩元【世界怎么变成这样了】",
+   "summary_zh": "隐瞒高血压、糖尿病，参保，心绞痛治疗后8个月计费 “违背诚实信用原则” 3年后仍可解除合同 “即使投保时隐瞒病史，3年后才能收到保险金。”",
+   "added": "2027-01-02 18:09"
+  },
   {
    "src": "mk",
    "name": "매일경제",
@@ -41,6 +80,19 @@
    "added": "2027-01-02 12:17"
   },
   {
+   "src": "cnbc",
+   "name": "CNBC",
+   "region": "intl",
+   "lang": "en",
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "summary": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+   "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "time": "2027-01-02 17:56",
+   "title_zh": "美国和以色列恢复对伊朗的打击后，中东各地的航班中断",
+   "summary_zh": "阿联酋航空暂时暂停从迪拜出发的航班办理登机手续，多架飞往阿联酋的航班在邻国阿曼的马斯喀特降落。",
+   "added": "2027-01-02 18:09"
+  },
+  {
    "src": "mk",
    "name": "매일경제",
    "region": "kr",
@@ -54,6 +106,19 @@
    "added": "2027-01-02 08:59"
   },
   {
+   "src": "reuters",
+   "name": "Reuters",
+   "region": "intl",
+   "lang": "en",
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "summary": "",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "time": "2027-01-02 17:31",
+   "title_zh": "伊朗再次遭受袭击给油价带来新的上行压力",
+   "summary_zh": "",
+   "added": "2027-01-02 18:09"
+  },
+  {
    "src": "mk",
    "name": "매일경제",
    "region": "kr",
@@ -65,6 +130,19 @@
    "title_zh": "“我以为退休后每月300万韩元就足够了”……如何计算退休后的“实际生活费用”",
    "summary_zh": "意想不到的退休“隐性成本”：工资和其他赚取的收入被切断，但随着时间的增加，休闲费用也增加，医疗费用和慰问费用也占一部分，收入差距是重要考虑的因素。许多即将退休的夫妇没有合适的退休计划。",
    "added": "2027-01-02 08:59"
+  },
+  {
+   "src": "yna",
+   "name": "연합뉴스",
+   "region": "kr",
+   "lang": "ko",
+   "title": "[美 이란공격 재개] 국제유가 재급등 우려…\"해운·인프라 장기차질 위험\"(종합)",
+   "summary": "(서울=연합뉴스) 장재은 기자 = 중동분쟁이 1일(현지시간) 확대됨에 따라 국제유가가 다시 치솟을 수 있다는 우려가 커지고 있다.",
+   "url": "https://www.yna.co.kr/view/AKR20270102036051009",
+   "time": "2027-01-02 15:48",
+   "title_zh": "【美国重启对伊朗的攻击】国际油价再度抬头的担忧……“航运和基础设施长期中断的风险”（综合）",
+   "summary_zh": "（首尔=韩联社）记者张在恩=随着1日（当地时间）中东冲突扩大，人们越来越担心国际油价可能再次飙升。",
+   "added": "2027-01-02 18:09"
   },
   {
    "src": "mk",
@@ -104,6 +182,45 @@
    "title_zh": "从“投资传奇”巴菲特到“人工智能巨头”Antropic……免费获取 2 个 PDF",
    "summary_zh": "为了庆祝新年，Maekyung Plus 特别为会员提供了“关于沃伦·巴菲特的 100 个事实”和“关于 Antropic 的 100 个事实”系列，每本都捆绑在一本 PDF 书中。 80年...",
    "added": "2027-01-02 08:59"
+  },
+  {
+   "src": "cnbc",
+   "name": "CNBC",
+   "region": "intl",
+   "lang": "en",
+   "title": "Domain experts: How industry experience can help you land your dream AI job",
+   "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
+   "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
+   "time": "2027-01-02 14:01",
+   "title_zh": "领域专家：行业经验如何帮助您找到梦想的人工智能工作",
+   "summary_zh": "人工智能初创公司正在招聘行业专业知识，而不仅仅是工程技能。",
+   "added": "2027-01-02 18:09"
+  },
+  {
+   "src": "yna",
+   "name": "연합뉴스",
+   "region": "kr",
+   "lang": "ko",
+   "title": "[코인프리즘] 코인 한파 속 거래 판도 변화…비트코인·이더리움 희비",
+   "summary": "(서울=연합뉴스) 유동현 기자 = 가상자산 시장의 침체가 이어지면서 주요 가상자산의 거래 판도에도 변화가 나타났다.",
+   "url": "https://www.yna.co.kr/view/AKR20270101054400002",
+   "time": "2027-01-02 13:00",
+   "title_zh": "【币棱镜】币寒潮中交易格局变化……比特币和以太坊欢乐",
+   "summary_zh": "（首尔=韩联社）记者Yoo Dong-hyeon=随着虚拟资产市场的持续衰退，主要虚拟资产的交易格局也出现了变化。",
+   "added": "2027-01-02 18:09"
+  },
+  {
+   "src": "yna",
+   "name": "연합뉴스",
+   "region": "kr",
+   "lang": "ko",
+   "title": "[美 이란공격 재개] '탄광 속 카나리아' 비트코인 급락세",
+   "summary": "(서울=연합뉴스) 장재은 기자 = 글로벌 정규 증시와 원유 선물시장이 새해와 주말을 맞아 휴장하는 상황에서 24시간 거래되는 가상자산이 가장 먼...",
+   "url": "https://www.yna.co.kr/view/AKR20270102042300009",
+   "time": "2027-01-02 12:56",
+   "title_zh": "【美国重启对伊朗的攻击】“煤矿里的金丝雀”比特币暴跌",
+   "summary_zh": "（首尔=韩联社）记者Jang Jae-eun=在新年和周末全球股票市场和原油期货市场休市的情况下，每天24小时交易的虚拟资产是最远...",
+   "added": "2027-01-02 18:09"
   },
   {
    "src": "reuters",
@@ -19383,130 +19500,13 @@
    "title_zh": "国债利率普遍上涨……3年期国债年利率3.470%",
    "summary_zh": "（首尔=韩联社）28日，国债利率普遍上涨。",
    "added": "2026-12-28 18:35"
-  },
-  {
-   "src": "mk",
-   "name": "매일경제",
-   "region": "kr",
-   "lang": "ko",
-   "title": "하나증권 “SK하닉, 주주환원 기대감 유효…280만원 간다”",
-   "summary": "하나증권은 28일 SK하이닉스에 대해 업황 둔화 우려가 이미 주가에 반영된 데다 주주환원 기대감도 여전히 유효하다며 투자의견 ‘매수’와 목표주가 280만원을 유지했다. 하나증권은 ..",
-   "url": "https://www.mk.co.kr/news/stock/12243837",
-   "time": "2026-12-28 16:35",
-   "title_zh": "Hana Securities “SK Hanik, expectations of shareholder return are valid… 2.8 million won”",
-   "summary_zh": "韩亚证券28日维持对SK海力士“买入”的投资意见和280万韩元的目标价，称对行业放缓的担忧已经反映在股价上，股东回报的预期仍然有效。韩亚证券...",
-   "added": "2026-12-28 09:00"
-  },
-  {
-   "src": "yna",
-   "name": "연합뉴스",
-   "region": "kr",
-   "lang": "ko",
-   "title": "기업은행, 강원 기업에 1천억원 금융지원…금리 최대 4%p 인하",
-   "summary": "(서울=연합뉴스) 이도흔 기자 = IBK기업은행[024110]은 강원특별자치도, 기술보증기금과 '미래·기반산업 동반성장 생태계 구축 금융지원 업...",
-   "url": "https://www.yna.co.kr/view/AKR20261228128300002",
-   "time": "2026-12-28 16:33",
-   "title_zh": "韩国产业银行向江原道企业提供1000亿韩元金融支持...降息最高4%p",
-   "summary_zh": "（首尔=韩联社）记者Lee Do-heun=韩国IBK产业银行[024110]与江原道特别自治道和韩国技术金融公司一起，为构建未来和基础产业共同增长的生态系统提供金融支持...",
-   "added": "2026-12-28 18:35"
-  },
-  {
-   "src": "yna",
-   "name": "연합뉴스",
-   "region": "kr",
-   "lang": "ko",
-   "title": "[표] 코스피 지수선물·옵션 시세표(28일)-3",
-   "summary": "◇주가지수옵션 (C:콜옵션,P:풋옵션) (단위:포인트,계약)",
-   "url": "https://www.yna.co.kr/view/AKR20261228130300008",
-   "time": "2026-12-28 16:31",
-   "title_zh": "[表格] KOSPI指数期货/期权价格表(28日)-3",
-   "summary_zh": "◇股指期权（C：看涨期权，P：看跌期权）（单位：点、合约）",
-   "added": "2026-12-28 18:35"
-  },
-  {
-   "src": "mk",
-   "name": "매일경제",
-   "region": "kr",
-   "lang": "ko",
-   "title": "모더나 751%·블랙베리 245% … 내년에도 소리없이 질주할 ‘닌자 4인방’",
-   "summary": "AI 시대 조연이지만 주가 2배 이상↑닌자의 일본식 어원은 ‘忍(참고 숨는다)+者(사람)’이다. 忍은 刃(칼날) 아래 心(마음)이 놓인 글자 모양에서 ‘칼날 같은 고통도 마음으로..",
-   "url": "https://www.mk.co.kr/news/business/12243548",
-   "time": "2026-12-28 16:30",
-   "title_zh": "Moderna 751%, Blackberry 245%… ‘Ninja Four’ will run silently next year as well",
-   "summary_zh": "虽然是AI时代的配角，但其股价却上涨了一倍多。忍者的日语词源是‘忍（忍耐和隐藏）+者（人）’。 忍, in the shape of the letter 心 (heart) placed under the blade, means ‘even pain like a blade can be felt with the heart.’",
-   "added": "2026-12-28 09:00"
-  },
-  {
-   "src": "yna",
-   "name": "연합뉴스",
-   "region": "kr",
-   "lang": "ko",
-   "title": "팩트블록, 한국·UAE 디지털 금융시장 잇는다…ADI와 협력",
-   "summary": "(서울=연합뉴스) 박수현 기자 = 코리아블록체인위크(KBW) 주최사 팩트블록이 블록체인 기반 디지털 인프라 제공 기관 ADI재단과 전략적 파트너...",
-   "url": "https://www.yna.co.kr/view/AKR20261228125100002",
-   "time": "2026-12-28 16:30",
-   "title_zh": "FactBlock 连接韩国和阿联酋数字金融市场...与 ADI 合作",
-   "summary_zh": "（首尔 = 韩联社）记者 Park Soo-hyun = 韩国区块链周（KBW）组织者 FactBlock 是基于区块链的数字基础设施提供商 ADI 基金会的战略合作伙伴...",
-   "added": "2026-12-28 18:35"
-  },
-  {
-   "src": "yna",
-   "name": "연합뉴스",
-   "region": "kr",
-   "lang": "ko",
-   "title": "온실가스 배출권 가격 뛰면 예비분 푼다…내년부터 시행",
-   "summary": "(세종=연합뉴스) 이미령 기자 = 내년부터 온실가스 배출권 경매 가격이 일정 수준 이상으로 오르면 정부가 비축한 예비분을 추가 공급하고, 일정 ...",
-   "url": "https://www.yna.co.kr/view/AKR20261228127900002",
-   "time": "2026-12-28 16:30",
-   "title_zh": "如果温室气体排放许可证价格上涨，储备金将释放……明年起实施",
-   "summary_zh": "（世宗=韩联社）记者Lee Mi-ryeong=从明年开始，如果温室气体排放权拍卖价格上升到一定水平以上，政府将追加储备储备，达到一定水平...",
-   "added": "2026-12-28 18:35"
-  },
-  {
-   "src": "yna",
-   "name": "연합뉴스",
-   "region": "kr",
-   "lang": "ko",
-   "title": "[표] 코스피 지수선물·옵션 시세표(28일)-2",
-   "summary": "◇개별주식선물(기초자산 기준 시총 상위 100개) (단위:원,계약)",
-   "url": "https://www.yna.co.kr/view/AKR20261228130500008",
-   "time": "2026-12-28 16:30",
-   "title_zh": "[表格] KOSPI指数期货/期权价格表(28日)-2",
-   "summary_zh": "◇个股期货（标的资产市值前100名）（单位：韩元、合约）",
-   "added": "2026-12-28 18:35"
-  },
-  {
-   "src": "yna",
-   "name": "연합뉴스",
-   "region": "kr",
-   "lang": "ko",
-   "title": "[표] 코스피 지수선물·옵션 시세표(28일)-1",
-   "summary": "◇주가지수선물 (단위:포인트,계약)",
-   "url": "https://www.yna.co.kr/view/AKR20261228130400008",
-   "time": "2026-12-28 16:30",
-   "title_zh": "[表格] KOSPI指数期货/期权价格表(28日)-1",
-   "summary_zh": "◇股指期货（单位：点、合约）",
-   "added": "2026-12-28 18:35"
-  },
-  {
-   "src": "yna",
-   "name": "연합뉴스",
-   "region": "kr",
-   "lang": "ko",
-   "title": "미중 반도체 전운에 코스피 2%↓…美수출통제 강화·中보복 우려(종합)",
-   "summary": "(서울=연합뉴스) 조현영 기자 = 미국의 대중국 반도체 수출 통제 강화법이 시행될 가능성이 높아지면서 28일 코스피 지수가 2% 넘게 하락했다.",
-   "url": "https://www.yna.co.kr/view/AKR20261228119651008",
-   "time": "2026-12-28 16:28",
-   "title_zh": "因中美半导体战争KOSPI下跌2%...美国加强出口管制，担心中国报复（综合）",
-   "summary_zh": "（首尔=韩联社）记者Cho Hyun-young=随着美国强化对华半导体出口管制法实施的可能性增大，KOSPI指数28日下跌逾2%。",
-   "added": "2026-12-28 18:35"
   }
  ],
  "sources": [
   {
    "src": "cnbc",
    "name": "CNBC",
-   "new": 1,
+   "new": 3,
    "status": "ok",
    "note": ""
   },
@@ -19520,14 +19520,14 @@
   {
    "src": "reuters",
    "name": "Reuters",
-   "new": 9,
+   "new": 5,
    "status": "ok",
    "note": ""
   },
   {
    "src": "yna",
    "name": "연합뉴스",
-   "new": 9,
+   "new": 3,
    "status": "ok",
    "note": ""
   },
