@@ -1,5 +1,5 @@
 {
- "lastChecked": "2027-01-01 18:15",
+ "lastChecked": "2027-01-02 08:57",
  "since": "2026-12-03",
  "sources": [
   {
@@ -110,15 +110,6 @@
    "date": "2026-12-04",
    "deadline": "",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43413&amp;srchFr=&amp;srchTo=&amp;srchWord=&amp;srchTp=&amp;multi_itm_seq=0&amp;itm_seq_1=0&amp;itm_seq_2=0&amp;company_cd=&amp;company_nm=&amp;page=1",
-   "found": "2026-12-06 11:44"
-  },
-  {
-   "source": "Deloitte 안진",
-   "title": "회계감사부문 국제통상그룹 인턴",
-   "company": "딜로이트",
-   "date": "2026-12-04",
-   "deadline": "2027-01-01",
-   "url": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5267",
    "found": "2026-12-06 11:44"
   },
   {
@@ -2222,15 +2213,6 @@
   },
   {
    "source": "사람인",
-   "title": "[마포역/정규/주5일]재물,배상책임보험금지급 서면심사직 채용",
-   "company": "(주)이음앤",
-   "date": "2026-12-17",
-   "deadline": "2027-01-01",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866244",
-   "found": "2026-12-17 12:15"
-  },
-  {
-   "source": "사람인",
    "title": "[삼성화재금융서비스] 하이브리드 신입&amp;경력 모집합니다.",
    "company": "(주)삼성화재금융서비스보험대리점",
    "date": "2026-12-17",
@@ -2285,29 +2267,11 @@
   },
   {
    "source": "사람인",
-   "title": "하나은행 브랜드 전략부 팝업스토어 아르바이트 채용공고",
-   "company": "에이스휴먼파워(주)",
-   "date": "2026-12-17",
-   "deadline": "2027-01-01",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868310",
-   "found": "2026-12-17 18:16"
-  },
-  {
-   "source": "사람인",
    "title": "[구로디지털단지역] 카카오페이 앱 이용관련 인바운드 문의 상담",
    "company": "좋은일자리센터",
    "date": "2026-12-17",
    "deadline": "",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867867",
-   "found": "2026-12-17 18:16"
-  },
-  {
-   "source": "사람인",
-   "title": "하나은행 중앙영업추진지원부 단체마케팅 현장지원팀 채용",
-   "company": "에이스휴먼파워(주)",
-   "date": "2026-12-17",
-   "deadline": "2027-01-01",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55867777",
    "found": "2026-12-17 18:16"
   },
   {
@@ -3821,6 +3785,60 @@
    "deadline": "",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55978378",
    "found": "2027-01-01 18:15"
+  },
+  {
+   "source": "사람인",
+   "title": "[중장년층 우대] GFC사업부/SFP지역단 금융영업 위촉직 모집",
+   "company": "삼성생명보험(주)",
+   "date": "2026-12-31",
+   "deadline": "2027-01-31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965725",
+   "found": "2027-01-02 08:57"
+  },
+  {
+   "source": "사람인",
+   "title": "[중장년층 우대] GFC사업부/SFP지역단 금융영업 위촉직 모집",
+   "company": "삼성생명보험(주)",
+   "date": "2026-12-31",
+   "deadline": "2027-01-31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965678",
+   "found": "2027-01-02 08:57"
+  },
+  {
+   "source": "사람인",
+   "title": "2027년 1분기 동광제약 신입 및 경력사원 채용공고",
+   "company": "동광제약(주)",
+   "date": "2026-12-31",
+   "deadline": "2027-01-10",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55963939",
+   "found": "2027-01-02 08:57"
+  },
+  {
+   "source": "사람인",
+   "title": "[신입/경력] 해커스 공인중개사 학원사업부 학사/교육상담",
+   "company": "해커스교육그룹",
+   "date": "2026-12-30",
+   "deadline": "2027-03-31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55954623",
+   "found": "2027-01-02 08:57"
+  },
+  {
+   "source": "사람인",
+   "title": "보험대리점 본사 신규 채용 (준법감시, 업무지원)",
+   "company": "디비금융서비스(주)",
+   "date": "2026-12-30",
+   "deadline": "2027-01-10",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55952791",
+   "found": "2027-01-02 08:57"
+  },
+  {
+   "source": "사람인",
+   "title": "[소비자금융 사무직] 각 부문 신입/경력사원 모집",
+   "company": "(주)엔씨파이낸스대부",
+   "date": "2026-12-29",
+   "deadline": "2027-01-31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949352",
+   "found": "2027-01-02 08:57"
   }
  ],
  "matches": [
@@ -4714,73 +4732,23 @@
    "snippet": "[트랜스] 글로벌 미국계 앱스토어 CS상담원 [트랜스] 글로벌 미국계 앱스토어 C",
    "deadline": "",
    "found": "2026-12-31 12:23"
+  },
+  {
+   "source": "사람인",
+   "title": "2027년 1분기 동광제약 신입 및 경력사원 채용공고",
+   "company": "동광제약(주)",
+   "date": "2026-12-31",
+   "period": "",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55963939",
+   "keywords": [
+    "해외"
+   ],
+   "snippet": "무 ㆍ기타 대관 업무 BD팀 경력 ㆍ제약사 BD 경력 3년이상 ㆍ해외 파트너와 영문 커뮤니케이션 가능자, 해외 출장 가능자(필수) ㆍ",
+   "deadline": "2027-01-10",
+   "found": "2027-01-02 08:57"
   }
  ],
  "log": [
-  {
-   "time": "2026-12-26 12:15",
-   "source": "금융투자협회（经 Telegram）",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
-  },
-  {
-   "time": "2026-12-26 12:15",
-   "source": "Deloitte 안진",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-26 12:15",
-   "source": "PwC 삼일",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-26 12:15",
-   "source": "EY 한영",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-26 12:15",
-   "source": "KPMG 삼정",
-   "checked": 0,
-   "hits": 0,
-   "status": "error",
-   "note": "读取失败：Error"
-  },
-  {
-   "time": "2026-12-26 12:15",
-   "source": "토스",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
-  {
-   "time": "2026-12-26 18:06",
-   "source": "사람인",
-   "checked": 25,
-   "hits": 0,
-   "status": "ok",
-   "note": "2 条正文打不开，只按列表文字判断"
-  },
-  {
-   "time": "2026-12-26 18:06",
-   "source": "Telegram · KrFinJobPostings",
-   "checked": 0,
-   "hits": 0,
-   "status": "ok",
-   "note": "正常"
-  },
   {
    "time": "2026-12-26 18:06",
    "source": "금융투자협회（经 Telegram）",
@@ -5911,6 +5879,70 @@
   },
   {
    "time": "2027-01-01 18:15",
+   "source": "토스",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "列表读不到"
+  },
+  {
+   "time": "2027-01-02 08:57",
+   "source": "사람인",
+   "checked": 8,
+   "hits": 1,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2027-01-02 08:57",
+   "source": "Telegram · KrFinJobPostings",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2027-01-02 08:57",
+   "source": "금융투자협회（经 Telegram）",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "GitHub 连不上금융투자협회，只能按 Telegram 转发的标题判断"
+  },
+  {
+   "time": "2027-01-02 08:57",
+   "source": "Deloitte 안진",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2027-01-02 08:57",
+   "source": "PwC 삼일",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2027-01-02 08:57",
+   "source": "EY 한영",
+   "checked": 0,
+   "hits": 0,
+   "status": "ok",
+   "note": "正常"
+  },
+  {
+   "time": "2027-01-02 08:57",
+   "source": "KPMG 삼정",
+   "checked": 0,
+   "hits": 0,
+   "status": "error",
+   "note": "读取失败：Error"
+  },
+  {
+   "time": "2027-01-02 08:57",
    "source": "토스",
    "checked": 0,
    "hits": 0,
